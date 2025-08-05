@@ -681,16 +681,29 @@ export default function ConsultantsPage() {
                                                 className="flex items-center justify-between"
                                                 data-oid="77ca1np"
                                             >
-                                                <button
-                                                    onClick={(e) => {
-                                                        e.stopPropagation();
-                                                        handleBookConsultant(consultant);
-                                                    }}
-                                                    className="bg-blue-600 text-white px-4 py-2 rounded-lg text-sm hover:bg-blue-700"
-                                                    data-oid="yea4lne"
-                                                >
-                                                    احجز الآن
-                                                </button>
+                                                <div className="flex gap-2" data-oid="hpg5abu">
+                                                    <button
+                                                        onClick={(e) => {
+                                                            e.stopPropagation();
+                                                            window.location.href =
+                                                                '/consultant-profile';
+                                                        }}
+                                                        className="bg-gray-100 text-gray-700 px-3 py-2 rounded-lg text-sm hover:bg-gray-200"
+                                                        data-oid="x1b92zr"
+                                                    >
+                                                        الملف الشخصي
+                                                    </button>
+                                                    <button
+                                                        onClick={(e) => {
+                                                            e.stopPropagation();
+                                                            handleBookConsultant(consultant);
+                                                        }}
+                                                        className="bg-blue-600 text-white px-4 py-2 rounded-lg text-sm hover:bg-blue-700"
+                                                        data-oid="yea4lne"
+                                                    >
+                                                        احجز الآن
+                                                    </button>
+                                                </div>
                                                 <div className="flex gap-1" data-oid="57x1id5">
                                                     {consultant.languages
                                                         .slice(0, 2)
