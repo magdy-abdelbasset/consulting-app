@@ -678,7 +678,11 @@ export default function Page() {
                                             title: 'سجل الاستشارات',
                                             link: '/consultation-history',
                                         },
-                                        { icon: '💳', title: 'طرق الدفع', link: null },
+                                        {
+                                            icon: '💳',
+                                            title: 'طرق الدفع',
+                                            link: '/payment-methods',
+                                        },
                                         { icon: '🔔', title: 'الإشعارات', link: null },
                                         { icon: '❓', title: 'المساعدة والدعم', link: null },
                                         { icon: '⚙️', title: 'الإعدادات', link: null },
