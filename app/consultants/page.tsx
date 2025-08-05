@@ -6,6 +6,7 @@ interface Consultant {
     id: number;
     name: string;
     specialty: string;
+    subspecialty: string;
     rating: string;
     price: string;
     avatar: string;
@@ -24,6 +25,7 @@ const consultants: Consultant[] = [
         id: 1,
         name: 'د. أحمد محمد',
         specialty: 'استشاري قانوني',
+        subspecialty: 'القانون التجاري',
         rating: '4.9',
         price: '150',
         avatar: 'أ',
@@ -41,6 +43,7 @@ const consultants: Consultant[] = [
         id: 2,
         name: 'د. فاطمة علي',
         specialty: 'استشارية طبية',
+        subspecialty: 'الطب الباطني',
         rating: '4.8',
         price: '200',
         avatar: 'ف',
@@ -58,6 +61,7 @@ const consultants: Consultant[] = [
         id: 3,
         name: 'م. سارة أحمد',
         specialty: 'استشارية تقنية',
+        subspecialty: 'تطوير التطبيقات',
         rating: '4.7',
         price: '120',
         avatar: 'س',
@@ -75,6 +79,7 @@ const consultants: Consultant[] = [
         id: 4,
         name: 'د. محمد حسن',
         specialty: 'استشاري مالي',
+        subspecialty: 'الاستثمار والأسواق المالية',
         rating: '4.9',
         price: '180',
         avatar: 'م',
@@ -92,6 +97,7 @@ const consultants: Consultant[] = [
         id: 5,
         name: 'د. نورا خالد',
         specialty: 'استشارية نفسية',
+        subspecialty: 'العلاج النفسي والأسري',
         rating: '4.8',
         price: '160',
         avatar: 'ن',
@@ -109,6 +115,7 @@ const consultants: Consultant[] = [
         id: 6,
         name: 'د. عبدالله الأحمد',
         specialty: 'استشاري تعليمي',
+        subspecialty: 'التعليم الإلكتروني',
         rating: '4.6',
         price: '100',
         avatar: 'ع',
@@ -122,17 +129,143 @@ const consultants: Consultant[] = [
         isOnline: true,
         responseTime: '12 دقيقة',
     },
+    // Adding more consultants with different subspecialties
+    {
+        id: 7,
+        name: 'د. خالد السعيد',
+        specialty: 'استشاري قانوني',
+        subspecialty: 'القانون الجنائي',
+        rating: '4.7',
+        price: '170',
+        avatar: 'خ',
+        experience: '12 سنة خبرة',
+        description:
+            'محامي متخصص في القانون الجنائي والدفاع الجنائي مع خبرة واسعة في القضايا الجنائية المعقدة',
+        availableSlots: ['11:00 ص', '3:00 م', '7:00 م'],
+        reviews: 167,
+        languages: ['العربية', 'الإنجليزية'],
+        education: 'ماجستير في القانون الجنائي - جامعة الأزهر',
+        isOnline: true,
+        responseTime: '8 دقائق',
+    },
+    {
+        id: 8,
+        name: 'د. مريم الزهراني',
+        specialty: 'استشارية طبية',
+        subspecialty: 'طب الأطفال',
+        rating: '4.9',
+        price: '220',
+        avatar: 'م',
+        experience: '14 سنة خبرة',
+        description:
+            'طبيبة أطفال متخصصة في صحة الطفل والتطعيمات مع خبرة في علاج أمراض الأطفال الشائعة',
+        availableSlots: ['8:00 ص', '12:00 م', '4:00 م'],
+        reviews: 298,
+        languages: ['العربية', 'الإنجليزية'],
+        education: 'دكتوراه في طب الأطفال - جامعة الملك عبدالعزيز',
+        isOnline: true,
+        responseTime: '6 دقائق',
+    },
+    {
+        id: 9,
+        name: 'م. عمر التميمي',
+        specialty: 'استشاري تقنية',
+        subspecialty: 'أمن المعلومات',
+        rating: '4.8',
+        price: '140',
+        avatar: 'ع',
+        experience: '10 سنوات خبرة',
+        description: 'خبير أمن معلومات متخصص في حماية البيانات والشبكات مع خبرة في الأمن السيبراني',
+        availableSlots: ['2:00 م', '6:00 م', '8:00 م'],
+        reviews: 203,
+        languages: ['العربية', 'الإنجليزية'],
+        education: 'ماجستير في أمن المعلومات - جامعة الملك فهد',
+        isOnline: false,
+        responseTime: '4 دقائق',
+    },
+    {
+        id: 10,
+        name: 'د. ليلى الحربي',
+        specialty: 'استشاري مالي',
+        subspecialty: 'التخطيط المالي الشخصي',
+        rating: '4.6',
+        price: '130',
+        avatar: 'ل',
+        experience: '9 سنوات خبرة',
+        description: 'مستشارة مالية متخصصة في التخطيط المالي الشخصي وإدارة الديون والادخار',
+        availableSlots: ['10:00 ص', '1:00 م', '5:00 م'],
+        reviews: 145,
+        languages: ['العربية'],
+        education: 'ماجستير في المالية - جامعة الإمام محمد بن سعود',
+        isOnline: true,
+        responseTime: '11 دقيقة',
+    },
 ];
 
-const specialties = [
-    'جميع التخصصات',
-    'استشاري قانوني',
-    'استشارية طبية',
-    'استشارية تقنية',
-    'استشاري مالي',
-    'استشارية نفسية',
-    'استشاري تعليمي',
-];
+const specialtiesWithSubs = {
+    'جميع التخصصات': [],
+    'استشاري قانوني': [
+        'جميع التخصصات الفرعية',
+        'القانون التجاري',
+        'القانون الجنائي',
+        'القانون المدني',
+        'قانون الأسرة',
+        'القانون الإداري',
+        'قانون العمل',
+    ],
+
+    'استشارية طبية': [
+        'جميع التخصصات الفرعية',
+        'الطب الباطني',
+        'طب الأطفال',
+        'طب النساء والولادة',
+        'الطب النفسي',
+        'طب الأسرة',
+        'الجراحة العامة',
+    ],
+
+    'استشارية تقنية': [
+        'جميع التخصصات الفرعية',
+        'تطوير التطبيقات',
+        'أمن المعلومات',
+        'تطوير المواقع',
+        'الذكاء الاصطناعي',
+        'إدارة قواعد البيانات',
+        'الشبكات والأنظمة',
+    ],
+
+    'استشاري مالي': [
+        'جميع التخصصات الفرعية',
+        'الاستثمار والأسواق المالية',
+        'التخطيط المالي الشخصي',
+        'المحاسبة والضرائب',
+        'التأمين',
+        'البنوك والمصارف',
+        'ريادة الأعمال',
+    ],
+
+    'استشارية نفسية': [
+        'جميع التخصصات الفرعية',
+        'العلاج النفسي والأسري',
+        'علم النفس التربوي',
+        'علم النفس الإكلينيكي',
+        'الإرشاد الزوجي',
+        'علاج الإدمان',
+        'علم نفس الطفل',
+    ],
+
+    'استشاري تعليمي': [
+        'جميع التخصصات الفرعية',
+        'التعليم الإلكتروني',
+        'تطوير المناهج',
+        'التربية الخاصة',
+        'الإدارة التعليمية',
+        'تقنيات التعليم',
+        'التدريب المهني',
+    ],
+};
+
+const specialties = Object.keys(specialtiesWithSubs);
 
 const sortOptions = [
     { value: 'rating', label: 'الأعلى تقييماً' },
@@ -145,6 +278,7 @@ const sortOptions = [
 export default function ConsultantsPage() {
     const [searchTerm, setSearchTerm] = useState('');
     const [selectedSpecialty, setSelectedSpecialty] = useState('جميع التخصصات');
+    const [selectedSubspecialty, setSelectedSubspecialty] = useState('جميع التخصصات الفرعية');
     const [sortBy, setSortBy] = useState('rating');
     const [showOnlineOnly, setShowOnlineOnly] = useState(false);
     const [selectedConsultant, setSelectedConsultant] = useState<Consultant | null>(null);
@@ -153,12 +287,16 @@ export default function ConsultantsPage() {
         .filter((consultant) => {
             const matchesSearch =
                 consultant.name.toLowerCase().includes(searchTerm.toLowerCase()) ||
-                consultant.specialty.toLowerCase().includes(searchTerm.toLowerCase());
+                consultant.specialty.toLowerCase().includes(searchTerm.toLowerCase()) ||
+                consultant.subspecialty.toLowerCase().includes(searchTerm.toLowerCase());
             const matchesSpecialty =
                 selectedSpecialty === 'جميع التخصصات' || consultant.specialty === selectedSpecialty;
+            const matchesSubspecialty =
+                selectedSubspecialty === 'جميع التخصصات الفرعية' ||
+                consultant.subspecialty === selectedSubspecialty;
             const matchesOnlineFilter = !showOnlineOnly || consultant.isOnline;
 
-            return matchesSearch && matchesSpecialty && matchesOnlineFilter;
+            return matchesSearch && matchesSpecialty && matchesSubspecialty && matchesOnlineFilter;
         })
         .sort((a, b) => {
             switch (sortBy) {
@@ -177,9 +315,19 @@ export default function ConsultantsPage() {
             }
         });
 
+    const handleSpecialtyChange = (specialty: string) => {
+        setSelectedSpecialty(specialty);
+        setSelectedSubspecialty('جميع التخصصات الفرعية');
+    };
+
     const handleBookConsultant = (consultant: Consultant) => {
         window.location.href = `/book-now?consultant=${consultant.id}`;
     };
+
+    const availableSubspecialties =
+        selectedSpecialty === 'جميع التخصصات'
+            ? []
+            : specialtiesWithSubs[selectedSpecialty as keyof typeof specialtiesWithSubs] || [];
 
     return (
         <div
@@ -285,35 +433,59 @@ export default function ConsultantsPage() {
                         </div>
 
                         {/* Filters Row */}
-                        <div className="flex gap-2 mb-3" data-oid="eqctsgg">
-                            <select
-                                value={selectedSpecialty}
-                                onChange={(e) => setSelectedSpecialty(e.target.value)}
-                                className="flex-1 p-2 border border-gray-200 rounded-lg text-sm text-right"
-                                data-oid="nhj3swr"
-                            >
-                                {specialties.map((specialty) => (
-                                    <option key={specialty} value={specialty} data-oid="zp2o3f9">
-                                        {specialty}
-                                    </option>
-                                ))}
-                            </select>
-                            <select
-                                value={sortBy}
-                                onChange={(e) => setSortBy(e.target.value)}
-                                className="flex-1 p-2 border border-gray-200 rounded-lg text-sm text-right"
-                                data-oid="a6ir7vn"
-                            >
-                                {sortOptions.map((option) => (
-                                    <option
-                                        key={option.value}
-                                        value={option.value}
-                                        data-oid="e:it9p4"
-                                    >
-                                        {option.label}
-                                    </option>
-                                ))}
-                            </select>
+                        <div className="space-y-2 mb-3" data-oid="eqctsgg">
+                            <div className="flex gap-2" data-oid="jh2d8jk">
+                                <select
+                                    value={selectedSpecialty}
+                                    onChange={(e) => handleSpecialtyChange(e.target.value)}
+                                    className="flex-1 p-2 border border-gray-200 rounded-lg text-sm text-right"
+                                    data-oid="nhj3swr"
+                                >
+                                    {specialties.map((specialty) => (
+                                        <option
+                                            key={specialty}
+                                            value={specialty}
+                                            data-oid="zp2o3f9"
+                                        >
+                                            {specialty}
+                                        </option>
+                                    ))}
+                                </select>
+                                <select
+                                    value={sortBy}
+                                    onChange={(e) => setSortBy(e.target.value)}
+                                    className="flex-1 p-2 border border-gray-200 rounded-lg text-sm text-right"
+                                    data-oid="a6ir7vn"
+                                >
+                                    {sortOptions.map((option) => (
+                                        <option
+                                            key={option.value}
+                                            value={option.value}
+                                            data-oid="e:it9p4"
+                                        >
+                                            {option.label}
+                                        </option>
+                                    ))}
+                                </select>
+                            </div>
+                            {availableSubspecialties.length > 0 && (
+                                <select
+                                    value={selectedSubspecialty}
+                                    onChange={(e) => setSelectedSubspecialty(e.target.value)}
+                                    className="w-full p-2 border border-gray-200 rounded-lg text-sm text-right bg-blue-50 border-blue-200"
+                                    data-oid="subspecialty-select"
+                                >
+                                    {availableSubspecialties.map((subspecialty) => (
+                                        <option
+                                            key={subspecialty}
+                                            value={subspecialty}
+                                            data-oid="s:rstd4"
+                                        >
+                                            {subspecialty}
+                                        </option>
+                                    ))}
+                                </select>
+                            )}
                         </div>
 
                         {/* Online Filter */}
@@ -388,6 +560,12 @@ export default function ConsultantsPage() {
                                                 data-oid="44hpfza"
                                             >
                                                 {selectedConsultant.specialty}
+                                            </p>
+                                            <p
+                                                className="text-sm text-gray-600 bg-blue-50 px-2 py-1 rounded-full inline-block"
+                                                data-oid="subspecialty-detail"
+                                            >
+                                                {selectedConsultant.subspecialty}
                                             </p>
                                             <div
                                                 className="flex items-center justify-end gap-2 mt-1"
@@ -618,13 +796,19 @@ export default function ConsultantsPage() {
                                                             {consultant.name}
                                                         </h3>
                                                         <p
-                                                            className="text-sm text-gray-500"
+                                                            className="text-sm text-blue-600 font-medium"
                                                             data-oid="-01mz3w"
                                                         >
                                                             {consultant.specialty}
                                                         </p>
                                                         <p
-                                                            className="text-xs text-gray-400"
+                                                            className="text-xs text-gray-500 bg-gray-100 px-2 py-1 rounded-full inline-block"
+                                                            data-oid="subspecialty-tag"
+                                                        >
+                                                            {consultant.subspecialty}
+                                                        </p>
+                                                        <p
+                                                            className="text-xs text-gray-400 mt-1"
                                                             data-oid="d:kqoni"
                                                         >
                                                             {consultant.experience}

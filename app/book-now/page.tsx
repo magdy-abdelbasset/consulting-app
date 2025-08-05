@@ -6,6 +6,7 @@ interface Consultant {
     id: number;
     name: string;
     specialty: string;
+    subspecialty: string;
     rating: string;
     writtenPrice: string;
     voicePrice: string;
@@ -20,6 +21,7 @@ const consultants: Consultant[] = [
         id: 1,
         name: 'د. أحمد محمد',
         specialty: 'استشاري قانوني',
+        subspecialty: 'القانون التجاري',
         rating: '4.9',
         writtenPrice: '100',
         voicePrice: '200',
@@ -32,6 +34,7 @@ const consultants: Consultant[] = [
         id: 2,
         name: 'د. فاطمة علي',
         specialty: 'استشارية طبية',
+        subspecialty: 'الطب الباطني',
         rating: '4.8',
         writtenPrice: '120',
         voicePrice: '250',
@@ -44,6 +47,7 @@ const consultants: Consultant[] = [
         id: 3,
         name: 'م. سارة أحمد',
         specialty: 'استشارية تقنية',
+        subspecialty: 'تطوير التطبيقات',
         rating: '4.7',
         writtenPrice: '80',
         voicePrice: '160',
@@ -56,6 +60,7 @@ const consultants: Consultant[] = [
         id: 4,
         name: 'د. محمد حسن',
         specialty: 'استشاري مالي',
+        subspecialty: 'الاستثمار والأسواق المالية',
         rating: '4.9',
         writtenPrice: '110',
         voicePrice: '220',
@@ -233,10 +238,16 @@ export default function BookNowPage() {
                                                             {consultant.name}
                                                         </h3>
                                                         <p
-                                                            className="text-sm text-gray-500"
+                                                            className="text-sm text-blue-600 font-medium"
                                                             data-oid="5ire.xf"
                                                         >
                                                             {consultant.specialty}
+                                                        </p>
+                                                        <p
+                                                            className="text-xs text-gray-500 bg-gray-100 px-2 py-1 rounded-full inline-block mb-1"
+                                                            data-oid="subspecialty-booking"
+                                                        >
+                                                            {consultant.subspecialty}
                                                         </p>
                                                         <p
                                                             className="text-xs text-gray-400"
