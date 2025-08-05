@@ -210,35 +210,35 @@ export default function ChatPage() {
     return (
         <div
             className="min-h-screen bg-gray-50 flex justify-center items-center p-4"
-            data-oid="v.xn4ww"
+            data-oid="plekq:1"
         >
             {/* Mobile Phone Frame */}
             <div
                 className="w-80 h-[680px] bg-black rounded-[3rem] p-2 shadow-2xl"
-                data-oid="oq:.nub"
+                data-oid=":flaf_n"
             >
                 <div
                     className="w-full h-full bg-white rounded-[2.5rem] overflow-hidden flex flex-col"
-                    data-oid="xnhas7y"
+                    data-oid="a.u_0oq"
                 >
                     {/* Status Bar */}
                     <div
                         className="flex justify-between items-center px-6 py-2 text-sm font-medium"
-                        data-oid="udpa8tz"
+                        data-oid="di--crn"
                     >
-                        <span data-oid="_u8jc:w">9:41</span>
-                        <div className="flex gap-1" data-oid="abt3unj">
+                        <span data-oid="ojoqao5">9:41</span>
+                        <div className="flex gap-1" data-oid="ixpkw1n">
                             <div
                                 className="w-4 h-2 bg-green-500 rounded-sm"
-                                data-oid="w8pvljd"
+                                data-oid="0rb:lfr"
                             ></div>
                             <div
                                 className="w-4 h-2 bg-gray-300 rounded-sm"
-                                data-oid="e.d38pl"
+                                data-oid="37z1s1i"
                             ></div>
                             <div
                                 className="w-4 h-2 bg-gray-300 rounded-sm"
-                                data-oid="xsdqol-"
+                                data-oid=".wpsbas"
                             ></div>
                         </div>
                     </div>
@@ -246,106 +246,106 @@ export default function ChatPage() {
                     {/* Header */}
                     <div
                         className="px-6 py-4 bg-gradient-to-r from-blue-600 to-purple-600 text-white"
-                        data-oid="qrg7tlc"
+                        data-oid="ad08wep"
                     >
-                        <div className="flex items-center justify-between" data-oid="pv4-3j0">
+                        <div className="flex items-center justify-between" data-oid="6epy22f">
                             {selectedChat ? (
                                 <>
                                     <button
                                         onClick={() => setSelectedChat(null)}
                                         className="text-white"
-                                        data-oid="z6j_24d"
+                                        data-oid="6yt15xp"
                                     >
                                         <svg
                                             className="w-6 h-6"
                                             fill="none"
                                             stroke="currentColor"
                                             viewBox="0 0 24 24"
-                                            data-oid="sxmxn1l"
+                                            data-oid=".oe1:yo"
                                         >
                                             <path
                                                 strokeLinecap="round"
                                                 strokeLinejoin="round"
                                                 strokeWidth={2}
                                                 d="M15 19l-7-7 7-7"
-                                                data-oid="daqwhij"
+                                                data-oid="_sl30ki"
                                             />
                                         </svg>
                                     </button>
-                                    <div className="flex items-center gap-3" data-oid="5v95wzl">
-                                        <div className="text-right" data-oid="vp_o_s3">
-                                            <h1 className="text-lg font-bold" data-oid="a13biql">
+                                    <div className="flex items-center gap-3" data-oid="ed0lhwm">
+                                        <div className="text-right" data-oid="p:6gmyp">
+                                            <h1 className="text-lg font-bold" data-oid="l_ps1md">
                                                 {selectedChat.consultantName}
                                             </h1>
-                                            <p className="text-blue-100 text-xs" data-oid="4dqhgjh">
+                                            <p className="text-blue-100 text-xs" data-oid="p:zl9c_">
                                                 {selectedChat.isOnline ? 'متاح الآن' : 'غير متاح'}
                                             </p>
                                         </div>
-                                        <div className="relative" data-oid="jvfbq:3">
+                                        <div className="relative" data-oid="qj5f4kc">
                                             <div
                                                 className="w-10 h-10 bg-white bg-opacity-20 rounded-full flex items-center justify-center text-white font-bold"
-                                                data-oid="g2ky9-n"
+                                                data-oid="5edj075"
                                             >
                                                 {selectedChat.consultantAvatar}
                                             </div>
                                             <div
                                                 className={`absolute -bottom-1 -right-1 w-3 h-3 rounded-full border-2 border-white ${selectedChat.isOnline ? 'bg-green-500' : 'bg-gray-400'}`}
-                                                data-oid="dbu5e9g"
+                                                data-oid="ph6pv:c"
                                             ></div>
                                         </div>
                                     </div>
-                                    <div className="w-6" data-oid=":xs5g8:"></div>
+                                    <div className="w-6" data-oid="ac:sap7"></div>
                                 </>
                             ) : (
                                 <>
                                     <button
                                         onClick={() => window.history.back()}
                                         className="text-white"
-                                        data-oid="wg4.bu2"
+                                        data-oid="a0fea5d"
                                     >
                                         <svg
                                             className="w-6 h-6"
                                             fill="none"
                                             stroke="currentColor"
                                             viewBox="0 0 24 24"
-                                            data-oid="xf9vp:s"
+                                            data-oid="prolw_i"
                                         >
                                             <path
                                                 strokeLinecap="round"
                                                 strokeLinejoin="round"
                                                 strokeWidth={2}
                                                 d="M15 19l-7-7 7-7"
-                                                data-oid="q:_5p9w"
+                                                data-oid="ijsq2gp"
                                             />
                                         </svg>
                                     </button>
-                                    <h1 className="text-xl font-bold" data-oid=".39vbzh">
+                                    <h1 className="text-xl font-bold" data-oid="f3.mshv">
                                         المحادثات
                                     </h1>
-                                    <div className="w-6" data-oid="dwkh-rj"></div>
+                                    <div className="w-6" data-oid="01rze3e"></div>
                                 </>
                             )}
                         </div>
                     </div>
 
                     {/* Main Content */}
-                    <div className="flex-1 overflow-hidden flex flex-col" data-oid="uffj4d1">
+                    <div className="flex-1 overflow-hidden flex flex-col" data-oid="81.yu04">
                         {!selectedChat ? (
                             /* Chat List */
                             <>
                                 {/* Search Bar */}
                                 <div
                                     className="p-4 bg-white border-b border-gray-200"
-                                    data-oid="hi_r6ac"
+                                    data-oid="hon0l_:"
                                 >
-                                    <div className="relative" data-oid="4hfuyiq">
+                                    <div className="relative" data-oid="g4ghjuk">
                                         <input
                                             type="text"
                                             placeholder="ابحث في المحادثات..."
                                             value={searchTerm}
                                             onChange={(e) => setSearchTerm(e.target.value)}
                                             className="w-full p-3 pr-10 border border-gray-200 rounded-xl bg-gray-50 text-right text-sm"
-                                            data-oid="-nescpm"
+                                            data-oid="ncojar."
                                         />
 
                                         <svg
@@ -353,35 +353,35 @@ export default function ChatPage() {
                                             fill="none"
                                             stroke="currentColor"
                                             viewBox="0 0 24 24"
-                                            data-oid=":gf1nrx"
+                                            data-oid="w3y63dn"
                                         >
                                             <path
                                                 strokeLinecap="round"
                                                 strokeLinejoin="round"
                                                 strokeWidth={2}
                                                 d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
-                                                data-oid="5d7f-4t"
+                                                data-oid="0srk7b6"
                                             />
                                         </svg>
                                     </div>
                                 </div>
 
                                 {/* Chat List */}
-                                <div className="flex-1 overflow-y-auto" data-oid="lgw-4t.">
+                                <div className="flex-1 overflow-y-auto" data-oid="z8f_ilz">
                                     {filteredChats.length === 0 ? (
                                         <div
                                             className="flex flex-col items-center justify-center h-full text-gray-500"
-                                            data-oid="0ay0dx1"
+                                            data-oid="x8_ekqi"
                                         >
-                                            <div className="text-4xl mb-4" data-oid="ovie.-w">
+                                            <div className="text-4xl mb-4" data-oid="u_.4s8x">
                                                 💬
                                             </div>
-                                            <p className="text-center" data-oid="uwhd61d">
+                                            <p className="text-center" data-oid="_aeldfy">
                                                 لا توجد محادثات
                                             </p>
                                             <p
                                                 className="text-sm text-center mt-2"
-                                                data-oid="4blat2s"
+                                                data-oid="u.iz-u3"
                                             >
                                                 ابدأ محادثة جديدة مع أحد المستشارين
                                             </p>
@@ -389,56 +389,56 @@ export default function ChatPage() {
                                     ) : (
                                         <div
                                             className="divide-y divide-gray-100"
-                                            data-oid="vke9:6b"
+                                            data-oid="sbqcwhq"
                                         >
                                             {filteredChats.map((chat) => (
                                                 <div
                                                     key={chat.id}
                                                     className="p-4 hover:bg-gray-50 cursor-pointer transition-colors"
                                                     onClick={() => setSelectedChat(chat)}
-                                                    data-oid="v_2u:w5"
+                                                    data-oid=":r1ujrd"
                                                 >
                                                     <div
                                                         className="flex items-center gap-3"
-                                                        data-oid="3e1k3hs"
+                                                        data-oid="fqo-599"
                                                     >
                                                         <div
                                                             className="relative"
-                                                            data-oid="a5pkvif"
+                                                            data-oid="-7qlqv-"
                                                         >
                                                             <div
                                                                 className="w-12 h-12 bg-gradient-to-br from-blue-400 to-purple-500 rounded-full flex items-center justify-center text-white font-bold"
-                                                                data-oid="vxw2:2n"
+                                                                data-oid="e9nd9up"
                                                             >
                                                                 {chat.consultantAvatar}
                                                             </div>
                                                             <div
                                                                 className={`absolute -bottom-1 -right-1 w-4 h-4 rounded-full border-2 border-white ${chat.isOnline ? 'bg-green-500' : 'bg-gray-400'}`}
-                                                                data-oid="5:evbt4"
+                                                                data-oid="8.sprrs"
                                                             ></div>
                                                         </div>
                                                         <div
                                                             className="flex-1 text-right"
-                                                            data-oid=":el8.-y"
+                                                            data-oid="3z2onw8"
                                                         >
                                                             <div
                                                                 className="flex items-center justify-between mb-1"
-                                                                data-oid="09l6q_5"
+                                                                data-oid=".68anlw"
                                                             >
                                                                 <div
                                                                     className="flex items-center gap-2"
-                                                                    data-oid="nwv.tiw"
+                                                                    data-oid="hyedh38"
                                                                 >
                                                                     <span
                                                                         className="text-xs text-gray-500"
-                                                                        data-oid="3vaku0c"
+                                                                        data-oid="xrh8fvf"
                                                                     >
                                                                         {chat.lastMessageTime}
                                                                     </span>
                                                                     {chat.unreadCount > 0 && (
                                                                         <span
                                                                             className="bg-blue-600 text-white text-xs rounded-full w-5 h-5 flex items-center justify-center"
-                                                                            data-oid="v.jszpc"
+                                                                            data-oid="udanui."
                                                                         >
                                                                             {chat.unreadCount}
                                                                         </span>
@@ -446,20 +446,20 @@ export default function ChatPage() {
                                                                 </div>
                                                                 <h3
                                                                     className="font-bold text-gray-800"
-                                                                    data-oid="dnu6d-z"
+                                                                    data-oid="om9pps6"
                                                                 >
                                                                     {chat.consultantName}
                                                                 </h3>
                                                             </div>
                                                             <p
                                                                 className="text-sm text-gray-500 mb-1"
-                                                                data-oid="d497t8x"
+                                                                data-oid="1v.k1ci"
                                                             >
                                                                 {chat.consultantSpecialty}
                                                             </p>
                                                             <p
                                                                 className="text-sm text-gray-600 truncate"
-                                                                data-oid="klixim2"
+                                                                data-oid=":ek9t6a"
                                                             >
                                                                 {chat.lastMessage}
                                                             </p>
@@ -477,13 +477,13 @@ export default function ChatPage() {
                                 {/* Messages */}
                                 <div
                                     className="flex-1 overflow-y-auto p-4 space-y-4"
-                                    data-oid=":q-1m1s"
+                                    data-oid="t25eu5_"
                                 >
                                     {selectedChat.messages.map((message) => (
                                         <div
                                             key={message.id}
                                             className={`flex ${message.isFromUser ? 'justify-start' : 'justify-end'}`}
-                                            data-oid=":7eguwf"
+                                            data-oid="-mvb.al"
                                         >
                                             <div
                                                 className={`max-w-xs lg:max-w-md px-4 py-2 rounded-2xl ${
@@ -491,9 +491,9 @@ export default function ChatPage() {
                                                         ? 'bg-blue-600 text-white'
                                                         : 'bg-gray-200 text-gray-800'
                                                 }`}
-                                                data-oid="o.qug7j"
+                                                data-oid="m_4-3.r"
                                             >
-                                                <p className="text-sm" data-oid="jbcnzbw">
+                                                <p className="text-sm" data-oid="ufkg83j">
                                                     {message.message}
                                                 </p>
                                                 <p
@@ -502,7 +502,7 @@ export default function ChatPage() {
                                                             ? 'text-blue-100'
                                                             : 'text-gray-500'
                                                     }`}
-                                                    data-oid="8h.fdxg"
+                                                    data-oid="3qccbgo"
                                                 >
                                                     {message.timestamp}
                                                 </p>
@@ -514,45 +514,45 @@ export default function ChatPage() {
                                 {/* Message Input */}
                                 <div
                                     className="p-4 bg-white border-t border-gray-200"
-                                    data-oid="grsb.ag"
+                                    data-oid="artx6n_"
                                 >
-                                    <div className="flex items-center gap-2" data-oid="ki5aq_4">
+                                    <div className="flex items-center gap-2" data-oid="zpl0qrw">
                                         <button
                                             onClick={handleSendMessage}
                                             disabled={!newMessage.trim()}
                                             className="bg-blue-600 text-white p-2 rounded-full disabled:opacity-50 disabled:cursor-not-allowed"
-                                            data-oid="ym2qgys"
+                                            data-oid="7b3nci6"
                                         >
                                             <svg
                                                 className="w-5 h-5 transform rotate-180"
                                                 fill="none"
                                                 stroke="currentColor"
                                                 viewBox="0 0 24 24"
-                                                data-oid="5gl5r-h"
+                                                data-oid="t:xz4c4"
                                             >
                                                 <path
                                                     strokeLinecap="round"
                                                     strokeLinejoin="round"
                                                     strokeWidth={2}
                                                     d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"
-                                                    data-oid="idtksbq"
+                                                    data-oid="31de-ez"
                                                 />
                                             </svg>
                                         </button>
-                                        <button className="text-gray-400 p-2" data-oid="3wwy1ej">
+                                        <button className="text-gray-400 p-2" data-oid="d6969:l">
                                             <svg
                                                 className="w-5 h-5"
                                                 fill="none"
                                                 stroke="currentColor"
                                                 viewBox="0 0 24 24"
-                                                data-oid="sdvg8qw"
+                                                data-oid="bug8c05"
                                             >
                                                 <path
                                                     strokeLinecap="round"
                                                     strokeLinejoin="round"
                                                     strokeWidth={2}
                                                     d="M15.172 7l-6.586 6.586a2 2 0 102.828 2.828l6.414-6.586a4 4 0 00-5.656-5.656l-6.415 6.585a6 6 0 108.486 8.486L20.5 13"
-                                                    data-oid="n_7ss80"
+                                                    data-oid="z.:a4i."
                                                 />
                                             </svg>
                                         </button>
@@ -565,7 +565,7 @@ export default function ChatPage() {
                                             }
                                             placeholder="اكتب رسالتك..."
                                             className="flex-1 p-3 border border-gray-200 rounded-full text-right text-sm focus:outline-none focus:border-blue-500"
-                                            data-oid="4xwzuyh"
+                                            data-oid="bcmuym."
                                         />
                                     </div>
                                 </div>
