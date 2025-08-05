@@ -673,7 +673,11 @@ export default function Page() {
                                 <div className="space-y-3" data-oid="hddij_u">
                                     {[
                                         { icon: '👤', title: 'الملف الشخصي', link: '/profile' },
-                                        { icon: '📋', title: 'سجل الاستشارات', link: null },
+                                        {
+                                            icon: '📋',
+                                            title: 'سجل الاستشارات',
+                                            link: '/consultation-history',
+                                        },
                                         { icon: '💳', title: 'طرق الدفع', link: null },
                                         { icon: '🔔', title: 'الإشعارات', link: null },
                                         { icon: '❓', title: 'المساعدة والدعم', link: null },
