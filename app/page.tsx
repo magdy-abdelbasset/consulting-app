@@ -330,6 +330,238 @@ export default function Page() {
                             </div>
                         )}
 
+                        {activeTab === 'chat' && (
+                            <div className="p-6" data-oid="chat-tab">
+                                <div className="text-center mb-6" data-oid="xkfvd58">
+                                    <div className="text-4xl mb-4" data-oid="kxm:45c">
+                                        💬
+                                    </div>
+                                    <h2 className="text-lg font-bold mb-2" data-oid="l1ok1ho">
+                                        المحادثات
+                                    </h2>
+                                    <p className="text-gray-500 text-sm" data-oid="i-._rx8">
+                                        تواصل مع المستشارين واحصل على إجابات فورية
+                                    </p>
+                                </div>
+
+                                <div className="space-y-4" data-oid="ph1euh4">
+                                    {/* Recent Chats Preview */}
+                                    <div
+                                        className="bg-white rounded-xl p-4 shadow-sm border border-gray-100"
+                                        data-oid="0mgav43"
+                                    >
+                                        <div
+                                            className="flex items-center justify-between mb-3"
+                                            data-oid="::n_e:n"
+                                        >
+                                            <button
+                                                onClick={() => (window.location.href = '/chat')}
+                                                className="text-blue-600 text-sm font-medium"
+                                                data-oid="jh2.e30"
+                                            >
+                                                عرض الكل
+                                            </button>
+                                            <h3
+                                                className="font-bold text-gray-800 text-right"
+                                                data-oid="i5fmt7p"
+                                            >
+                                                المحادثات الأخيرة
+                                            </h3>
+                                        </div>
+
+                                        <div className="space-y-3" data-oid=".7skr42">
+                                            {[
+                                                {
+                                                    name: 'د. أحمد محمد',
+                                                    specialty: 'استشاري قانوني',
+                                                    lastMessage:
+                                                        'شكراً لك، سأراجع الوثائق وأرد عليك قريباً',
+                                                    time: '10:30 ص',
+                                                    unread: 0,
+                                                    isOnline: true,
+                                                    avatar: 'أ',
+                                                },
+                                                {
+                                                    name: 'د. فاطمة علي',
+                                                    specialty: 'استشارية طبية',
+                                                    lastMessage:
+                                                        'أنصحك بإجراء الفحوصات التي ذكرتها',
+                                                    time: 'أمس',
+                                                    unread: 2,
+                                                    isOnline: false,
+                                                    avatar: 'ف',
+                                                },
+                                            ].map((chat, index) => (
+                                                <div
+                                                    key={index}
+                                                    className="flex items-center gap-3 p-3 hover:bg-gray-50 rounded-lg cursor-pointer"
+                                                    onClick={() => (window.location.href = '/chat')}
+                                                    data-oid="b7ez0ob"
+                                                >
+                                                    <div className="relative" data-oid="x4t8x.b">
+                                                        <div
+                                                            className="w-10 h-10 bg-gradient-to-br from-blue-400 to-purple-500 rounded-full flex items-center justify-center text-white font-bold text-sm"
+                                                            data-oid="i-v1ks0"
+                                                        >
+                                                            {chat.avatar}
+                                                        </div>
+                                                        <div
+                                                            className={`absolute -bottom-1 -right-1 w-3 h-3 rounded-full border-2 border-white ${chat.isOnline ? 'bg-green-500' : 'bg-gray-400'}`}
+                                                            data-oid="0w2vwiz"
+                                                        ></div>
+                                                    </div>
+                                                    <div
+                                                        className="flex-1 text-right"
+                                                        data-oid="cb.tr5w"
+                                                    >
+                                                        <div
+                                                            className="flex items-center justify-between mb-1"
+                                                            data-oid="gzc-cdk"
+                                                        >
+                                                            <div
+                                                                className="flex items-center gap-2"
+                                                                data-oid="ko8aoi6"
+                                                            >
+                                                                <span
+                                                                    className="text-xs text-gray-500"
+                                                                    data-oid="kaa2r6e"
+                                                                >
+                                                                    {chat.time}
+                                                                </span>
+                                                                {chat.unread > 0 && (
+                                                                    <span
+                                                                        className="bg-blue-600 text-white text-xs rounded-full w-4 h-4 flex items-center justify-center"
+                                                                        data-oid="vfuo.pn"
+                                                                    >
+                                                                        {chat.unread}
+                                                                    </span>
+                                                                )}
+                                                            </div>
+                                                            <h4
+                                                                className="font-bold text-gray-800 text-sm"
+                                                                data-oid="bbbegbj"
+                                                            >
+                                                                {chat.name}
+                                                            </h4>
+                                                        </div>
+                                                        <p
+                                                            className="text-xs text-gray-500 mb-1"
+                                                            data-oid="5-thlp6"
+                                                        >
+                                                            {chat.specialty}
+                                                        </p>
+                                                        <p
+                                                            className="text-xs text-gray-600 truncate"
+                                                            data-oid="fp6b3k5"
+                                                        >
+                                                            {chat.lastMessage}
+                                                        </p>
+                                                    </div>
+                                                </div>
+                                            ))}
+                                        </div>
+                                    </div>
+
+                                    {/* Quick Actions */}
+                                    <div
+                                        className="bg-white rounded-xl p-4 shadow-sm border border-gray-100"
+                                        data-oid="bk1vw13"
+                                    >
+                                        <h3
+                                            className="font-bold text-gray-800 mb-3 text-right"
+                                            data-oid="q7ohb97"
+                                        >
+                                            إجراءات سريعة
+                                        </h3>
+                                        <div className="space-y-2" data-oid="9_20o_e">
+                                            <button
+                                                onClick={() =>
+                                                    (window.location.href = '/consultants')
+                                                }
+                                                className="w-full flex items-center justify-between p-3 bg-blue-50 rounded-lg hover:bg-blue-100 transition-colors"
+                                                data-oid="cq85ljy"
+                                            >
+                                                <svg
+                                                    className="w-5 h-5 text-blue-600"
+                                                    fill="none"
+                                                    stroke="currentColor"
+                                                    viewBox="0 0 24 24"
+                                                    data-oid="1-wn1ee"
+                                                >
+                                                    <path
+                                                        strokeLinecap="round"
+                                                        strokeLinejoin="round"
+                                                        strokeWidth={2}
+                                                        d="M12 6v6m0 0v6m0-6h6m-6 0H6"
+                                                        data-oid="09l0vfo"
+                                                    />
+                                                </svg>
+                                                <span
+                                                    className="text-blue-600 font-medium"
+                                                    data-oid="yyxax-a"
+                                                >
+                                                    بدء محادثة جديدة
+                                                </span>
+                                            </button>
+                                            <button
+                                                onClick={() => (window.location.href = '/chat')}
+                                                className="w-full flex items-center justify-between p-3 bg-gray-50 rounded-lg hover:bg-gray-100 transition-colors"
+                                                data-oid="gu7.qz7"
+                                            >
+                                                <svg
+                                                    className="w-5 h-5 text-gray-600"
+                                                    fill="none"
+                                                    stroke="currentColor"
+                                                    viewBox="0 0 24 24"
+                                                    data-oid="ln1w7lo"
+                                                >
+                                                    <path
+                                                        strokeLinecap="round"
+                                                        strokeLinejoin="round"
+                                                        strokeWidth={2}
+                                                        d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"
+                                                        data-oid="4ff3e9y"
+                                                    />
+                                                </svg>
+                                                <span
+                                                    className="text-gray-600 font-medium"
+                                                    data-oid=":egy7iy"
+                                                >
+                                                    عرض جميع المحادثات
+                                                </span>
+                                            </button>
+                                        </div>
+                                    </div>
+
+                                    {/* Chat Tips */}
+                                    <div
+                                        className="bg-gradient-to-r from-blue-50 to-purple-50 rounded-xl p-4 border border-blue-100"
+                                        data-oid="iqn_6:h"
+                                    >
+                                        <h3
+                                            className="font-bold text-gray-800 mb-2 text-right"
+                                            data-oid="5883l9:"
+                                        >
+                                            💡 نصائح للمحادثة
+                                        </h3>
+                                        <ul
+                                            className="text-sm text-gray-600 space-y-1 text-right"
+                                            data-oid="msbvawl"
+                                        >
+                                            <li data-oid="piq1x39">• كن واضحاً في وصف مشكلتك</li>
+                                            <li data-oid="h03f9zr">
+                                                • اطرح أسئلة محددة للحصول على إجابات دقيقة
+                                            </li>
+                                            <li data-oid="wjvw7wu">• احترم وقت المستشار</li>
+                                            <li data-oid="izjxqf.">
+                                                • احفظ المحادثات المهمة للرجوع إليها
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        )}
+
                         {activeTab === 'profile' && (
                             <div className="p-6" data-oid="izo9qez">
                                 <div className="text-center mb-6" data-oid="4hvnka0">
@@ -410,7 +642,15 @@ export default function Page() {
                             ].map((tab) => (
                                 <button
                                     key={tab.id}
-                                    onClick={() => setActiveTab(tab.id)}
+                                    onClick={() => {
+                                        if (tab.id === 'chat') {
+                                            // For chat, we can either show the tab content or navigate to dedicated page
+                                            setActiveTab(tab.id);
+                                            // Alternatively: window.location.href = '/chat';
+                                        } else {
+                                            setActiveTab(tab.id);
+                                        }
+                                    }}
                                     className={`flex flex-col items-center py-2 px-3 rounded-lg ${
                                         activeTab === tab.id
                                             ? 'text-blue-600 bg-blue-50'
