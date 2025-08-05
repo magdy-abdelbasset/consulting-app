@@ -7,7 +7,8 @@ interface Consultant {
     name: string;
     specialty: string;
     rating: string;
-    price: string;
+    writtenPrice: string;
+    voicePrice: string;
     avatar: string;
     experience: string;
     description: string;
@@ -20,7 +21,8 @@ const consultants: Consultant[] = [
         name: 'د. أحمد محمد',
         specialty: 'استشاري قانوني',
         rating: '4.9',
-        price: '150',
+        writtenPrice: '100',
+        voicePrice: '200',
         avatar: 'أ',
         experience: '15 سنة خبرة',
         description: 'متخصص في القانون التجاري والمدني مع خبرة واسعة في حل النزاعات',
@@ -31,7 +33,8 @@ const consultants: Consultant[] = [
         name: 'د. فاطمة علي',
         specialty: 'استشارية طبية',
         rating: '4.8',
-        price: '200',
+        writtenPrice: '120',
+        voicePrice: '250',
         avatar: 'ف',
         experience: '12 سنة خبرة',
         description: 'طبيبة باطنية متخصصة في الأمراض المزمنة والتشخيص المبكر',
@@ -42,7 +45,8 @@ const consultants: Consultant[] = [
         name: 'م. سارة أحمد',
         specialty: 'استشارية تقنية',
         rating: '4.7',
-        price: '120',
+        writtenPrice: '80',
+        voicePrice: '160',
         avatar: 'س',
         experience: '8 سنوات خبرة',
         description: 'مهندسة برمجيات متخصصة في تطوير التطبيقات والحلول التقنية',
@@ -53,7 +57,8 @@ const consultants: Consultant[] = [
         name: 'د. محمد حسن',
         specialty: 'استشاري مالي',
         rating: '4.9',
-        price: '180',
+        writtenPrice: '110',
+        voicePrice: '220',
         avatar: 'م',
         experience: '20 سنة خبرة',
         description: 'خبير في الاستثمار والتخطيط المالي وإدارة المحافظ الاستثمارية',
@@ -65,7 +70,7 @@ export default function BookNowPage() {
     const [selectedConsultant, setSelectedConsultant] = useState<Consultant | null>(null);
     const [selectedDate, setSelectedDate] = useState('');
     const [selectedTime, setSelectedTime] = useState('');
-    const [consultationType, setConsultationType] = useState('video');
+    const [consultationType, setConsultationType] = useState('written');
     const [showBookingForm, setShowBookingForm] = useState(false);
     const [bookingDetails, setBookingDetails] = useState({
         name: '',
@@ -243,7 +248,7 @@ export default function BookNowPage() {
                                                 </div>
                                                 <div className="text-right" data-oid="qy_x9jv">
                                                     <div
-                                                        className="flex items-center gap-1 mb-1"
+                                                        className="flex items-center gap-1 mb-2"
                                                         data-oid="t:scukz"
                                                     >
                                                         <span
@@ -260,10 +265,45 @@ export default function BookNowPage() {
                                                         </span>
                                                     </div>
                                                     <div
-                                                        className="text-lg font-bold text-blue-600"
-                                                        data-oid="yoi7afd"
+                                                        className="text-right space-y-1"
+                                                        data-oid="oztnhru"
                                                     >
-                                                        {consultant.price} ريال
+                                                        <div
+                                                            className="text-sm text-gray-600"
+                                                            data-oid="rg96jxh"
+                                                        >
+                                                            <span
+                                                                className="font-medium text-blue-600"
+                                                                data-oid="32jkuas"
+                                                            >
+                                                                {consultant.writtenPrice} ريال
+                                                            </span>
+                                                            <span
+                                                                className="text-xs"
+                                                                data-oid="j8euo3u"
+                                                            >
+                                                                {' '}
+                                                                كتابية
+                                                            </span>
+                                                        </div>
+                                                        <div
+                                                            className="text-sm text-gray-600"
+                                                            data-oid="11w5u:1"
+                                                        >
+                                                            <span
+                                                                className="font-medium text-blue-600"
+                                                                data-oid="wgtys.k"
+                                                            >
+                                                                {consultant.voicePrice} ريال
+                                                            </span>
+                                                            <span
+                                                                className="text-xs"
+                                                                data-oid="e_-:2z."
+                                                            >
+                                                                {' '}
+                                                                صوتية
+                                                            </span>
+                                                        </div>
                                                     </div>
                                                 </div>
                                             </div>
@@ -386,18 +426,18 @@ export default function BookNowPage() {
                                         </h3>
                                         <div className="space-y-3" data-oid="ij17vsu">
                                             <label
-                                                className={`flex items-center justify-between p-3 rounded-xl border-2 cursor-pointer ${
-                                                    consultationType === 'video'
+                                                className={`flex items-center justify-between p-4 rounded-xl border-2 cursor-pointer transition-all ${
+                                                    consultationType === 'written'
                                                         ? 'border-blue-500 bg-blue-50'
-                                                        : 'border-gray-200'
+                                                        : 'border-gray-200 hover:border-gray-300'
                                                 }`}
                                                 data-oid="ni.02h1"
                                             >
                                                 <input
                                                     type="radio"
                                                     name="consultationType"
-                                                    value="video"
-                                                    checked={consultationType === 'video'}
+                                                    value="written"
+                                                    checked={consultationType === 'written'}
                                                     onChange={(e) =>
                                                         setConsultationType(e.target.value)
                                                     }
@@ -406,30 +446,56 @@ export default function BookNowPage() {
                                                 />
 
                                                 <div className="text-right" data-oid="g79zfw2">
-                                                    <div className="font-medium" data-oid="4c9_rga">
-                                                        مكالمة فيديو
+                                                    <div
+                                                        className="flex items-center gap-2 mb-1"
+                                                        data-oid="ataoz0h"
+                                                    >
+                                                        <span
+                                                            className="text-lg"
+                                                            data-oid="lsjjykt"
+                                                        >
+                                                            📝
+                                                        </span>
+                                                        <div
+                                                            className="font-medium text-lg"
+                                                            data-oid="4c9_rga"
+                                                        >
+                                                            استشارة كتابية
+                                                        </div>
                                                     </div>
                                                     <div
                                                         className="text-sm text-gray-500"
                                                         data-oid=".581afl"
                                                     >
-                                                        استشارة مباشرة عبر الفيديو
+                                                        احصل على استشارة مكتوبة مفصلة من المستشار
+                                                    </div>
+                                                    <div
+                                                        className="text-xs text-blue-600 mt-1 font-medium"
+                                                        data-oid="9bws.nw"
+                                                    >
+                                                        • رد خلال 24 ساعة
+                                                    </div>
+                                                    <div
+                                                        className="text-xs text-blue-600 font-medium"
+                                                        data-oid="-ciwxn5"
+                                                    >
+                                                        • تقرير مفصل ومكتوب
                                                     </div>
                                                 </div>
                                             </label>
                                             <label
-                                                className={`flex items-center justify-between p-3 rounded-xl border-2 cursor-pointer ${
-                                                    consultationType === 'audio'
+                                                className={`flex items-center justify-between p-4 rounded-xl border-2 cursor-pointer transition-all ${
+                                                    consultationType === 'voice'
                                                         ? 'border-blue-500 bg-blue-50'
-                                                        : 'border-gray-200'
+                                                        : 'border-gray-200 hover:border-gray-300'
                                                 }`}
                                                 data-oid="rpdmoix"
                                             >
                                                 <input
                                                     type="radio"
                                                     name="consultationType"
-                                                    value="audio"
-                                                    checked={consultationType === 'audio'}
+                                                    value="voice"
+                                                    checked={consultationType === 'voice'}
                                                     onChange={(e) =>
                                                         setConsultationType(e.target.value)
                                                     }
@@ -438,46 +504,40 @@ export default function BookNowPage() {
                                                 />
 
                                                 <div className="text-right" data-oid="qhti0y-">
-                                                    <div className="font-medium" data-oid=":s0j4my">
-                                                        مكالمة صوتية
+                                                    <div
+                                                        className="flex items-center gap-2 mb-1"
+                                                        data-oid="rv51vo:"
+                                                    >
+                                                        <span
+                                                            className="text-lg"
+                                                            data-oid="iakz5.2"
+                                                        >
+                                                            📞
+                                                        </span>
+                                                        <div
+                                                            className="font-medium text-lg"
+                                                            data-oid=":s0j4my"
+                                                        >
+                                                            مكالمة صوتية
+                                                        </div>
                                                     </div>
                                                     <div
                                                         className="text-sm text-gray-500"
                                                         data-oid="vzo1.o4"
                                                     >
-                                                        استشارة صوتية فقط
-                                                    </div>
-                                                </div>
-                                            </label>
-                                            <label
-                                                className={`flex items-center justify-between p-3 rounded-xl border-2 cursor-pointer ${
-                                                    consultationType === 'chat'
-                                                        ? 'border-blue-500 bg-blue-50'
-                                                        : 'border-gray-200'
-                                                }`}
-                                                data-oid="8d:g4ul"
-                                            >
-                                                <input
-                                                    type="radio"
-                                                    name="consultationType"
-                                                    value="chat"
-                                                    checked={consultationType === 'chat'}
-                                                    onChange={(e) =>
-                                                        setConsultationType(e.target.value)
-                                                    }
-                                                    className="text-blue-600"
-                                                    data-oid="69:4.bg"
-                                                />
-
-                                                <div className="text-right" data-oid="_3d50wo">
-                                                    <div className="font-medium" data-oid="hv:_hfg">
-                                                        محادثة نصية
+                                                        تحدث مباشرة مع المستشار عبر مكالمة صوتية
                                                     </div>
                                                     <div
-                                                        className="text-sm text-gray-500"
-                                                        data-oid="j0z3r:k"
+                                                        className="text-xs text-blue-600 mt-1 font-medium"
+                                                        data-oid="2cyt6kx"
                                                     >
-                                                        استشارة عبر الرسائل النصية
+                                                        • مكالمة مباشرة في الوقت المحدد
+                                                    </div>
+                                                    <div
+                                                        className="text-xs text-blue-600 font-medium"
+                                                        data-oid="zcs0_zl"
+                                                    >
+                                                        • مدة المكالمة: 30 دقيقة
                                                     </div>
                                                 </div>
                                             </label>
@@ -492,7 +552,11 @@ export default function BookNowPage() {
                                         className="w-full bg-gradient-to-r from-blue-600 to-purple-600 text-white py-4 rounded-xl font-bold text-lg shadow-lg hover:shadow-xl transition-all"
                                         data-oid="j7yoq:c"
                                     >
-                                        متابعة الحجز - {selectedConsultant.price} ريال
+                                        متابعة الحجز -{' '}
+                                        {consultationType === 'written'
+                                            ? selectedConsultant.writtenPrice
+                                            : selectedConsultant.voicePrice}{' '}
+                                        ريال
                                     </button>
                                 )}
                             </>
@@ -531,15 +595,16 @@ export default function BookNowPage() {
                                         </p>
                                         <p data-oid="b:5j31.">
                                             <strong data-oid="3guo5do">نوع الاستشارة:</strong>{' '}
-                                            {consultationType === 'video'
-                                                ? 'مكالمة فيديو'
-                                                : consultationType === 'audio'
-                                                  ? 'مكالمة صوتية'
-                                                  : 'محادثة نصية'}
+                                            {consultationType === 'written'
+                                                ? 'استشارة كتابية'
+                                                : 'مكالمة صوتية'}
                                         </p>
                                         <p data-oid="ruof1gl">
                                             <strong data-oid="72.wj_1">التكلفة:</strong>{' '}
-                                            {selectedConsultant?.price} ريال
+                                            {consultationType === 'written'
+                                                ? selectedConsultant?.writtenPrice
+                                                : selectedConsultant?.voicePrice}{' '}
+                                            ريال
                                         </p>
                                     </div>
                                 </div>
