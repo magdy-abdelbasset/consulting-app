@@ -349,17 +349,22 @@ export default function Page() {
 
                                 <div className="space-y-3" data-oid="w-f6x54">
                                     {[
-                                        { icon: '👤', title: 'الملف الشخصي' },
-                                        { icon: '📋', title: 'سجل الاستشارات' },
-                                        { icon: '💳', title: 'طرق الدفع' },
-                                        { icon: '🔔', title: 'الإشعارات' },
-                                        { icon: '❓', title: 'المساعدة والدعم' },
-                                        { icon: '⚙️', title: 'الإعدادات' },
+                                        { icon: '👤', title: 'الملف الشخصي', link: '/profile' },
+                                        { icon: '📋', title: 'سجل الاستشارات', link: null },
+                                        { icon: '💳', title: 'طرق الدفع', link: null },
+                                        { icon: '🔔', title: 'الإشعارات', link: null },
+                                        { icon: '❓', title: 'المساعدة والدعم', link: null },
+                                        { icon: '⚙️', title: 'الإعدادات', link: null },
                                     ].map((item, index) => (
                                         <div
                                             key={index}
-                                            className="flex items-center justify-between p-4 bg-white rounded-xl border border-gray-100"
+                                            className="flex items-center justify-between p-4 bg-white rounded-xl border border-gray-100 cursor-pointer hover:bg-gray-50"
                                             data-oid="-ekomy1"
+                                            onClick={() => {
+                                                if (item.link) {
+                                                    window.location.href = item.link;
+                                                }
+                                            }}
                                         >
                                             <svg
                                                 className="w-5 h-5 text-gray-400"
