@@ -46,10 +46,65 @@ export default function Page() {
                         className="px-6 py-4 bg-gradient-to-r from-blue-600 to-purple-600 text-white"
                         data-oid="tp7axxi"
                     >
-                        <h1 className="text-xl font-bold text-center" data-oid="y5_2u3l">
-                            استشارتي
-                        </h1>
-                        <p className="text-center text-blue-100 text-sm mt-1" data-oid="8lxx1f8">
+                        <div className="flex items-center justify-between mb-2" data-oid="41hs5h3">
+                            <button
+                                onClick={() => (window.location.href = '/notifications')}
+                                className="relative text-white"
+                                data-oid=":2oasib"
+                            >
+                                <svg
+                                    className="w-6 h-6"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    viewBox="0 0 24 24"
+                                    data-oid="ubcv8qe"
+                                >
+                                    <path
+                                        strokeLinecap="round"
+                                        strokeLinejoin="round"
+                                        strokeWidth={2}
+                                        d="M15 17h5l-5 5v-5zM10.07 2.82l3.12 3.12M7.05 5.84l3.12 3.12M4.03 8.86l3.12 3.12M1.01 11.88l3.12 3.12"
+                                        data-oid="-j0qk5h"
+                                    />
+                                </svg>
+                                <div
+                                    className="absolute -top-1 -right-1 w-3 h-3 bg-red-500 rounded-full flex items-center justify-center"
+                                    data-oid="spekk:y"
+                                >
+                                    <span
+                                        className="text-xs text-white font-bold"
+                                        data-oid="2d5q5h3"
+                                    >
+                                        3
+                                    </span>
+                                </div>
+                            </button>
+                            <h1 className="text-xl font-bold" data-oid="y5_2u3l">
+                                استشارتي
+                            </h1>
+                            <button
+                                onClick={() => (window.location.href = '/reviews')}
+                                className="text-white"
+                                data-oid="v4-e__w"
+                            >
+                                <svg
+                                    className="w-6 h-6"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    viewBox="0 0 24 24"
+                                    data-oid="mbpnpn."
+                                >
+                                    <path
+                                        strokeLinecap="round"
+                                        strokeLinejoin="round"
+                                        strokeWidth={2}
+                                        d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"
+                                        data-oid="1ruunwx"
+                                    />
+                                </svg>
+                            </button>
+                        </div>
+                        <p className="text-center text-blue-100 text-sm" data-oid="8lxx1f8">
                             احصل على استشارة من الخبراء
                         </p>
                     </div>
@@ -146,6 +201,42 @@ export default function Page() {
                                                 </div>
                                             </div>
                                         ))}
+                                    </div>
+                                </div>
+
+                                {/* Quick Actions */}
+                                <div className="mb-6" data-oid="2lbzhfu">
+                                    <h2
+                                        className="text-lg font-bold text-right mb-3"
+                                        data-oid="1701p7t"
+                                    >
+                                        خدمات سريعة
+                                    </h2>
+                                    <div className="grid grid-cols-2 gap-3" data-oid="6l1s2z_">
+                                        <button
+                                            onClick={() => (window.location.href = '/payment')}
+                                            className="bg-gradient-to-r from-green-500 to-green-600 rounded-xl p-4 text-white text-center"
+                                            data-oid=".z5qn5d"
+                                        >
+                                            <div className="text-2xl mb-2" data-oid=":nah07u">
+                                                💳
+                                            </div>
+                                            <div className="text-sm font-medium" data-oid="1t1:y3n">
+                                                إدارة المدفوعات
+                                            </div>
+                                        </button>
+                                        <button
+                                            onClick={() => (window.location.href = '/reviews')}
+                                            className="bg-gradient-to-r from-yellow-500 to-orange-500 rounded-xl p-4 text-white text-center"
+                                            data-oid="w0k05md"
+                                        >
+                                            <div className="text-2xl mb-2" data-oid="xyvgtn:">
+                                                ⭐
+                                            </div>
+                                            <div className="text-sm font-medium" data-oid="2akh3zc">
+                                                التقييمات
+                                            </div>
+                                        </button>
                                     </div>
                                 </div>
 
