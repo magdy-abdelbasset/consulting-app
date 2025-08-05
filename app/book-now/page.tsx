@@ -77,6 +77,8 @@ export default function BookNowPage() {
     const [selectedTime, setSelectedTime] = useState('');
     const [consultationType, setConsultationType] = useState('written');
     const [showBookingForm, setShowBookingForm] = useState(false);
+    const [bookingConfirmed, setBookingConfirmed] = useState(false);
+    const [confirmedBookingId, setConfirmedBookingId] = useState('');
     const [bookingDetails, setBookingDetails] = useState({
         name: '',
         phone: '',

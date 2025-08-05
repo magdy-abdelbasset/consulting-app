@@ -89,7 +89,7 @@ export default function ReviewsPage() {
         onRatingChange?: (rating: number) => void,
     ) => {
         return (
-            <div className="flex gap-1" data-oid="de86jpf">
+            <div className="flex gap-1" data-oid="fmxqfef">
                 {[1, 2, 3, 4, 5].map((star) => (
                     <button
                         key={star}
@@ -98,7 +98,7 @@ export default function ReviewsPage() {
                             star <= rating ? 'text-yellow-500' : 'text-gray-300'
                         } ${interactive ? 'hover:text-yellow-400 cursor-pointer' : ''}`}
                         disabled={!interactive}
-                        data-oid="n8uu5n."
+                        data-oid="403e5j."
                     >
                         ⭐
                     </button>
@@ -154,35 +154,35 @@ export default function ReviewsPage() {
     return (
         <div
             className="min-h-screen bg-gray-50 flex justify-center items-center p-4"
-            data-oid="8wqyi3b"
+            data-oid="qlz3731"
         >
             {/* Mobile Phone Frame */}
             <div
                 className="w-80 h-[680px] bg-black rounded-[3rem] p-2 shadow-2xl"
-                data-oid="mwqy1z2"
+                data-oid="iqjni__"
             >
                 <div
                     className="w-full h-full bg-white rounded-[2.5rem] overflow-hidden flex flex-col"
-                    data-oid="8d7b:ek"
+                    data-oid="3adedub"
                 >
                     {/* Status Bar */}
                     <div
                         className="flex justify-between items-center px-6 py-2 text-sm font-medium"
-                        data-oid="xyiwowx"
+                        data-oid="pq4pwbz"
                     >
-                        <span data-oid="p2241ts">9:41</span>
-                        <div className="flex gap-1" data-oid="df9uwa3">
+                        <span data-oid="ujl9k4e">9:41</span>
+                        <div className="flex gap-1" data-oid="u4i5g9:">
                             <div
                                 className="w-4 h-2 bg-green-500 rounded-sm"
-                                data-oid="x48knaw"
+                                data-oid="_8aksve"
                             ></div>
                             <div
                                 className="w-4 h-2 bg-gray-300 rounded-sm"
-                                data-oid="sko3i74"
+                                data-oid="eie0ml9"
                             ></div>
                             <div
                                 className="w-4 h-2 bg-gray-300 rounded-sm"
-                                data-oid="j-.scl:"
+                                data-oid="mo0-ry_"
                             ></div>
                         </div>
                     </div>
@@ -190,77 +190,77 @@ export default function ReviewsPage() {
                     {/* Header */}
                     <div
                         className="px-6 py-4 bg-gradient-to-r from-blue-600 to-purple-600 text-white"
-                        data-oid="7q:e66w"
+                        data-oid="lvp:bj-"
                     >
-                        <div className="flex items-center justify-between" data-oid="6cgxm4t">
+                        <div className="flex items-center justify-between" data-oid="az7c:s1">
                             <button
                                 onClick={() => window.history.back()}
                                 className="text-white"
-                                data-oid="a9md61_"
+                                data-oid=":584_ky"
                             >
                                 <svg
                                     className="w-6 h-6"
                                     fill="none"
                                     stroke="currentColor"
                                     viewBox="0 0 24 24"
-                                    data-oid="g9o.lq5"
+                                    data-oid="v92:4u4"
                                 >
                                     <path
                                         strokeLinecap="round"
                                         strokeLinejoin="round"
                                         strokeWidth={2}
                                         d="M15 19l-7-7 7-7"
-                                        data-oid="rlg46sv"
+                                        data-oid=".gigo:3"
                                     />
                                 </svg>
                             </button>
-                            <h1 className="text-xl font-bold" data-oid=":m7420d">
+                            <h1 className="text-xl font-bold" data-oid="9w-3nj6">
                                 التقييمات والمراجعات
                             </h1>
                             <button
                                 onClick={() => setShowWriteReview(true)}
                                 className="text-white"
-                                data-oid="3_pd8r-"
+                                data-oid="b3ghebp"
                             >
                                 <svg
                                     className="w-6 h-6"
                                     fill="none"
                                     stroke="currentColor"
                                     viewBox="0 0 24 24"
-                                    data-oid="fngfnbj"
+                                    data-oid="u0bvyz3"
                                 >
                                     <path
                                         strokeLinecap="round"
                                         strokeLinejoin="round"
                                         strokeWidth={2}
                                         d="M12 6v6m0 0v6m0-6h6m-6 0H6"
-                                        data-oid=".4nbs2d"
+                                        data-oid="zxzk9uk"
                                     />
                                 </svg>
                             </button>
                         </div>
-                        <p className="text-center text-blue-100 text-sm mt-1" data-oid=":arqf71">
+                        <p className="text-center text-blue-100 text-sm mt-1" data-oid="29w57rs">
                             {reviewList.length} تقييم • متوسط {averageRating.toFixed(1)} نجوم
                         </p>
                     </div>
 
                     {/* Rating Summary */}
-                    <div className="p-6 bg-white border-b border-gray-200" data-oid="b2cu_k-">
-                        <div className="text-center mb-4" data-oid="z4omln7">
+                    <div className="p-6 bg-white border-b border-gray-200" data-oid="1rgc88q">
+                        <div className="text-center mb-4" data-oid="yp3z2:d">
                             <div
                                 className="text-3xl font-bold text-gray-800 mb-2"
-                                data-oid="ol7zer."
+                                data-oid="zlskf:o"
                             >
                                 {averageRating.toFixed(1)}
                             </div>
                             {renderStars(Math.round(averageRating))}
-                            <p className="text-sm text-gray-500 mt-2" data-oid="rnq2lkd">
+                            <p className="text-sm text-gray-500 mt-2" data-oid="5ecuyiz">
                                 بناءً على {reviewList.length} تقييم
                             </p>
                         </div>
 
                         {/* Rating Distribution */}
-                        <div className="space-y-2" data-oid="zoc.ue0">
+                        <div className="space-y-2" data-oid="s1rluh0">
                             {[5, 4, 3, 2, 1].map((rating) => {
                                 const count = reviewList.filter((r) => r.rating === rating).length;
                                 const percentage = (count / reviewList.length) * 100;
@@ -268,27 +268,27 @@ export default function ReviewsPage() {
                                     <div
                                         key={rating}
                                         className="flex items-center gap-3"
-                                        data-oid="qvjwb80"
+                                        data-oid="42v2-sc"
                                     >
                                         <span
                                             className="text-sm text-gray-600 w-8"
-                                            data-oid="x29-2ge"
+                                            data-oid="3_9s5tm"
                                         >
                                             {rating} ⭐
                                         </span>
                                         <div
                                             className="flex-1 bg-gray-200 rounded-full h-2"
-                                            data-oid=":6lmyz6"
+                                            data-oid="mo63q7f"
                                         >
                                             <div
                                                 className="bg-yellow-500 h-2 rounded-full"
                                                 style={{ width: `${percentage}%` }}
-                                                data-oid="7vp48f-"
+                                                data-oid="80g6ine"
                                             ></div>
                                         </div>
                                         <span
                                             className="text-sm text-gray-500 w-8"
-                                            data-oid="cpy_.b8"
+                                            data-oid="touf5-y"
                                         >
                                             {count}
                                         </span>
@@ -299,29 +299,29 @@ export default function ReviewsPage() {
                     </div>
 
                     {/* Reviews List */}
-                    <div className="flex-1 overflow-y-auto" data-oid="6oyh9uc">
-                        <div className="divide-y divide-gray-100" data-oid="_0kt9ps">
+                    <div className="flex-1 overflow-y-auto" data-oid="sfiq8ph">
+                        <div className="divide-y divide-gray-100" data-oid="onl21o4">
                             {reviewList.map((review) => (
-                                <div key={review.id} className="p-6" data-oid="fl9c26a">
+                                <div key={review.id} className="p-6" data-oid="-qxrvmb">
                                     {/* Review Header */}
                                     <div
                                         className="flex items-center gap-3 mb-3"
-                                        data-oid="3r0onq2"
+                                        data-oid="bkdw61."
                                     >
                                         <div
                                             className="w-10 h-10 bg-gradient-to-br from-blue-400 to-purple-500 rounded-full flex items-center justify-center text-white font-bold text-sm"
-                                            data-oid="k3hedg:"
+                                            data-oid=":hkw8bt"
                                         >
                                             {review.consultantAvatar}
                                         </div>
-                                        <div className="flex-1 text-right" data-oid="59ov0_b">
+                                        <div className="flex-1 text-right" data-oid="ztjm63k">
                                             <h3
                                                 className="font-bold text-gray-800"
-                                                data-oid="0u8h0bc"
+                                                data-oid="2-:r5zm"
                                             >
                                                 {review.consultantName}
                                             </h3>
-                                            <p className="text-sm text-blue-600" data-oid="xfz6.qb">
+                                            <p className="text-sm text-blue-600" data-oid="ebpxqyx">
                                                 {review.consultantSpecialty}
                                             </p>
                                         </div>
@@ -330,12 +330,12 @@ export default function ReviewsPage() {
                                     {/* Rating and Date */}
                                     <div
                                         className="flex items-center justify-between mb-3"
-                                        data-oid="q2w73a7"
+                                        data-oid="kklq:9r"
                                     >
-                                        <div className="flex items-center gap-2" data-oid="kjxqcjl">
+                                        <div className="flex items-center gap-2" data-oid="lu2ysox">
                                             <span
                                                 className="text-xs text-gray-500"
-                                                data-oid="dssxgmw"
+                                                data-oid="uedqbsz"
                                             >
                                                 {formatDate(review.date)}
                                             </span>
@@ -345,7 +345,7 @@ export default function ReviewsPage() {
                                                         ? 'bg-green-100 text-green-700'
                                                         : 'bg-blue-100 text-blue-700'
                                                 }`}
-                                                data-oid="_:y_hbh"
+                                                data-oid=".mya_0l"
                                             >
                                                 {review.consultationType === 'voice'
                                                     ? 'مكالمة صوتية'
@@ -354,7 +354,7 @@ export default function ReviewsPage() {
                                             {review.isAnonymous && (
                                                 <span
                                                     className="text-xs bg-gray-100 text-gray-600 px-2 py-1 rounded-full"
-                                                    data-oid="_c8qv5g"
+                                                    data-oid="3iwn0u7"
                                                 >
                                                     مجهول
                                                 </span>
@@ -366,7 +366,7 @@ export default function ReviewsPage() {
                                     {/* Review Text */}
                                     <p
                                         className="text-gray-700 text-right leading-relaxed mb-4"
-                                        data-oid="pxsiqcn"
+                                        data-oid="_4dw:wm"
                                     >
                                         {review.reviewText}
                                     </p>
@@ -375,28 +375,28 @@ export default function ReviewsPage() {
                                     {review.response && (
                                         <div
                                             className="bg-blue-50 rounded-lg p-3 mb-4 border-r-4 border-blue-500"
-                                            data-oid="me-:2:j"
+                                            data-oid="jhwpi.v"
                                         >
                                             <div
                                                 className="flex items-center gap-2 mb-2"
-                                                data-oid="f9ltfoj"
+                                                data-oid="7gkwj8p"
                                             >
                                                 <span
                                                     className="text-xs text-blue-600"
-                                                    data-oid="nn.xz:p"
+                                                    data-oid="_jf_z7z"
                                                 >
                                                     {formatDate(review.response.date)}
                                                 </span>
                                                 <span
                                                     className="text-sm font-medium text-blue-800"
-                                                    data-oid="yyrzgqg"
+                                                    data-oid="eosp570"
                                                 >
                                                     رد المستشار:
                                                 </span>
                                             </div>
                                             <p
                                                 className="text-sm text-blue-700 text-right"
-                                                data-oid="30ny.ys"
+                                                data-oid=":j4pt6b"
                                             >
                                                 {review.response.text}
                                             </p>
@@ -406,18 +406,18 @@ export default function ReviewsPage() {
                                     {/* Review Actions */}
                                     <div
                                         className="flex items-center justify-between"
-                                        data-oid=".cqo:6h"
+                                        data-oid="gbzqb1."
                                     >
-                                        <div className="flex items-center gap-4" data-oid="5b43bnd">
+                                        <div className="flex items-center gap-4" data-oid="otk_6.e">
                                             <button
                                                 className="text-gray-400 hover:text-gray-600 text-sm"
-                                                data-oid=".03a5eq"
+                                                data-oid="91ebe.7"
                                             >
                                                 إبلاغ
                                             </button>
                                             <button
                                                 className="text-gray-400 hover:text-gray-600 text-sm"
-                                                data-oid="uesq59e"
+                                                data-oid="9as00vh"
                                             >
                                                 مشاركة
                                             </button>
@@ -429,23 +429,23 @@ export default function ReviewsPage() {
                                                     ? 'text-blue-600'
                                                     : 'text-gray-500 hover:text-blue-600'
                                             }`}
-                                            data-oid="anboul7"
+                                            data-oid="4-_pfzb"
                                         >
-                                            <span data-oid="syr1om_">{review.helpfulCount}</span>
-                                            <span data-oid="r8nf8w3">مفيد</span>
+                                            <span data-oid="l:mcbyx">{review.helpfulCount}</span>
+                                            <span data-oid="eymx13a">مفيد</span>
                                             <svg
                                                 className="w-4 h-4"
                                                 fill="none"
                                                 stroke="currentColor"
                                                 viewBox="0 0 24 24"
-                                                data-oid="wo4c0c1"
+                                                data-oid="wpsvxrm"
                                             >
                                                 <path
                                                     strokeLinecap="round"
                                                     strokeLinejoin="round"
                                                     strokeWidth={2}
                                                     d="M14 10h4.764a2 2 0 011.789 2.894l-3.5 7A2 2 0 0115.263 21h-4.017c-.163 0-.326-.02-.485-.06L7 20m7-10V5a2 2 0 00-2-2h-.095c-.5 0-.905.405-.905.905 0 .714-.211 1.412-.608 2.006L7 11v9m7-10h-2M7 20H5a2 2 0 01-2-2v-6a2 2 0 012-2h2.5"
-                                                    data-oid="g3l7ln7"
+                                                    data-oid=".o-l8t8"
                                                 />
                                             </svg>
                                         </button>
@@ -459,48 +459,48 @@ export default function ReviewsPage() {
                     {showWriteReview && (
                         <div
                             className="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center p-4 z-50"
-                            data-oid="cc.tixo"
+                            data-oid="0w-iq-."
                         >
                             <div
                                 className="bg-white rounded-xl p-6 w-full max-w-sm max-h-[80%] overflow-y-auto"
-                                data-oid=".tl2mob"
+                                data-oid="on44vky"
                             >
                                 <div
                                     className="flex items-center justify-between mb-4"
-                                    data-oid="8oh58ds"
+                                    data-oid="w1-:7-_"
                                 >
                                     <button
                                         onClick={() => setShowWriteReview(false)}
                                         className="text-gray-500"
-                                        data-oid="xlmvf2a"
+                                        data-oid="_azmycn"
                                     >
                                         <svg
                                             className="w-6 h-6"
                                             fill="none"
                                             stroke="currentColor"
                                             viewBox="0 0 24 24"
-                                            data-oid="ha:-p0f"
+                                            data-oid="xwc7c_a"
                                         >
                                             <path
                                                 strokeLinecap="round"
                                                 strokeLinejoin="round"
                                                 strokeWidth={2}
                                                 d="M6 18L18 6M6 6l12 12"
-                                                data-oid=".x1v_31"
+                                                data-oid="d3-7aap"
                                             />
                                         </svg>
                                     </button>
-                                    <h2 className="text-lg font-bold" data-oid="phgg9hl">
+                                    <h2 className="text-lg font-bold" data-oid="173gnhr">
                                         كتابة تقييم
                                     </h2>
                                 </div>
 
-                                <div className="space-y-4" data-oid="cxfsqze">
+                                <div className="space-y-4" data-oid="y6xxrde">
                                     {/* Rating */}
-                                    <div className="text-center" data-oid="30bzdzh">
+                                    <div className="text-center" data-oid=":x7v:a6">
                                         <p
                                             className="text-sm text-gray-600 mb-2"
-                                            data-oid="l5ofk:f"
+                                            data-oid="_vdbkim"
                                         >
                                             تقييمك للاستشارة
                                         </p>
@@ -510,10 +510,10 @@ export default function ReviewsPage() {
                                     </div>
 
                                     {/* Review Text */}
-                                    <div data-oid="gorb10r">
+                                    <div data-oid="o9_ogmk">
                                         <label
                                             className="block text-sm font-medium text-gray-700 mb-2 text-right"
-                                            data-oid="pu81bs6"
+                                            data-oid="t9hns7m"
                                         >
                                             اكتب تقييمك
                                         </label>
@@ -528,12 +528,12 @@ export default function ReviewsPage() {
                                             placeholder="شاركنا تجربتك مع المستشار..."
                                             className="w-full p-3 border border-gray-300 rounded-xl text-right h-32 resize-none"
                                             maxLength={500}
-                                            data-oid="j1-a9dp"
+                                            data-oid="n26kdwk"
                                         />
 
                                         <p
                                             className="text-xs text-gray-500 mt-1 text-right"
-                                            data-oid="kwnqg7:"
+                                            data-oid="xv0iq84"
                                         >
                                             {newReview.reviewText.length}/500
                                         </p>
@@ -542,9 +542,9 @@ export default function ReviewsPage() {
                                     {/* Anonymous Option */}
                                     <label
                                         className="flex items-center justify-end gap-2 text-sm"
-                                        data-oid="ovcjuj8"
+                                        data-oid="f0vvpm9"
                                     >
-                                        <span data-oid="-u39-ij">نشر التقييم بشكل مجهول</span>
+                                        <span data-oid="oo7_cdy">نشر التقييم بشكل مجهول</span>
                                         <input
                                             type="checkbox"
                                             checked={newReview.isAnonymous}
@@ -555,22 +555,22 @@ export default function ReviewsPage() {
                                                 })
                                             }
                                             className="text-blue-600"
-                                            data-oid="te8n8vi"
+                                            data-oid="0fsne8-"
                                         />
                                     </label>
 
-                                    <div className="flex gap-3 pt-4" data-oid="69fwzf2">
+                                    <div className="flex gap-3 pt-4" data-oid="fi8bo7k">
                                         <button
                                             onClick={() => setShowWriteReview(false)}
                                             className="flex-1 bg-gray-200 text-gray-700 py-3 rounded-xl font-medium"
-                                            data-oid="p3ir615"
+                                            data-oid="phz5_iz"
                                         >
                                             إلغاء
                                         </button>
                                         <button
                                             onClick={submitReview}
                                             className="flex-1 bg-gradient-to-r from-blue-600 to-purple-600 text-white py-3 rounded-xl font-bold"
-                                            data-oid="1ag9qil"
+                                            data-oid="lf:-p8g"
                                         >
                                             إرسال التقييم
                                         </button>

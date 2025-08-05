@@ -139,35 +139,35 @@ export default function HelpPage() {
     return (
         <div
             className="min-h-screen bg-gray-50 flex justify-center items-center p-4"
-            data-oid="wg9lbc4"
+            data-oid="6h7emm9"
         >
             {/* Mobile Phone Frame */}
             <div
                 className="w-80 h-[680px] bg-black rounded-[3rem] p-2 shadow-2xl"
-                data-oid="fbfw3m-"
+                data-oid="00bzu0w"
             >
                 <div
                     className="w-full h-full bg-white rounded-[2.5rem] overflow-hidden flex flex-col"
-                    data-oid="cnr4nz6"
+                    data-oid="iv2adoi"
                 >
                     {/* Status Bar */}
                     <div
                         className="flex justify-between items-center px-6 py-2 text-sm font-medium"
-                        data-oid=".jcvwby"
+                        data-oid=":w16tou"
                     >
-                        <span data-oid="w9f5_:9">9:41</span>
-                        <div className="flex gap-1" data-oid="pgrl.2.">
+                        <span data-oid="yf65zxn">9:41</span>
+                        <div className="flex gap-1" data-oid="8s4n0.5">
                             <div
                                 className="w-4 h-2 bg-green-500 rounded-sm"
-                                data-oid=".hkrpsn"
+                                data-oid="jmupg7s"
                             ></div>
                             <div
                                 className="w-4 h-2 bg-gray-300 rounded-sm"
-                                data-oid="q-k5_ov"
+                                data-oid="hlkfqzb"
                             ></div>
                             <div
                                 className="w-4 h-2 bg-gray-300 rounded-sm"
-                                data-oid="drg01ek"
+                                data-oid="ob:-hwz"
                             ></div>
                         </div>
                     </div>
@@ -175,80 +175,80 @@ export default function HelpPage() {
                     {/* Header */}
                     <div
                         className="px-6 py-4 bg-gradient-to-r from-blue-600 to-purple-600 text-white"
-                        data-oid="b5536i_"
+                        data-oid="zs.c8gg"
                     >
-                        <div className="flex items-center justify-between" data-oid="d9bc5eb">
+                        <div className="flex items-center justify-between" data-oid="0kqxk5w">
                             <button
                                 onClick={() => window.history.back()}
                                 className="text-white"
-                                data-oid="k2jjtzd"
+                                data-oid="r7irrxu"
                             >
                                 <svg
                                     className="w-6 h-6"
                                     fill="none"
                                     stroke="currentColor"
                                     viewBox="0 0 24 24"
-                                    data-oid="q.q3nz:"
+                                    data-oid="c7l1_92"
                                 >
                                     <path
                                         strokeLinecap="round"
                                         strokeLinejoin="round"
                                         strokeWidth={2}
                                         d="M15 19l-7-7 7-7"
-                                        data-oid="jjwf5wp"
+                                        data-oid="d.00ze-"
                                     />
                                 </svg>
                             </button>
-                            <h1 className="text-xl font-bold" data-oid="6jrl8uo">
+                            <h1 className="text-xl font-bold" data-oid="sbzlh3x">
                                 المساعدة والدعم
                             </h1>
                             <button
                                 onClick={() => setShowContactForm(true)}
                                 className="text-white"
-                                data-oid="nfh-c0k"
+                                data-oid="zl90f1c"
                             >
                                 <svg
                                     className="w-6 h-6"
                                     fill="none"
                                     stroke="currentColor"
                                     viewBox="0 0 24 24"
-                                    data-oid="4o8t.7s"
+                                    data-oid="vof.t3f"
                                 >
                                     <path
                                         strokeLinecap="round"
                                         strokeLinejoin="round"
                                         strokeWidth={2}
                                         d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"
-                                        data-oid="hxz3zd1"
+                                        data-oid="akof8hf"
                                     />
                                 </svg>
                             </button>
                         </div>
-                        <p className="text-center text-blue-100 text-sm mt-1" data-oid="ge0_dnv">
+                        <p className="text-center text-blue-100 text-sm mt-1" data-oid="dwg1xa8">
                             نحن هنا لمساعدتك
                         </p>
                     </div>
 
                     {/* Quick Support Options */}
-                    <div className="p-4 bg-white border-b border-gray-200" data-oid="nmo.z.r">
-                        <div className="grid grid-cols-2 gap-3" data-oid="8gm-rux">
+                    <div className="p-4 bg-white border-b border-gray-200" data-oid=":5bgwe0">
+                        <div className="grid grid-cols-2 gap-3" data-oid="vs:ko93">
                             {supportOptions.slice(0, 4).map((option) => (
                                 <button
                                     key={option.id}
                                     className="flex items-center gap-2 p-3 bg-gray-50 rounded-lg hover:bg-gray-100 transition-colors"
-                                    data-oid="mb8xv6l"
+                                    data-oid="6.lkqy3"
                                 >
-                                    <div className="text-lg" data-oid="7pqecu5">
+                                    <div className="text-lg" data-oid="6:e6bzh">
                                         {option.icon}
                                     </div>
-                                    <div className="text-right flex-1" data-oid="0-:6qqa">
+                                    <div className="text-right flex-1" data-oid="wo2rax2">
                                         <div
                                             className="text-sm font-medium text-gray-800"
-                                            data-oid="2f.qwky"
+                                            data-oid="g8i6ibt"
                                         >
                                             {option.title}
                                         </div>
-                                        <div className="text-xs text-gray-500" data-oid="go__ob4">
+                                        <div className="text-xs text-gray-500" data-oid="84896um">
                                             {option.description}
                                         </div>
                                     </div>
@@ -260,7 +260,7 @@ export default function HelpPage() {
                     {/* FAQ Categories */}
                     <div
                         className="flex overflow-x-auto bg-white border-b border-gray-200 px-4"
-                        data-oid="4m6p5js"
+                        data-oid="ib97q0a"
                     >
                         {categories.map((category) => (
                             <button
@@ -271,7 +271,7 @@ export default function HelpPage() {
                                         ? 'text-blue-600 border-blue-600'
                                         : 'text-gray-500 border-transparent'
                                 }`}
-                                data-oid="z.0k8mk"
+                                data-oid="wopxcmv"
                             >
                                 {category.label} ({category.count})
                             </button>
@@ -279,22 +279,22 @@ export default function HelpPage() {
                     </div>
 
                     {/* FAQ List */}
-                    <div className="flex-1 overflow-y-auto" data-oid="zef2ohu">
-                        <div className="p-4 space-y-3" data-oid="o9-daan">
+                    <div className="flex-1 overflow-y-auto" data-oid="72nc_s7">
+                        <div className="p-4 space-y-3" data-oid="3g-jb1b">
                             {filteredFAQs.map((faq) => (
                                 <div
                                     key={faq.id}
                                     className="bg-white rounded-xl border border-gray-200 overflow-hidden"
-                                    data-oid="ddtehk."
+                                    data-oid="ik6a57m"
                                 >
                                     <button
                                         onClick={() => toggleFAQ(faq.id)}
                                         className="w-full p-4 text-right hover:bg-gray-50 transition-colors"
-                                        data-oid="-ki30an"
+                                        data-oid="idczop_"
                                     >
                                         <div
                                             className="flex items-center justify-between"
-                                            data-oid="8w1h_9:"
+                                            data-oid="qyfppg6"
                                         >
                                             <svg
                                                 className={`w-5 h-5 text-gray-400 transform transition-transform ${
@@ -303,33 +303,33 @@ export default function HelpPage() {
                                                 fill="none"
                                                 stroke="currentColor"
                                                 viewBox="0 0 24 24"
-                                                data-oid="sc8pk88"
+                                                data-oid="iukrl8y"
                                             >
                                                 <path
                                                     strokeLinecap="round"
                                                     strokeLinejoin="round"
                                                     strokeWidth={2}
                                                     d="M19 9l-7 7-7-7"
-                                                    data-oid="0gry7x1"
+                                                    data-oid="hbua0vt"
                                                 />
                                             </svg>
                                             <h3
                                                 className="font-medium text-gray-800 flex-1"
-                                                data-oid="2xe-93j"
+                                                data-oid="2743.we"
                                             >
                                                 {faq.question}
                                             </h3>
                                         </div>
                                     </button>
                                     {expandedFAQ === faq.id && (
-                                        <div className="px-4 pb-4" data-oid="7nfej77">
+                                        <div className="px-4 pb-4" data-oid="5y29g29">
                                             <div
                                                 className="bg-blue-50 rounded-lg p-3 border-r-4 border-blue-500"
-                                                data-oid="_3nn69p"
+                                                data-oid="ibf:.qm"
                                             >
                                                 <p
                                                     className="text-sm text-gray-700 text-right leading-relaxed"
-                                                    data-oid="xdhcfu7"
+                                                    data-oid="xu._-o2"
                                                 >
                                                     {faq.answer}
                                                 </p>
@@ -343,22 +343,22 @@ export default function HelpPage() {
                         {/* Additional Help Section */}
                         <div
                             className="p-4 bg-gradient-to-r from-blue-50 to-purple-50 border-t border-gray-200"
-                            data-oid="yq-8up4"
+                            data-oid="r9kweod"
                         >
-                            <div className="text-center" data-oid=".v:ycy2">
-                                <div className="text-2xl mb-2" data-oid=":3q688j">
+                            <div className="text-center" data-oid="fykgc3r">
+                                <div className="text-2xl mb-2" data-oid="oi00d-9">
                                     🤝
                                 </div>
-                                <h3 className="font-bold text-gray-800 mb-2" data-oid="96tx.w5">
+                                <h3 className="font-bold text-gray-800 mb-2" data-oid="4sp.paq">
                                     لم تجد ما تبحث عنه؟
                                 </h3>
-                                <p className="text-sm text-gray-600 mb-4" data-oid="-3lzjoj">
+                                <p className="text-sm text-gray-600 mb-4" data-oid="2l_jl0e">
                                     تواصل مع فريق الدعم للحصول على مساعدة شخصية
                                 </p>
                                 <button
                                     onClick={() => setShowContactForm(true)}
                                     className="bg-gradient-to-r from-blue-600 to-purple-600 text-white px-6 py-3 rounded-xl font-bold"
-                                    data-oid="9zi_mo9"
+                                    data-oid="2ooatoj"
                                 >
                                     تواصل معنا
                                 </button>
@@ -370,47 +370,47 @@ export default function HelpPage() {
                     {showContactForm && (
                         <div
                             className="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center p-4 z-50"
-                            data-oid="iyeicn7"
+                            data-oid="ba7w10-"
                         >
                             <div
                                 className="bg-white rounded-xl p-6 w-full max-w-sm max-h-[80%] overflow-y-auto"
-                                data-oid="4vp3fju"
+                                data-oid="d42brei"
                             >
                                 <div
                                     className="flex items-center justify-between mb-4"
-                                    data-oid="o1abhid"
+                                    data-oid="d9d9pu4"
                                 >
                                     <button
                                         onClick={() => setShowContactForm(false)}
                                         className="text-gray-500"
-                                        data-oid="n8p7mvh"
+                                        data-oid="8h-:ee-"
                                     >
                                         <svg
                                             className="w-6 h-6"
                                             fill="none"
                                             stroke="currentColor"
                                             viewBox="0 0 24 24"
-                                            data-oid="-7fl7rn"
+                                            data-oid="jv55xe9"
                                         >
                                             <path
                                                 strokeLinecap="round"
                                                 strokeLinejoin="round"
                                                 strokeWidth={2}
                                                 d="M6 18L18 6M6 6l12 12"
-                                                data-oid="z1kknr5"
+                                                data-oid=":jvpik1"
                                             />
                                         </svg>
                                     </button>
-                                    <h2 className="text-lg font-bold" data-oid="ik_hjqq">
+                                    <h2 className="text-lg font-bold" data-oid=":2_cpfw">
                                         تواصل معنا
                                     </h2>
                                 </div>
 
-                                <div className="space-y-4" data-oid="4o_5unb">
-                                    <div data-oid="wk3zvga">
+                                <div className="space-y-4" data-oid="2kl.pim">
+                                    <div data-oid="bu.-_ap">
                                         <label
                                             className="block text-sm font-medium text-gray-700 mb-2 text-right"
-                                            data-oid="f_.vdqf"
+                                            data-oid="w2bmoxs"
                                         >
                                             الاسم *
                                         </label>
@@ -425,14 +425,14 @@ export default function HelpPage() {
                                             }
                                             className="w-full p-3 border border-gray-300 rounded-xl text-right"
                                             placeholder="اسمك الكامل"
-                                            data-oid="qk08jaf"
+                                            data-oid="c_6z__n"
                                         />
                                     </div>
 
-                                    <div data-oid="s27af2x">
+                                    <div data-oid="39.1.t3">
                                         <label
                                             className="block text-sm font-medium text-gray-700 mb-2 text-right"
-                                            data-oid="r58vm.9"
+                                            data-oid="sfglo6f"
                                         >
                                             البريد الإلكتروني *
                                         </label>
@@ -447,14 +447,14 @@ export default function HelpPage() {
                                             }
                                             className="w-full p-3 border border-gray-300 rounded-xl text-right"
                                             placeholder="example@email.com"
-                                            data-oid="ff0eug0"
+                                            data-oid="mmonxf."
                                         />
                                     </div>
 
-                                    <div data-oid="7.3glz.">
+                                    <div data-oid="1vpo3og">
                                         <label
                                             className="block text-sm font-medium text-gray-700 mb-2 text-right"
-                                            data-oid="6mcz:b7"
+                                            data-oid="pnbozv9"
                                         >
                                             الموضوع
                                         </label>
@@ -469,14 +469,14 @@ export default function HelpPage() {
                                             }
                                             className="w-full p-3 border border-gray-300 rounded-xl text-right"
                                             placeholder="موضوع الرسالة"
-                                            data-oid="3zbsd6f"
+                                            data-oid="u:xxhg8"
                                         />
                                     </div>
 
-                                    <div data-oid="z9p58zc">
+                                    <div data-oid="eui4zvx">
                                         <label
                                             className="block text-sm font-medium text-gray-700 mb-2 text-right"
-                                            data-oid=".52n3ow"
+                                            data-oid="ylm2cbr"
                                         >
                                             الرسالة *
                                         </label>
@@ -490,22 +490,22 @@ export default function HelpPage() {
                                             }
                                             className="w-full p-3 border border-gray-300 rounded-xl text-right h-32 resize-none"
                                             placeholder="اكتب رسالتك هنا..."
-                                            data-oid="dxc9b71"
+                                            data-oid="papx-t7"
                                         />
                                     </div>
 
-                                    <div className="flex gap-3 pt-4" data-oid="nolx8wh">
+                                    <div className="flex gap-3 pt-4" data-oid="omsrc72">
                                         <button
                                             onClick={() => setShowContactForm(false)}
                                             className="flex-1 bg-gray-200 text-gray-700 py-3 rounded-xl font-medium"
-                                            data-oid="18mz_vx"
+                                            data-oid="ar2:nz3"
                                         >
                                             إلغاء
                                         </button>
                                         <button
                                             onClick={handleContactSubmit}
                                             className="flex-1 bg-gradient-to-r from-blue-600 to-purple-600 text-white py-3 rounded-xl font-bold"
-                                            data-oid="nb__f53"
+                                            data-oid="-zwlyxx"
                                         >
                                             إرسال
                                         </button>

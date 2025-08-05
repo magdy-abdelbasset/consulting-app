@@ -332,35 +332,35 @@ export default function ConsultantsPage() {
     return (
         <div
             className="min-h-screen bg-gray-50 flex justify-center items-center p-4"
-            data-oid="4vlicea"
+            data-oid="7yb4l3-"
         >
             {/* Mobile Phone Frame */}
             <div
                 className="w-80 h-[680px] bg-black rounded-[3rem] p-2 shadow-2xl"
-                data-oid="msif.s8"
+                data-oid=".i31uqr"
             >
                 <div
                     className="w-full h-full bg-white rounded-[2.5rem] overflow-hidden flex flex-col"
-                    data-oid="m:tgwcy"
+                    data-oid="p0.f1i0"
                 >
                     {/* Status Bar */}
                     <div
                         className="flex justify-between items-center px-6 py-2 text-sm font-medium"
-                        data-oid="m5xiloa"
+                        data-oid="rlzn1.-"
                     >
-                        <span data-oid="sdb3g4y">9:41</span>
-                        <div className="flex gap-1" data-oid=".ktabve">
+                        <span data-oid="6sv_24u">9:41</span>
+                        <div className="flex gap-1" data-oid="3m.dfuy">
                             <div
                                 className="w-4 h-2 bg-green-500 rounded-sm"
-                                data-oid="rnkv_-3"
+                                data-oid="lx13:rt"
                             ></div>
                             <div
                                 className="w-4 h-2 bg-gray-300 rounded-sm"
-                                data-oid="6b.2rxr"
+                                data-oid="5qf8fza"
                             ></div>
                             <div
                                 className="w-4 h-2 bg-gray-300 rounded-sm"
-                                data-oid="rhtj3-o"
+                                data-oid="906ay:9"
                             ></div>
                         </div>
                     </div>
@@ -368,51 +368,51 @@ export default function ConsultantsPage() {
                     {/* Header */}
                     <div
                         className="px-6 py-4 bg-gradient-to-r from-blue-600 to-purple-600 text-white"
-                        data-oid=":mub9ok"
+                        data-oid=":e9cula"
                     >
-                        <div className="flex items-center justify-between" data-oid="a:n:f7s">
+                        <div className="flex items-center justify-between" data-oid="uxp1l_i">
                             <button
                                 onClick={() => window.history.back()}
                                 className="text-white"
-                                data-oid="jm6ba6-"
+                                data-oid="236wqdw"
                             >
                                 <svg
                                     className="w-6 h-6"
                                     fill="none"
                                     stroke="currentColor"
                                     viewBox="0 0 24 24"
-                                    data-oid="rnnm_nn"
+                                    data-oid="n5gl6d7"
                                 >
                                     <path
                                         strokeLinecap="round"
                                         strokeLinejoin="round"
                                         strokeWidth={2}
                                         d="M15 19l-7-7 7-7"
-                                        data-oid="x0l9ctg"
+                                        data-oid="3s7vm-i"
                                     />
                                 </svg>
                             </button>
-                            <h1 className="text-xl font-bold" data-oid="niqdjgu">
+                            <h1 className="text-xl font-bold" data-oid="10zyu4.">
                                 المستشارون
                             </h1>
-                            <div className="w-6" data-oid="5pkuu:-"></div>
+                            <div className="w-6" data-oid="t4lz_rn"></div>
                         </div>
-                        <p className="text-center text-blue-100 text-sm mt-1" data-oid="n-1v51-">
+                        <p className="text-center text-blue-100 text-sm mt-1" data-oid="ytn27qo">
                             اختر من بين {consultants.length} مستشار متخصص
                         </p>
                     </div>
 
                     {/* Search and Filters */}
-                    <div className="p-4 bg-white border-b border-gray-200" data-oid="0f5owkg">
+                    <div className="p-4 bg-white border-b border-gray-200" data-oid="epo1zsi">
                         {/* Search Bar */}
-                        <div className="relative mb-3" data-oid="hf3:.w1">
+                        <div className="relative mb-3" data-oid="l20se9e">
                             <input
                                 type="text"
                                 placeholder="ابحث عن مستشار..."
                                 value={searchTerm}
                                 onChange={(e) => setSearchTerm(e.target.value)}
                                 className="w-full p-2 pr-8 border border-gray-200 rounded-lg bg-gray-50 text-right text-sm"
-                                data-oid="ldb6_mb"
+                                data-oid="vj4r3fr"
                             />
 
                             <svg
@@ -420,32 +420,32 @@ export default function ConsultantsPage() {
                                 fill="none"
                                 stroke="currentColor"
                                 viewBox="0 0 24 24"
-                                data-oid="wdoq8xj"
+                                data-oid="mue0.vb"
                             >
                                 <path
                                     strokeLinecap="round"
                                     strokeLinejoin="round"
                                     strokeWidth={2}
                                     d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
-                                    data-oid="j5876dq"
+                                    data-oid="lxvmn6-"
                                 />
                             </svg>
                         </div>
 
                         {/* Filters Row */}
-                        <div className="space-y-2 mb-3" data-oid="her_9j1">
-                            <div className="flex gap-2" data-oid="7aud04w">
+                        <div className="space-y-2 mb-3" data-oid="421z:ac">
+                            <div className="flex gap-2" data-oid=":mlh6v:">
                                 <select
                                     value={selectedSpecialty}
                                     onChange={(e) => handleSpecialtyChange(e.target.value)}
                                     className="flex-1 p-2 border border-gray-200 rounded-lg text-sm text-right"
-                                    data-oid="hk4mlqb"
+                                    data-oid="jislf4y"
                                 >
                                     {specialties.map((specialty) => (
                                         <option
                                             key={specialty}
                                             value={specialty}
-                                            data-oid="ujt4oxb"
+                                            data-oid="zjhan:1"
                                         >
                                             {specialty}
                                         </option>
@@ -455,13 +455,13 @@ export default function ConsultantsPage() {
                                     value={sortBy}
                                     onChange={(e) => setSortBy(e.target.value)}
                                     className="flex-1 p-2 border border-gray-200 rounded-lg text-sm text-right"
-                                    data-oid="0d6xo9x"
+                                    data-oid="8d4hhjx"
                                 >
                                     {sortOptions.map((option) => (
                                         <option
                                             key={option.value}
                                             value={option.value}
-                                            data-oid="8xawp5:"
+                                            data-oid="uzoc_07"
                                         >
                                             {option.label}
                                         </option>
@@ -473,13 +473,13 @@ export default function ConsultantsPage() {
                                     value={selectedSubspecialty}
                                     onChange={(e) => setSelectedSubspecialty(e.target.value)}
                                     className="w-full p-2 border border-gray-200 rounded-lg text-sm text-right bg-blue-50 border-blue-200"
-                                    data-oid="7o5ok_d"
+                                    data-oid="5n_42-y"
                                 >
                                     {availableSubspecialties.map((subspecialty) => (
                                         <option
                                             key={subspecialty}
                                             value={subspecialty}
-                                            data-oid="-53.3bv"
+                                            data-oid="cz4hmuw"
                                         >
                                             {subspecialty}
                                         </option>
@@ -491,195 +491,195 @@ export default function ConsultantsPage() {
                         {/* Online Filter */}
                         <label
                             className="flex items-center justify-end gap-2 text-sm"
-                            data-oid="ezl_q1e"
+                            data-oid="f1c6r.f"
                         >
-                            <span data-oid="tyt58f_">المتاحون الآن فقط</span>
+                            <span data-oid="sj2yp3v">المتاحون الآن فقط</span>
                             <input
                                 type="checkbox"
                                 checked={showOnlineOnly}
                                 onChange={(e) => setShowOnlineOnly(e.target.checked)}
                                 className="text-blue-600"
-                                data-oid="3v6sx8j"
+                                data-oid="m3wl3pc"
                             />
                         </label>
                     </div>
 
                     {/* Consultants List */}
-                    <div className="flex-1 overflow-y-auto" data-oid="45pzwoa">
+                    <div className="flex-1 overflow-y-auto" data-oid="ffsgmmr">
                         {selectedConsultant ? (
                             /* Consultant Detail View */
-                            <div className="p-4" data-oid="afqib1d">
+                            <div className="p-4" data-oid="of:kypc">
                                 <button
                                     onClick={() => setSelectedConsultant(null)}
                                     className="flex items-center gap-2 text-blue-600 mb-4"
-                                    data-oid="8rz5yjn"
+                                    data-oid="rmf:86s"
                                 >
                                     <svg
                                         className="w-4 h-4"
                                         fill="none"
                                         stroke="currentColor"
                                         viewBox="0 0 24 24"
-                                        data-oid="1maiddk"
+                                        data-oid="_zf_e82"
                                     >
                                         <path
                                             strokeLinecap="round"
                                             strokeLinejoin="round"
                                             strokeWidth={2}
                                             d="M15 19l-7-7 7-7"
-                                            data-oid="w0o3:m4"
+                                            data-oid="82v0xpn"
                                         />
                                     </svg>
-                                    <span className="text-sm" data-oid="ct8q_28">
+                                    <span className="text-sm" data-oid="0chpak0">
                                         رجوع للقائمة
                                     </span>
                                 </button>
 
                                 <div
                                     className="bg-white rounded-xl p-4 shadow-sm border border-gray-100 mb-4"
-                                    data-oid="hgs0rzh"
+                                    data-oid="3u7.3a_"
                                 >
                                     <div
                                         className="flex items-center gap-3 mb-4"
-                                        data-oid="tpvvz-a"
+                                        data-oid="k.pw6mk"
                                     >
                                         <div
                                             className="w-16 h-16 bg-gradient-to-br from-blue-400 to-purple-500 rounded-full flex items-center justify-center text-white text-xl font-bold"
-                                            data-oid="l8tj61p"
+                                            data-oid="gl0wt2v"
                                         >
                                             {selectedConsultant.avatar}
                                         </div>
-                                        <div className="flex-1 text-right" data-oid="awg6eio">
+                                        <div className="flex-1 text-right" data-oid="s9e.qi.">
                                             <h2
                                                 className="text-xl font-bold text-gray-800"
-                                                data-oid="h1zbk5k"
+                                                data-oid="u4:z_-3"
                                             >
                                                 {selectedConsultant.name}
                                             </h2>
                                             <p
                                                 className="text-blue-600 font-medium"
-                                                data-oid=":.0u31."
+                                                data-oid=":2u:ev9"
                                             >
                                                 {selectedConsultant.specialty}
                                             </p>
                                             <p
                                                 className="text-sm text-gray-600 bg-blue-50 px-2 py-1 rounded-full inline-block"
-                                                data-oid="5.kwthy"
+                                                data-oid="_hxj594"
                                             >
                                                 {selectedConsultant.subspecialty}
                                             </p>
                                             <div
                                                 className="flex items-center justify-end gap-2 mt-1"
-                                                data-oid="k.s.1-a"
+                                                data-oid="w39d7.1"
                                             >
                                                 <span
                                                     className="text-sm text-gray-500"
-                                                    data-oid="2wlsyb8"
+                                                    data-oid="_qj0r:o"
                                                 >
                                                     ({selectedConsultant.reviews} تقييم)
                                                 </span>
                                                 <span
                                                     className="text-yellow-500"
-                                                    data-oid="umdazt4"
+                                                    data-oid="edchzfp"
                                                 >
                                                     ⭐
                                                 </span>
-                                                <span className="font-medium" data-oid="grfj4d8">
+                                                <span className="font-medium" data-oid="if_ylcu">
                                                     {selectedConsultant.rating}
                                                 </span>
                                             </div>
                                         </div>
-                                        <div className="text-center" data-oid="0anwsts">
+                                        <div className="text-center" data-oid="b4vnwti">
                                             <div
                                                 className={`w-3 h-3 rounded-full mb-1 ${selectedConsultant.isOnline ? 'bg-green-500' : 'bg-gray-400'}`}
-                                                data-oid="joqozet"
+                                                data-oid="x.5797."
                                             ></div>
                                             <span
                                                 className="text-xs text-gray-500"
-                                                data-oid="7c5j-uf"
+                                                data-oid="rg-ttel"
                                             >
                                                 {selectedConsultant.isOnline ? 'متاح' : 'غير متاح'}
                                             </span>
                                         </div>
                                     </div>
 
-                                    <div className="space-y-4" data-oid="knxx-qr">
-                                        <div data-oid="0vryj-9">
+                                    <div className="space-y-4" data-oid="s6pa2uh">
+                                        <div data-oid="ys_q:or">
                                             <h3
                                                 className="font-bold text-gray-800 mb-2 text-right"
-                                                data-oid=".7fo1zu"
+                                                data-oid="ox_va2x"
                                             >
                                                 نبذة عن المستشار
                                             </h3>
                                             <p
                                                 className="text-gray-600 text-sm text-right leading-relaxed"
-                                                data-oid="_an7q78"
+                                                data-oid="s-u5j.p"
                                             >
                                                 {selectedConsultant.description}
                                             </p>
                                         </div>
 
-                                        <div className="grid grid-cols-2 gap-4" data-oid="xb4ut8:">
-                                            <div className="text-right" data-oid="7rhd45l">
+                                        <div className="grid grid-cols-2 gap-4" data-oid="3xh2cdc">
+                                            <div className="text-right" data-oid="sl75h5_">
                                                 <h4
                                                     className="font-medium text-gray-800 mb-1"
-                                                    data-oid="bdxb7z:"
+                                                    data-oid="7nklml8"
                                                 >
                                                     الخبرة
                                                 </h4>
                                                 <p
                                                     className="text-sm text-gray-600"
-                                                    data-oid="9_9-:yn"
+                                                    data-oid="8bafuo9"
                                                 >
                                                     {selectedConsultant.experience}
                                                 </p>
                                             </div>
-                                            <div className="text-right" data-oid="lfk87:1">
+                                            <div className="text-right" data-oid="v1l:y.v">
                                                 <h4
                                                     className="font-medium text-gray-800 mb-1"
-                                                    data-oid="swvm2tc"
+                                                    data-oid=".evgcam"
                                                 >
                                                     وقت الاستجابة
                                                 </h4>
                                                 <p
                                                     className="text-sm text-gray-600"
-                                                    data-oid="rndoqph"
+                                                    data-oid="4d:cl80"
                                                 >
                                                     {selectedConsultant.responseTime}
                                                 </p>
                                             </div>
                                         </div>
 
-                                        <div data-oid="i47tkf8">
+                                        <div data-oid="3tz3sb3">
                                             <h4
                                                 className="font-medium text-gray-800 mb-2 text-right"
-                                                data-oid="zrkt3px"
+                                                data-oid="a3n7h.p"
                                             >
                                                 المؤهلات العلمية
                                             </h4>
                                             <p
                                                 className="text-sm text-gray-600 text-right"
-                                                data-oid="z7enc1v"
+                                                data-oid="w2x_sdc"
                                             >
                                                 {selectedConsultant.education}
                                             </p>
                                         </div>
 
-                                        <div data-oid="5mcmwqf">
+                                        <div data-oid="3s:z676">
                                             <h4
                                                 className="font-medium text-gray-800 mb-2 text-right"
-                                                data-oid="auteav9"
+                                                data-oid=":te825-"
                                             >
                                                 اللغات
                                             </h4>
                                             <div
                                                 className="flex gap-2 justify-end"
-                                                data-oid="fvqrxhv"
+                                                data-oid="qwebz4e"
                                             >
                                                 {selectedConsultant.languages.map((lang, index) => (
                                                     <span
                                                         key={index}
                                                         className="bg-blue-100 text-blue-700 px-2 py-1 rounded-full text-xs"
-                                                        data-oid="wrh92e4"
+                                                        data-oid="3jcx-db"
                                                     >
                                                         {lang}
                                                     </span>
@@ -687,23 +687,23 @@ export default function ConsultantsPage() {
                                             </div>
                                         </div>
 
-                                        <div data-oid="2j1uxon">
+                                        <div data-oid="0q0xq1.">
                                             <h4
                                                 className="font-medium text-gray-800 mb-2 text-right"
-                                                data-oid="yf-baca"
+                                                data-oid="atfw18u"
                                             >
                                                 الأوقات المتاحة اليوم
                                             </h4>
                                             <div
                                                 className="flex flex-wrap gap-2 justify-end"
-                                                data-oid="3u7c4.n"
+                                                data-oid="bux:pvg"
                                             >
                                                 {selectedConsultant.availableSlots.map(
                                                     (slot, index) => (
                                                         <span
                                                             key={index}
                                                             className="bg-green-100 text-green-700 px-2 py-1 rounded-full text-xs"
-                                                            data-oid="-azncbj"
+                                                            data-oid="mx02ygt"
                                                         >
                                                             {slot}
                                                         </span>
@@ -712,30 +712,30 @@ export default function ConsultantsPage() {
                                             </div>
                                         </div>
 
-                                        <div className="border-t pt-4" data-oid="-ocsboj">
+                                        <div className="border-t pt-4" data-oid="r_.zhf5">
                                             <div
                                                 className="flex items-center justify-between mb-4"
-                                                data-oid="caie3-y"
+                                                data-oid="5ssj20i"
                                             >
                                                 <button
                                                     onClick={() =>
                                                         handleBookConsultant(selectedConsultant)
                                                     }
                                                     className="bg-gradient-to-r from-blue-500 to-blue-600 text-white px-4 py-2 rounded-lg font-semibold text-sm hover:from-blue-600 hover:to-blue-700 transition-all duration-200 shadow-md hover:shadow-lg"
-                                                    data-oid="n.igukb"
+                                                    data-oid="l-68b6m"
                                                 >
                                                     احجز الآن
                                                 </button>
-                                                <div className="text-right" data-oid="zrl9io5">
+                                                <div className="text-right" data-oid="eot:.2-">
                                                     <div
                                                         className="text-2xl font-bold text-blue-600"
-                                                        data-oid="lupmkhe"
+                                                        data-oid="xvlda6x"
                                                     >
                                                         {selectedConsultant.price} ريال
                                                     </div>
                                                     <div
                                                         className="text-sm text-gray-500"
-                                                        data-oid="hs-ld7."
+                                                        data-oid="x-udcd0"
                                                     >
                                                         للجلسة الواحدة
                                                     </div>
@@ -747,16 +747,16 @@ export default function ConsultantsPage() {
                             </div>
                         ) : (
                             /* Consultants Grid */
-                            <div className="p-4 space-y-3" data-oid="x.dg_79">
+                            <div className="p-4 space-y-3" data-oid="faw9::p">
                                 {filteredAndSortedConsultants.length === 0 ? (
-                                    <div className="text-center py-8" data-oid="2b.cjdq">
+                                    <div className="text-center py-8" data-oid="vn5m2.r">
                                         <div
                                             className="text-gray-400 text-4xl mb-2"
-                                            data-oid="pl:k2_n"
+                                            data-oid="h.j8iv8"
                                         >
                                             🔍
                                         </div>
-                                        <p className="text-gray-500" data-oid="yjdzmti">
+                                        <p className="text-gray-500" data-oid="g08ygli">
                                             لا توجد نتائج مطابقة للبحث
                                         </p>
                                     </div>
@@ -766,88 +766,88 @@ export default function ConsultantsPage() {
                                             key={consultant.id}
                                             className="bg-white rounded-xl p-4 shadow-sm border border-gray-100 cursor-pointer hover:shadow-md transition-shadow"
                                             onClick={() => setSelectedConsultant(consultant)}
-                                            data-oid="_-1bwlm"
+                                            data-oid="10o9yyr"
                                         >
                                             <div
                                                 className="flex items-center justify-between mb-3"
-                                                data-oid="4jpz6s7"
+                                                data-oid="uw5shq1"
                                             >
                                                 <div
                                                     className="flex items-center gap-3"
-                                                    data-oid="iygzcd5"
+                                                    data-oid="-k7z1pv"
                                                 >
-                                                    <div className="relative" data-oid="dae.-el">
+                                                    <div className="relative" data-oid="au5ks-l">
                                                         <div
                                                             className="w-12 h-12 bg-gradient-to-br from-blue-400 to-purple-500 rounded-full flex items-center justify-center text-white font-bold"
-                                                            data-oid="-4-qr02"
+                                                            data-oid="82t9et3"
                                                         >
                                                             {consultant.avatar}
                                                         </div>
                                                         <div
                                                             className={`absolute -bottom-1 -right-1 w-4 h-4 rounded-full border-2 border-white ${consultant.isOnline ? 'bg-green-500' : 'bg-gray-400'}`}
-                                                            data-oid="kgzy_h_"
+                                                            data-oid="xfp.n__"
                                                         ></div>
                                                     </div>
-                                                    <div className="text-right" data-oid="yjadtbl">
+                                                    <div className="text-right" data-oid="v7.of8p">
                                                         <h3
                                                             className="font-bold text-gray-800"
-                                                            data-oid="u:1smm3"
+                                                            data-oid="c1sf1i-"
                                                         >
                                                             {consultant.name}
                                                         </h3>
                                                         <p
                                                             className="text-sm text-blue-600 font-medium"
-                                                            data-oid="i90yb-y"
+                                                            data-oid="12ra86u"
                                                         >
                                                             {consultant.specialty}
                                                         </p>
                                                         <p
                                                             className="text-xs text-gray-500 bg-gray-100 px-2 py-1 rounded-full inline-block"
-                                                            data-oid="9mk7hk4"
+                                                            data-oid="dbzln6n"
                                                         >
                                                             {consultant.subspecialty}
                                                         </p>
                                                         <p
                                                             className="text-xs text-gray-400 mt-1"
-                                                            data-oid="_.4hufe"
+                                                            data-oid=":h1nhgr"
                                                         >
                                                             {consultant.experience}
                                                         </p>
                                                     </div>
                                                 </div>
-                                                <div className="text-right" data-oid="w5nnghd">
+                                                <div className="text-right" data-oid="p7ww6nr">
                                                     <div
                                                         className="flex items-center gap-1 mb-1"
-                                                        data-oid="xat-44n"
+                                                        data-oid="2z-giie"
                                                     >
                                                         <span
                                                             className="text-xs text-gray-500"
-                                                            data-oid="is6sh38"
+                                                            data-oid="cixvacs"
                                                         >
                                                             ({consultant.reviews})
                                                         </span>
                                                         <span
                                                             className="text-yellow-500"
-                                                            data-oid="sf9n-iz"
+                                                            data-oid="_2g52jq"
                                                         >
                                                             ⭐
                                                         </span>
                                                         <span
                                                             className="text-sm text-gray-600"
-                                                            data-oid="7303jka"
+                                                            data-oid="h6wqjk:"
                                                         >
                                                             {consultant.rating}
                                                         </span>
                                                     </div>
                                                     <div
                                                         className="text-lg font-bold text-blue-600"
-                                                        data-oid=".u68zjw"
+                                                        data-oid="dsy:k9p"
                                                     >
                                                         {consultant.price} ريال
                                                     </div>
                                                     <div
                                                         className="text-xs text-gray-500"
-                                                        data-oid="3:qcq4m"
+                                                        data-oid="g6xuhqu"
                                                     >
                                                         يرد خلال {consultant.responseTime}
                                                     </div>
@@ -856,16 +856,16 @@ export default function ConsultantsPage() {
 
                                             <p
                                                 className="text-sm text-gray-600 text-right mb-3 line-clamp-2"
-                                                data-oid="mr6xlav"
+                                                data-oid="35tch1x"
                                             >
                                                 {consultant.description}
                                             </p>
 
                                             <div
                                                 className="flex items-center justify-between"
-                                                data-oid="5szt-es"
+                                                data-oid="sl1bs9e"
                                             >
-                                                <div className="flex gap-2" data-oid="29gf6rk">
+                                                <div className="flex gap-2" data-oid="di6.yjc">
                                                     <button
                                                         onClick={(e) => {
                                                             e.stopPropagation();
@@ -873,7 +873,7 @@ export default function ConsultantsPage() {
                                                                 '/consultant-profile';
                                                         }}
                                                         className="bg-gray-100 text-gray-700 px-3 py-2 rounded-lg text-sm hover:bg-gray-200"
-                                                        data-oid="l9it.q4"
+                                                        data-oid="v3cldjr"
                                                     >
                                                         الملف الشخصي
                                                     </button>
@@ -883,19 +883,19 @@ export default function ConsultantsPage() {
                                                             handleBookConsultant(consultant);
                                                         }}
                                                         className="bg-gradient-to-r from-blue-500 to-blue-600 text-white px-3 py-1.5 rounded-lg text-xs font-medium hover:from-blue-600 hover:to-blue-700 transition-all duration-200 shadow-sm hover:shadow-md"
-                                                        data-oid=".nuu31:"
+                                                        data-oid="25nv_3y"
                                                     >
                                                         احجز الآن
                                                     </button>
                                                 </div>
-                                                <div className="flex gap-1" data-oid="jo7s:cx">
+                                                <div className="flex gap-1" data-oid="zuggeg8">
                                                     {consultant.languages
                                                         .slice(0, 2)
                                                         .map((lang, index) => (
                                                             <span
                                                                 key={index}
                                                                 className="bg-gray-100 text-gray-600 px-2 py-1 rounded-full text-xs"
-                                                                data-oid="2k-v8o2"
+                                                                data-oid="iql0-kh"
                                                             >
                                                                 {lang}
                                                             </span>

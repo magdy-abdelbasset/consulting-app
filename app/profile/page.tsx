@@ -79,35 +79,35 @@ export default function ProfilePage() {
     return (
         <div
             className="min-h-screen bg-gray-50 flex justify-center items-center p-4"
-            data-oid="1cu23zj"
+            data-oid="-ywrtpc"
         >
             {/* Mobile Phone Frame */}
             <div
                 className="w-80 h-[680px] bg-black rounded-[3rem] p-2 shadow-2xl"
-                data-oid="ex5q-yx"
+                data-oid="6vmv9_i"
             >
                 <div
                     className="w-full h-full bg-white rounded-[2.5rem] overflow-hidden flex flex-col"
-                    data-oid="i92d2-k"
+                    data-oid="7ek57lu"
                 >
                     {/* Status Bar */}
                     <div
                         className="flex justify-between items-center px-6 py-2 text-sm font-medium"
-                        data-oid="-.ro2gi"
+                        data-oid="c1n0fpu"
                     >
-                        <span data-oid="lwy:6ao">9:41</span>
-                        <div className="flex gap-1" data-oid="1ftfart">
+                        <span data-oid="0f5mpax">9:41</span>
+                        <div className="flex gap-1" data-oid="8k8sr.r">
                             <div
                                 className="w-4 h-2 bg-green-500 rounded-sm"
-                                data-oid="9i_ymu7"
+                                data-oid="ag317ye"
                             ></div>
                             <div
                                 className="w-4 h-2 bg-gray-300 rounded-sm"
-                                data-oid=".z:dpfw"
+                                data-oid="l.hb.3h"
                             ></div>
                             <div
                                 className="w-4 h-2 bg-gray-300 rounded-sm"
-                                data-oid="gjimg:1"
+                                data-oid="icaq-xq"
                             ></div>
                         </div>
                     </div>
@@ -115,51 +115,51 @@ export default function ProfilePage() {
                     {/* Header */}
                     <div
                         className="px-6 py-4 bg-gradient-to-r from-blue-600 to-purple-600 text-white"
-                        data-oid="1q2eump"
+                        data-oid="vbfhrxt"
                     >
-                        <div className="flex items-center justify-between" data-oid="u827i:2">
+                        <div className="flex items-center justify-between" data-oid="tk:-i6-">
                             <button
                                 onClick={() => window.history.back()}
                                 className="text-white"
-                                data-oid="ngzjyl7"
+                                data-oid="o7xkv00"
                             >
                                 <svg
                                     className="w-6 h-6"
                                     fill="none"
                                     stroke="currentColor"
                                     viewBox="0 0 24 24"
-                                    data-oid="1c5d8yw"
+                                    data-oid="or1rove"
                                 >
                                     <path
                                         strokeLinecap="round"
                                         strokeLinejoin="round"
                                         strokeWidth={2}
                                         d="M15 19l-7-7 7-7"
-                                        data-oid="x6lp0dn"
+                                        data-oid="7w91337"
                                     />
                                 </svg>
                             </button>
-                            <h1 className="text-xl font-bold" data-oid="2rdmsx5">
+                            <h1 className="text-xl font-bold" data-oid=".86jp3m">
                                 الملف الشخصي
                             </h1>
                             <button
                                 onClick={() => setIsEditing(!isEditing)}
                                 className="text-white"
-                                data-oid="xniyv0_"
+                                data-oid="ojckulb"
                             >
                                 <svg
                                     className="w-6 h-6"
                                     fill="none"
                                     stroke="currentColor"
                                     viewBox="0 0 24 24"
-                                    data-oid="qju4g5p"
+                                    data-oid="2e_mbxq"
                                 >
                                     <path
                                         strokeLinecap="round"
                                         strokeLinejoin="round"
                                         strokeWidth={2}
                                         d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"
-                                        data-oid="_35w6y0"
+                                        data-oid="rejc-.w"
                                     />
                                 </svg>
                             </button>
@@ -167,54 +167,54 @@ export default function ProfilePage() {
                     </div>
 
                     {/* Profile Header */}
-                    <div className="p-6 bg-white border-b border-gray-200" data-oid="ldzck2m">
-                        <div className="text-center mb-4" data-oid="2hgx_h0">
+                    <div className="p-6 bg-white border-b border-gray-200" data-oid="ksm_ua1">
+                        <div className="text-center mb-4" data-oid="v-1w_o:">
                             <div
                                 className="w-20 h-20 bg-gradient-to-br from-blue-400 to-purple-500 rounded-full mx-auto mb-3 flex items-center justify-center text-white text-2xl font-bold"
-                                data-oid="fcghmxg"
+                                data-oid="7ikubbb"
                             >
                                 {userProfile.avatar}
                             </div>
-                            <h2 className="text-xl font-bold text-gray-800" data-oid="l5i30t6">
+                            <h2 className="text-xl font-bold text-gray-800" data-oid="1n91v-i">
                                 {userProfile.name}
                             </h2>
-                            <p className="text-gray-500 text-sm" data-oid="pujqbyp">
+                            <p className="text-gray-500 text-sm" data-oid="7g2cm2l">
                                 {userProfile.email}
                             </p>
-                            <p className="text-gray-400 text-xs mt-1" data-oid="o10jxnj">
+                            <p className="text-gray-400 text-xs mt-1" data-oid="x6.pshe">
                                 عضو منذ {new Date(userProfile.joinDate).toLocaleDateString('ar-SA')}
                             </p>
                         </div>
 
                         {/* Quick Stats */}
-                        <div className="grid grid-cols-3 gap-4" data-oid="lclovlf">
-                            <div className="text-center" data-oid="0ubcx3i">
-                                <div className="text-lg font-bold text-blue-600" data-oid="y09-yer">
+                        <div className="grid grid-cols-3 gap-4" data-oid="y1x7fy5">
+                            <div className="text-center" data-oid="fjj0zdz">
+                                <div className="text-lg font-bold text-blue-600" data-oid="p7kzvcn">
                                     {userProfile.totalConsultations}
                                 </div>
-                                <div className="text-xs text-gray-500" data-oid="ul2_ar:">
+                                <div className="text-xs text-gray-500" data-oid="ge6rlkn">
                                     إجمالي الاستشارات
                                 </div>
                             </div>
-                            <div className="text-center" data-oid="znx9avt">
+                            <div className="text-center" data-oid="6w0rbni">
                                 <div
                                     className="text-lg font-bold text-green-600"
-                                    data-oid="0d742ne"
+                                    data-oid="3cs9o7l"
                                 >
                                     {userProfile.completedConsultations}
                                 </div>
-                                <div className="text-xs text-gray-500" data-oid="f6au8_p">
+                                <div className="text-xs text-gray-500" data-oid="q_h4z4z">
                                     مكتملة
                                 </div>
                             </div>
-                            <div className="text-center" data-oid="061gnic">
+                            <div className="text-center" data-oid="ct4cv6m">
                                 <div
                                     className="text-lg font-bold text-orange-600"
-                                    data-oid="grfpia0"
+                                    data-oid="4hxw0ri"
                                 >
                                     {userProfile.upcomingConsultations}
                                 </div>
-                                <div className="text-xs text-gray-500" data-oid="yp1et_i">
+                                <div className="text-xs text-gray-500" data-oid="zq1qscm">
                                     قادمة
                                 </div>
                             </div>
@@ -222,7 +222,7 @@ export default function ProfilePage() {
                     </div>
 
                     {/* Tabs */}
-                    <div className="flex border-b border-gray-200 bg-white" data-oid="c5l60kc">
+                    <div className="flex border-b border-gray-200 bg-white" data-oid="wh48xtv">
                         {[
                             { id: 'personal', label: 'البيانات الشخصية' },
                             { id: 'settings', label: 'الإعدادات' },
@@ -236,7 +236,7 @@ export default function ProfilePage() {
                                         ? 'text-blue-600 border-b-2 border-blue-600'
                                         : 'text-gray-500'
                                 }`}
-                                data-oid="cvalrm6"
+                                data-oid="zui53r-"
                             >
                                 {tab.label}
                             </button>
@@ -244,16 +244,16 @@ export default function ProfilePage() {
                     </div>
 
                     {/* Tab Content */}
-                    <div className="flex-1 overflow-y-auto" data-oid="m2ciu4.">
+                    <div className="flex-1 overflow-y-auto" data-oid="04p.tet">
                         {activeTab === 'personal' && (
-                            <div className="p-6 space-y-6" data-oid="9dssqa7">
+                            <div className="p-6 space-y-6" data-oid="ue5c84z">
                                 {isEditing ? (
                                     /* Edit Mode */
-                                    <div className="space-y-4" data-oid="6jp.:s8">
-                                        <div data-oid="03gocm1">
+                                    <div className="space-y-4" data-oid="rp.p51r">
+                                        <div data-oid="gpr1xxs">
                                             <label
                                                 className="block text-sm font-medium text-gray-700 mb-2 text-right"
-                                                data-oid="fnuzx7x"
+                                                data-oid="vufqk6a"
                                             >
                                                 الاسم الكامل
                                             </label>
@@ -267,14 +267,14 @@ export default function ProfilePage() {
                                                     })
                                                 }
                                                 className="w-full p-3 border border-gray-300 rounded-xl text-right"
-                                                data-oid="9v:m3yl"
+                                                data-oid="czcj6iu"
                                             />
                                         </div>
 
-                                        <div data-oid="f0lfzce">
+                                        <div data-oid="_o68:c.">
                                             <label
                                                 className="block text-sm font-medium text-gray-700 mb-2 text-right"
-                                                data-oid="5zdss8e"
+                                                data-oid="-mofdd7"
                                             >
                                                 البريد الإلكتروني
                                             </label>
@@ -288,14 +288,14 @@ export default function ProfilePage() {
                                                     })
                                                 }
                                                 className="w-full p-3 border border-gray-300 rounded-xl text-right"
-                                                data-oid="bbjdg36"
+                                                data-oid="bmjbl2a"
                                             />
                                         </div>
 
-                                        <div data-oid="ntcc6da">
+                                        <div data-oid="h.sbhzd">
                                             <label
                                                 className="block text-sm font-medium text-gray-700 mb-2 text-right"
-                                                data-oid="ruf8r9z"
+                                                data-oid="m0bu4u-"
                                             >
                                                 رقم الهاتف
                                             </label>
@@ -309,14 +309,14 @@ export default function ProfilePage() {
                                                     })
                                                 }
                                                 className="w-full p-3 border border-gray-300 rounded-xl text-right"
-                                                data-oid="13xj828"
+                                                data-oid="wa8qfwd"
                                             />
                                         </div>
 
-                                        <div data-oid="0xjqfrh">
+                                        <div data-oid="0x:b6ds">
                                             <label
                                                 className="block text-sm font-medium text-gray-700 mb-2 text-right"
-                                                data-oid="xu0zp2o"
+                                                data-oid="dnm7hku"
                                             >
                                                 اللغة المفضلة
                                             </label>
@@ -329,29 +329,29 @@ export default function ProfilePage() {
                                                     })
                                                 }
                                                 className="w-full p-3 border border-gray-300 rounded-xl text-right"
-                                                data-oid="nyrw2f5"
+                                                data-oid="o46_o-g"
                                             >
-                                                <option value="العربية" data-oid="38avfdu">
+                                                <option value="العربية" data-oid="8asp_xe">
                                                     العربية
                                                 </option>
-                                                <option value="English" data-oid="o:u1lep">
+                                                <option value="English" data-oid="581:2pt">
                                                     English
                                                 </option>
                                             </select>
                                         </div>
 
-                                        <div className="flex gap-3 pt-4" data-oid="1xw-.8-">
+                                        <div className="flex gap-3 pt-4" data-oid="edf3.7-">
                                             <button
                                                 onClick={handleCancel}
                                                 className="flex-1 bg-gray-200 text-gray-700 py-3 rounded-xl font-medium"
-                                                data-oid="f:t0c80"
+                                                data-oid="yw:_9ku"
                                             >
                                                 إلغاء
                                             </button>
                                             <button
                                                 onClick={handleSave}
                                                 className="flex-1 bg-gradient-to-r from-blue-600 to-purple-600 text-white py-3 rounded-xl font-bold"
-                                                data-oid="tqh4e8j"
+                                                data-oid="meaonu."
                                             >
                                                 حفظ
                                             </button>
@@ -359,82 +359,82 @@ export default function ProfilePage() {
                                     </div>
                                 ) : (
                                     /* View Mode */
-                                    <div className="space-y-4" data-oid="9bck4_z">
+                                    <div className="space-y-4" data-oid=":defc0k">
                                         <div
                                             className="bg-white rounded-xl p-4 border border-gray-200"
-                                            data-oid="krl9qlk"
+                                            data-oid=":3gqvs."
                                         >
                                             <h3
                                                 className="font-bold text-gray-800 mb-3 text-right"
-                                                data-oid="vedo7dx"
+                                                data-oid="ig55mk9"
                                             >
                                                 المعلومات الأساسية
                                             </h3>
-                                            <div className="space-y-3" data-oid="6st7dgp">
+                                            <div className="space-y-3" data-oid="kpmnr8y">
                                                 <div
                                                     className="flex justify-between items-center"
-                                                    data-oid="1nk5b9s"
+                                                    data-oid="s0p54rr"
                                                 >
                                                     <span
                                                         className="text-gray-600"
-                                                        data-oid="_vmxkgg"
+                                                        data-oid="66--9a_"
                                                     >
                                                         {userProfile.name}
                                                     </span>
                                                     <span
                                                         className="text-sm text-gray-500"
-                                                        data-oid="db3sume"
+                                                        data-oid="qowstzb"
                                                     >
                                                         الاسم
                                                     </span>
                                                 </div>
                                                 <div
                                                     className="flex justify-between items-center"
-                                                    data-oid="c6xyq12"
+                                                    data-oid="co_j5yw"
                                                 >
                                                     <span
                                                         className="text-gray-600"
-                                                        data-oid="4tyud8-"
+                                                        data-oid="agz6wlm"
                                                     >
                                                         {userProfile.email}
                                                     </span>
                                                     <span
                                                         className="text-sm text-gray-500"
-                                                        data-oid="nmkgmim"
+                                                        data-oid="m2zxq.."
                                                     >
                                                         البريد الإلكتروني
                                                     </span>
                                                 </div>
                                                 <div
                                                     className="flex justify-between items-center"
-                                                    data-oid="zuf491:"
+                                                    data-oid="8734yx7"
                                                 >
                                                     <span
                                                         className="text-gray-600"
-                                                        data-oid="wv6lnkd"
+                                                        data-oid="5lar4zz"
                                                     >
                                                         {userProfile.phone}
                                                     </span>
                                                     <span
                                                         className="text-sm text-gray-500"
-                                                        data-oid="q3gtj_g"
+                                                        data-oid="vbjpvx4"
                                                     >
                                                         رقم الهاتف
                                                     </span>
                                                 </div>
                                                 <div
                                                     className="flex justify-between items-center"
-                                                    data-oid="1g-oiwb"
+                                                    data-oid="uvkf1-g"
                                                 >
                                                     <span
                                                         className="text-gray-600"
-                                                        data-oid="29hexf2"
+                                                        data-oid="o:j-qs_"
                                                     >
                                                         {userProfile.preferredLanguage}
                                                     </span>
                                                     <span
                                                         className="text-sm text-gray-500"
-                                                        data-oid="3pfrk53"
+                                                        data-oid="kgbgqb."
                                                     >
                                                         اللغة المفضلة
                                                     </span>
@@ -444,31 +444,31 @@ export default function ProfilePage() {
 
                                         <div
                                             className="bg-white rounded-xl p-4 border border-gray-200"
-                                            data-oid="jtpw0r."
+                                            data-oid="fl.k4n8"
                                         >
                                             <h3
                                                 className="font-bold text-gray-800 mb-3 text-right"
-                                                data-oid="3fw-wve"
+                                                data-oid="vfv26.r"
                                             >
                                                 المستشارون المفضلون
                                             </h3>
-                                            <div className="space-y-2" data-oid="jo5y-md">
+                                            <div className="space-y-2" data-oid="iqcaxch">
                                                 {userProfile.favoriteConsultants.map(
                                                     (consultant, index) => (
                                                         <div
                                                             key={index}
                                                             className="flex items-center justify-between p-2 bg-blue-50 rounded-lg"
-                                                            data-oid="0fecs.3"
+                                                            data-oid="45tvpg0"
                                                         >
                                                             <button
                                                                 className="text-blue-600 text-sm"
-                                                                data-oid="292g_ih"
+                                                                data-oid="k69jwp5"
                                                             >
                                                                 عرض الملف
                                                             </button>
                                                             <span
                                                                 className="text-gray-700 text-sm"
-                                                                data-oid="ldi5kgi"
+                                                                data-oid="ba4e68j"
                                                             >
                                                                 {consultant}
                                                             </span>
@@ -483,37 +483,37 @@ export default function ProfilePage() {
                         )}
 
                         {activeTab === 'settings' && (
-                            <div className="p-6 space-y-6" data-oid="l9fgmpx">
+                            <div className="p-6 space-y-6" data-oid="j460_gb">
                                 <div
                                     className="bg-white rounded-xl p-4 border border-gray-200"
-                                    data-oid="2kc7l3m"
+                                    data-oid="q-s7vi2"
                                 >
                                     <h3
                                         className="font-bold text-gray-800 mb-4 text-right"
-                                        data-oid=":w1o7.l"
+                                        data-oid=".naqhsf"
                                     >
                                         إعدادات الإشعارات
                                     </h3>
-                                    <div className="space-y-4" data-oid=":zjvrak">
+                                    <div className="space-y-4" data-oid="i6xex:m">
                                         <div
                                             className="flex items-center justify-between"
-                                            data-oid="nrrwwv-"
+                                            data-oid="mn8atj7"
                                         >
                                             <input
                                                 type="checkbox"
                                                 checked={userProfile.notifications.email}
                                                 onChange={() => {}}
                                                 className="text-blue-600"
-                                                data-oid="qux6cu4"
+                                                data-oid="94sebnp"
                                             />
 
-                                            <div className="text-right" data-oid="9six..8">
-                                                <div className="font-medium" data-oid="--krgf_">
+                                            <div className="text-right" data-oid="rnlkegb">
+                                                <div className="font-medium" data-oid="z8hlfym">
                                                     إشعارات البريد الإلكتروني
                                                 </div>
                                                 <div
                                                     className="text-sm text-gray-500"
-                                                    data-oid="mddaj4e"
+                                                    data-oid="tz1k:lb"
                                                 >
                                                     تلقي إشعارات عبر البريد الإلكتروني
                                                 </div>
@@ -522,23 +522,23 @@ export default function ProfilePage() {
 
                                         <div
                                             className="flex items-center justify-between"
-                                            data-oid="99jrrxl"
+                                            data-oid="u.bxlg."
                                         >
                                             <input
                                                 type="checkbox"
                                                 checked={userProfile.notifications.sms}
                                                 onChange={() => {}}
                                                 className="text-blue-600"
-                                                data-oid=":937sn9"
+                                                data-oid="mlcu::_"
                                             />
 
-                                            <div className="text-right" data-oid="fkb35l3">
-                                                <div className="font-medium" data-oid="i1t-.3g">
+                                            <div className="text-right" data-oid="o3x2rsc">
+                                                <div className="font-medium" data-oid="bjxgn7p">
                                                     الرسائل النصية
                                                 </div>
                                                 <div
                                                     className="text-sm text-gray-500"
-                                                    data-oid="bxjmsic"
+                                                    data-oid="g0xlx5p"
                                                 >
                                                     تلقي إشعارات عبر الرسائل النصية
                                                 </div>
@@ -547,23 +547,23 @@ export default function ProfilePage() {
 
                                         <div
                                             className="flex items-center justify-between"
-                                            data-oid="j4-g:g8"
+                                            data-oid="7eahe:c"
                                         >
                                             <input
                                                 type="checkbox"
                                                 checked={userProfile.notifications.push}
                                                 onChange={() => {}}
                                                 className="text-blue-600"
-                                                data-oid="e8v-vf:"
+                                                data-oid="l_.dzo."
                                             />
 
-                                            <div className="text-right" data-oid="s2wkv_h">
-                                                <div className="font-medium" data-oid="_:7q4zu">
+                                            <div className="text-right" data-oid="glb9bfd">
+                                                <div className="font-medium" data-oid=".040q2b">
                                                     الإشعارات الفورية
                                                 </div>
                                                 <div
                                                     className="text-sm text-gray-500"
-                                                    data-oid="e78yg_y"
+                                                    data-oid="1ipdglp"
                                                 >
                                                     تلقي إشعارات فورية في التطبيق
                                                 </div>
@@ -574,53 +574,53 @@ export default function ProfilePage() {
 
                                 <div
                                     className="bg-white rounded-xl p-4 border border-gray-200"
-                                    data-oid="q4bsrhi"
+                                    data-oid="bs5au4j"
                                 >
                                     <h3
                                         className="font-bold text-gray-800 mb-4 text-right"
-                                        data-oid="z7cqpl:"
+                                        data-oid="zktj8q4"
                                     >
                                         إعدادات الخصوصية
                                     </h3>
-                                    <div className="space-y-3" data-oid="ya-u0e_">
+                                    <div className="space-y-3" data-oid="wa46dsa">
                                         <button
                                             className="w-full text-right p-3 hover:bg-gray-50 rounded-lg"
-                                            data-oid="iojrqbo"
+                                            data-oid="s7c5p50"
                                         >
-                                            <div className="font-medium" data-oid="9gum4or">
+                                            <div className="font-medium" data-oid="dp7p-3x">
                                                 إدارة البيانات الشخصية
                                             </div>
                                             <div
                                                 className="text-sm text-gray-500"
-                                                data-oid="0ki5q4v"
+                                                data-oid="l6n5kus"
                                             >
                                                 عرض وتحديث بياناتك الشخصية
                                             </div>
                                         </button>
                                         <button
                                             className="w-full text-right p-3 hover:bg-gray-50 rounded-lg"
-                                            data-oid="67nrdgc"
+                                            data-oid="4.mvqno"
                                         >
-                                            <div className="font-medium" data-oid="4oye7ul">
+                                            <div className="font-medium" data-oid="ao8x911">
                                                 سجل النشاط
                                             </div>
                                             <div
                                                 className="text-sm text-gray-500"
-                                                data-oid="_h66.f6"
+                                                data-oid="pkizv6v"
                                             >
                                                 عرض سجل نشاطك في التطبيق
                                             </div>
                                         </button>
                                         <button
                                             className="w-full text-right p-3 hover:bg-gray-50 rounded-lg text-red-600"
-                                            data-oid="_yf.2o8"
+                                            data-oid="v4fmetm"
                                         >
-                                            <div className="font-medium" data-oid="33huzcw">
+                                            <div className="font-medium" data-oid="5_taomt">
                                                 حذف الحساب
                                             </div>
                                             <div
                                                 className="text-sm text-red-400"
-                                                data-oid="otc4-u7"
+                                                data-oid="t6rau0l"
                                             >
                                                 حذف حسابك نهائياً من التطبيق
                                             </div>
@@ -631,64 +631,64 @@ export default function ProfilePage() {
                         )}
 
                         {activeTab === 'payment' && (
-                            <div className="p-6 space-y-6" data-oid="5g.dbh4">
+                            <div className="p-6 space-y-6" data-oid="3it53ry">
                                 <div
                                     className="bg-white rounded-xl p-4 border border-gray-200"
-                                    data-oid="3f4ws9x"
+                                    data-oid="tislwt6"
                                 >
                                     <div
                                         className="flex items-center justify-between mb-4"
-                                        data-oid="z0a2efl"
+                                        data-oid="2pow_-2"
                                     >
                                         <button
                                             className="text-blue-600 text-sm font-medium"
-                                            data-oid="v6lq_zx"
+                                            data-oid="2s8f:y0"
                                         >
                                             + إضافة بطاقة
                                         </button>
                                         <h3
                                             className="font-bold text-gray-800 text-right"
-                                            data-oid="srpud-r"
+                                            data-oid="abjrgz7"
                                         >
                                             طرق الدفع
                                         </h3>
                                     </div>
-                                    <div className="space-y-3" data-oid="4m2h91y">
+                                    <div className="space-y-3" data-oid="b:jjwxd">
                                         {userProfile.paymentMethods.map((method) => (
                                             <div
                                                 key={method.id}
                                                 className="flex items-center justify-between p-3 border border-gray-200 rounded-lg"
-                                                data-oid="wqc:wy8"
+                                                data-oid="a.dyiiw"
                                             >
                                                 <div
                                                     className="flex items-center gap-2"
-                                                    data-oid="048:74b"
+                                                    data-oid="0xdxccm"
                                                 >
                                                     {method.isDefault && (
                                                         <span
                                                             className="bg-green-100 text-green-700 px-2 py-1 rounded-full text-xs"
-                                                            data-oid="9h1.qlu"
+                                                            data-oid=":w54z3g"
                                                         >
                                                             افتراضي
                                                         </span>
                                                     )}
                                                     <button
                                                         className="text-red-600 text-sm"
-                                                        data-oid="b8dua0h"
+                                                        data-oid="9sc1z7u"
                                                     >
                                                         حذف
                                                     </button>
                                                 </div>
-                                                <div className="text-right" data-oid="2zwvni4">
+                                                <div className="text-right" data-oid="e0u5e-h">
                                                     <div
                                                         className="font-medium capitalize"
-                                                        data-oid="pd03_p4"
+                                                        data-oid="sriy46z"
                                                     >
                                                         {method.type} •••• {method.last4}
                                                     </div>
                                                     <div
                                                         className="text-sm text-gray-500"
-                                                        data-oid="od_cr8q"
+                                                        data-oid="4xputjm"
                                                     >
                                                         بطاقة ائتمان
                                                     </div>
@@ -700,32 +700,32 @@ export default function ProfilePage() {
 
                                 <div
                                     className="bg-white rounded-xl p-4 border border-gray-200"
-                                    data-oid="x3878hd"
+                                    data-oid="ri9xjrr"
                                 >
                                     <h3
                                         className="font-bold text-gray-800 mb-4 text-right"
-                                        data-oid="9wtr_qc"
+                                        data-oid="rr2hn7t"
                                     >
                                         سجل المدفوعات
                                     </h3>
-                                    <div className="space-y-3" data-oid="m9nu8pb">
+                                    <div className="space-y-3" data-oid="cxe.ls_">
                                         <div
                                             className="flex items-center justify-between p-3 border-b border-gray-100"
-                                            data-oid="pk7-yem"
+                                            data-oid=".irwswv"
                                         >
                                             <span
                                                 className="text-green-600 font-medium"
-                                                data-oid="400jc9f"
+                                                data-oid="3:f5nhn"
                                             >
                                                 150 ريال
                                             </span>
-                                            <div className="text-right" data-oid="m17j8q-">
-                                                <div className="font-medium" data-oid="ckmkk7s">
+                                            <div className="text-right" data-oid="7g:g5nm">
+                                                <div className="font-medium" data-oid="a8.pd-a">
                                                     استشارة قانونية
                                                 </div>
                                                 <div
                                                     className="text-sm text-gray-500"
-                                                    data-oid=":9i0isy"
+                                                    data-oid="vfzlrwi"
                                                 >
                                                     15 يناير 2024
                                                 </div>
@@ -733,21 +733,21 @@ export default function ProfilePage() {
                                         </div>
                                         <div
                                             className="flex items-center justify-between p-3 border-b border-gray-100"
-                                            data-oid="xg2r1s3"
+                                            data-oid="0n6n3dl"
                                         >
                                             <span
                                                 className="text-green-600 font-medium"
-                                                data-oid="cnnoag-"
+                                                data-oid="dlgtpnn"
                                             >
                                                 200 ريال
                                             </span>
-                                            <div className="text-right" data-oid="hkfb0h.">
-                                                <div className="font-medium" data-oid="hwi8543">
+                                            <div className="text-right" data-oid="ax-q:rg">
+                                                <div className="font-medium" data-oid="mru38q0">
                                                     استشارة طبية
                                                 </div>
                                                 <div
                                                     className="text-sm text-gray-500"
-                                                    data-oid="j75k7r5"
+                                                    data-oid="3kq4s5k"
                                                 >
                                                     10 يناير 2024
                                                 </div>
@@ -755,21 +755,21 @@ export default function ProfilePage() {
                                         </div>
                                         <div
                                             className="flex items-center justify-between p-3"
-                                            data-oid="ghu4ddu"
+                                            data-oid="xyvggg8"
                                         >
                                             <span
                                                 className="text-green-600 font-medium"
-                                                data-oid=".43w10."
+                                                data-oid="cdpvklq"
                                             >
                                                 120 ريال
                                             </span>
-                                            <div className="text-right" data-oid="khxwbx.">
-                                                <div className="font-medium" data-oid="a7uia:b">
+                                            <div className="text-right" data-oid="cbr4h1v">
+                                                <div className="font-medium" data-oid="lcrobaz">
                                                     استشارة تقنية
                                                 </div>
                                                 <div
                                                     className="text-sm text-gray-500"
-                                                    data-oid="xzi1xii"
+                                                    data-oid="ifmqgie"
                                                 >
                                                     5 يناير 2024
                                                 </div>
