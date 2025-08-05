@@ -721,7 +721,7 @@ export default function ConsultantsPage() {
                                                     onClick={() =>
                                                         handleBookConsultant(selectedConsultant)
                                                     }
-                                                    className="bg-gradient-to-r from-blue-600 to-purple-600 text-white px-6 py-3 rounded-xl font-bold"
+                                                    className="bg-gradient-to-r from-blue-500 to-blue-600 text-white px-4 py-2 rounded-lg font-semibold text-sm hover:from-blue-600 hover:to-blue-700 transition-all duration-200 shadow-md hover:shadow-lg"
                                                     data-oid="n.igukb"
                                                 >
                                                     احجز الآن
@@ -882,7 +882,7 @@ export default function ConsultantsPage() {
                                                             e.stopPropagation();
                                                             handleBookConsultant(consultant);
                                                         }}
-                                                        className="bg-blue-600 text-white px-4 py-2 rounded-lg text-sm hover:bg-blue-700"
+                                                        className="bg-gradient-to-r from-blue-500 to-blue-600 text-white px-3 py-1.5 rounded-lg text-xs font-medium hover:from-blue-600 hover:to-blue-700 transition-all duration-200 shadow-sm hover:shadow-md"
                                                         data-oid=".nuu31:"
                                                     >
                                                         احجز الآن

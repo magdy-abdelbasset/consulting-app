@@ -278,7 +278,7 @@ export default function ConsultantProfilePage() {
                         {/* Book Button */}
                         <button
                             onClick={handleBookConsultant}
-                            className="w-full bg-gradient-to-r from-blue-600 to-purple-600 text-white py-3 rounded-xl font-bold text-lg shadow-lg hover:shadow-xl transition-all"
+                            className="w-full bg-gradient-to-r from-blue-500 to-blue-600 text-white py-2.5 rounded-lg font-semibold text-base shadow-md hover:shadow-lg hover:from-blue-600 hover:to-blue-700 transition-all duration-200 transform hover:scale-[1.02]"
                             data-oid="6v8tnk6"
                         >
                             احجز استشارة - {consultant.price} ريال

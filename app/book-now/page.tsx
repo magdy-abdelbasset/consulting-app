@@ -98,13 +98,29 @@ export default function BookNowPage() {
             return;
         }
 
-        alert('تم تأكيد الحجز بنجاح! سيتم التواصل معك قريباً');
-        // Reset form
-        setSelectedConsultant(null);
-        setSelectedDate('');
-        setSelectedTime('');
-        setShowBookingForm(false);
-        setBookingDetails({ name: '', phone: '', email: '', description: '' });
+        // Show success message with booking details
+        const bookingId = Math.random().toString(36).substr(2, 9).toUpperCase();
+        const selectedDateLabel = generateDates().find((d) => d.value === selectedDate)?.label;
+
+        alert(`✅ تم تأكيد حجزك بنجاح!
+
+📋 تفاصيل الحجز:
+• رقم الحجز: ${bookingId}
+• المستشار: ${selectedConsultant?.name}
+• التاريخ: ${selectedDateLabel}
+• الوقت: ${selectedTime}
+• نوع الاستشارة: ${consultationType === 'written' ? 'استشارة كتابية' : 'مكالمة صوتية'}
+• التكلفة: ${consultationType === 'written' ? selectedConsultant?.writtenPrice : selectedConsultant?.voicePrice} ريال
+
+📱 سيتم التواصل معك على رقم: ${bookingDetails.phone}
+📧 وإرسال تفاصيل الحجز على: ${bookingDetails.email || 'لم يتم تقديم بريد إلكتروني'}
+
+⏰ يرجى الاحتفاظ برقم الحجز للمراجعة`);
+
+        // Redirect to my reservations page
+        setTimeout(() => {
+            window.location.href = '/my-reservations';
+        }, 2000);
     };
 
     const generateDates = () => {
@@ -556,19 +572,113 @@ export default function BookNowPage() {
                                     </div>
                                 )}
 
+                                {/* Booking Summary */}
+                                {selectedConsultant && selectedDate && selectedTime && (
+                                    <div className="mb-6" data-oid="booking-summary">
+                                        <div
+                                            className="bg-blue-50 rounded-xl p-4 border border-blue-200"
+                                            data-oid="1rntqr7"
+                                        >
+                                            <h3
+                                                className="font-bold text-blue-800 mb-3 text-right"
+                                                data-oid="9s8ad2e"
+                                            >
+                                                ملخص الحجز
+                                            </h3>
+                                            <div
+                                                className="space-y-2 text-sm text-blue-700 text-right"
+                                                data-oid="eui_:2n"
+                                            >
+                                                <div
+                                                    className="flex justify-between"
+                                                    data-oid=":1.d:0-"
+                                                >
+                                                    <span data-oid="7t.o1ib">
+                                                        {selectedConsultant.name}
+                                                    </span>
+                                                    <span data-oid="kb.jupl">المستشار:</span>
+                                                </div>
+                                                <div
+                                                    className="flex justify-between"
+                                                    data-oid="5jqy67r"
+                                                >
+                                                    <span data-oid="at0s248">
+                                                        {
+                                                            generateDates().find(
+                                                                (d) => d.value === selectedDate,
+                                                            )?.label
+                                                        }
+                                                    </span>
+                                                    <span data-oid="5jp.pbe">التاريخ:</span>
+                                                </div>
+                                                <div
+                                                    className="flex justify-between"
+                                                    data-oid="be0ju5h"
+                                                >
+                                                    <span data-oid="z-9ju_k">{selectedTime}</span>
+                                                    <span data-oid="hxjkpeq">الوقت:</span>
+                                                </div>
+                                                <div
+                                                    className="flex justify-between"
+                                                    data-oid="k10byrh"
+                                                >
+                                                    <span data-oid="o3kbirm">
+                                                        {consultationType === 'written'
+                                                            ? 'استشارة كتابية'
+                                                            : 'مكالمة صوتية'}
+                                                    </span>
+                                                    <span data-oid="-vss948">النوع:</span>
+                                                </div>
+                                                <div
+                                                    className="flex justify-between font-bold border-t border-blue-300 pt-2"
+                                                    data-oid="zs.-yjx"
+                                                >
+                                                    <span data-oid="juse4t:">
+                                                        {consultationType === 'written'
+                                                            ? selectedConsultant.writtenPrice
+                                                            : selectedConsultant.voicePrice}{' '}
+                                                        ريال
+                                                    </span>
+                                                    <span data-oid="fpzxc.s">المجموع:</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                )}
+
                                 {/* Book Button */}
                                 {selectedConsultant && selectedDate && selectedTime && (
-                                    <button
-                                        onClick={handleBooking}
-                                        className="w-full bg-gradient-to-r from-blue-600 to-purple-600 text-white py-4 rounded-xl font-bold text-lg shadow-lg hover:shadow-xl transition-all"
-                                        data-oid="iq3dpkf"
-                                    >
-                                        متابعة الحجز -{' '}
-                                        {consultationType === 'written'
-                                            ? selectedConsultant.writtenPrice
-                                            : selectedConsultant.voicePrice}{' '}
-                                        ريال
-                                    </button>
+                                    <div className="space-y-3" data-oid="booking-actions">
+                                        <button
+                                            onClick={handleBooking}
+                                            className="w-full bg-gradient-to-r from-blue-500 to-blue-600 text-white py-3 rounded-lg font-semibold text-base shadow-md hover:shadow-lg hover:from-blue-600 hover:to-blue-700 transition-all duration-200 transform hover:scale-[1.02]"
+                                            data-oid="iq3dpkf"
+                                        >
+                                            تأكيد الحجز -{' '}
+                                            {consultationType === 'written'
+                                                ? selectedConsultant.writtenPrice
+                                                : selectedConsultant.voicePrice}{' '}
+                                            ريال
+                                        </button>
+                                        <div className="flex gap-3" data-oid="hhlye:d">
+                                            <button
+                                                onClick={() =>
+                                                    (window.location.href = '/consultant-profile')
+                                                }
+                                                className="flex-1 bg-gray-100 text-gray-700 py-3 rounded-xl font-medium"
+                                                data-oid="e74_di9"
+                                            >
+                                                الملف الشخصي
+                                            </button>
+                                            <button
+                                                onClick={() => (window.location.href = '/chat')}
+                                                className="flex-1 bg-green-100 text-green-700 py-3 rounded-xl font-medium"
+                                                data-oid="ihds0.h"
+                                            >
+                                                تواصل أولاً
+                                            </button>
+                                        </div>
+                                    </div>
                                 )}
                             </>
                         ) : (
@@ -719,7 +829,7 @@ export default function BookNowPage() {
                                     </button>
                                     <button
                                         onClick={confirmBooking}
-                                        className="flex-1 bg-gradient-to-r from-blue-600 to-purple-600 text-white py-3 rounded-xl font-bold"
+                                        className="flex-1 bg-gradient-to-r from-blue-500 to-blue-600 text-white py-2.5 rounded-lg font-semibold text-sm hover:from-blue-600 hover:to-blue-700 transition-all duration-200 shadow-md hover:shadow-lg"
                                         data-oid="a6i.v17"
                                     >
                                         تأكيد الحجز
