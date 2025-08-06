@@ -80,35 +80,35 @@ export default function ReschedulePage() {
     return (
         <div
             className="min-h-screen bg-gray-50 flex justify-center items-center p-4"
-            data-oid="xpsesb6"
+            data-oid="727nzkp"
         >
             {/* Mobile Phone Frame */}
             <div
                 className="w-80 h-[680px] bg-black rounded-[3rem] p-2 shadow-2xl"
-                data-oid="ed5mu6p"
+                data-oid="d60mkiu"
             >
                 <div
                     className="w-full h-full bg-white rounded-[2.5rem] overflow-hidden flex flex-col"
-                    data-oid="4wofopq"
+                    data-oid="mofg1-."
                 >
                     {/* Status Bar */}
                     <div
                         className="flex justify-between items-center px-6 py-2 text-sm font-medium"
-                        data-oid="::tvcxg"
+                        data-oid="v08.q54"
                     >
-                        <span data-oid="::kt-cp">9:41</span>
-                        <div className="flex gap-1" data-oid="4jw8hri">
+                        <span data-oid="w3n0c9j">9:41</span>
+                        <div className="flex gap-1" data-oid="kj23f73">
                             <div
                                 className="w-4 h-2 bg-green-500 rounded-sm"
-                                data-oid="o30hize"
+                                data-oid="bqd.cqx"
                             ></div>
                             <div
                                 className="w-4 h-2 bg-gray-300 rounded-sm"
-                                data-oid="1a.4fj:"
+                                data-oid="qvek5_1"
                             ></div>
                             <div
                                 className="w-4 h-2 bg-gray-300 rounded-sm"
-                                data-oid=":kyp9da"
+                                data-oid="ir8alh4"
                             ></div>
                         </div>
                     </div>
@@ -116,99 +116,99 @@ export default function ReschedulePage() {
                     {/* Header */}
                     <div
                         className="px-6 py-4 bg-gradient-to-r from-yellow-600 to-orange-600 text-white"
-                        data-oid="64uo86q"
+                        data-oid="4-kkym1"
                     >
-                        <div className="flex items-center justify-between" data-oid="13t4d0b">
+                        <div className="flex items-center justify-between" data-oid="4e2pp96">
                             <button
                                 onClick={() => window.history.back()}
                                 className="text-white"
-                                data-oid="khxuvkg"
+                                data-oid="e0ndgib"
                             >
                                 <svg
                                     className="w-6 h-6"
                                     fill="none"
                                     stroke="currentColor"
                                     viewBox="0 0 24 24"
-                                    data-oid="_zwxkdu"
+                                    data-oid="irr:jjw"
                                 >
                                     <path
                                         strokeLinecap="round"
                                         strokeLinejoin="round"
                                         strokeWidth={2}
                                         d="M15 19l-7-7 7-7"
-                                        data-oid="4t_fzgt"
+                                        data-oid="3d.xsws"
                                     />
                                 </svg>
                             </button>
-                            <h1 className="text-xl font-bold" data-oid="e:esd4a">
+                            <h1 className="text-xl font-bold" data-oid="knew8wx">
                                 إعادة جدولة الحجز
                             </h1>
-                            <div className="w-6" data-oid="9d_r527"></div>
+                            <div className="w-6" data-oid="82pc2fg"></div>
                         </div>
-                        <p className="text-center text-orange-100 text-sm mt-1" data-oid="_dw1_ih">
+                        <p className="text-center text-orange-100 text-sm mt-1" data-oid="o3lgl7-">
                             اختر موعداً جديداً مناسباً لك
                         </p>
                     </div>
 
                     {/* Main Content */}
-                    <div className="flex-1 overflow-y-auto p-6" data-oid="hw.ge7k">
+                    <div className="flex-1 overflow-y-auto p-6" data-oid="i_i82ks">
                         {/* Current Reservation Info */}
                         <div
                             className="bg-red-50 rounded-xl p-4 border border-red-200 mb-6"
-                            data-oid="ycjxe1x"
+                            data-oid="99p3:wq"
                         >
                             <h3
                                 className="font-bold text-red-800 mb-3 text-right"
-                                data-oid="72b5:ni"
+                                data-oid="2i81mq2"
                             >
                                 الموعد الحالي
                             </h3>
-                            <div className="flex items-center gap-3 mb-3" data-oid="2wa-3-7">
+                            <div className="flex items-center gap-3 mb-3" data-oid="r4iq:ac">
                                 <div
                                     className="w-12 h-12 bg-gradient-to-br from-blue-400 to-purple-500 rounded-full flex items-center justify-center text-white font-bold"
-                                    data-oid="lcgq-19"
+                                    data-oid="rcl:79s"
                                 >
                                     {reservation.consultantAvatar}
                                 </div>
-                                <div className="text-right" data-oid="3qy45v8">
-                                    <h4 className="font-bold text-gray-800" data-oid="xcz8ers">
+                                <div className="text-right" data-oid="whw_l-:">
+                                    <h4 className="font-bold text-gray-800" data-oid="g8ro14:">
                                         {reservation.consultantName}
                                     </h4>
-                                    <p className="text-sm text-blue-600" data-oid="ehtpstc">
+                                    <p className="text-sm text-blue-600" data-oid="w6:04r6">
                                         {reservation.specialty}
                                     </p>
                                 </div>
                             </div>
-                            <div className="space-y-2 text-sm text-red-700" data-oid="c8fy-pi">
-                                <div className="flex justify-between" data-oid="dau2jw6">
-                                    <span data-oid="zv2m2tz">
+                            <div className="space-y-2 text-sm text-red-700" data-oid="y.oc1tf">
+                                <div className="flex justify-between" data-oid="5eja7o5">
+                                    <span data-oid="ev3duc0">
                                         {new Date(reservation.originalDate).toLocaleDateString(
                                             'ar-SA',
                                         )}
                                     </span>
-                                    <span data-oid="wfgs-5m">التاريخ:</span>
+                                    <span data-oid=".sa1-gj">التاريخ:</span>
                                 </div>
-                                <div className="flex justify-between" data-oid="xb45j93">
-                                    <span data-oid="32s8-ch">{reservation.originalTime}</span>
-                                    <span data-oid="id-lmi5">الوقت:</span>
+                                <div className="flex justify-between" data-oid="69uf:xt">
+                                    <span data-oid="p4.jm1b">{reservation.originalTime}</span>
+                                    <span data-oid="pypk4rl">الوقت:</span>
                                 </div>
-                                <div className="flex justify-between" data-oid="0.6j21c">
-                                    <span data-oid="6u7x:gu">
+                                <div className="flex justify-between" data-oid="bic57g1">
+                                    <span data-oid="y4qp5sp">
                                         {reservation.type === 'written'
                                             ? 'استشارة كتابية'
                                             : 'مكالمة صوتية'}
                                     </span>
-                                    <span data-oid="16spvr6">النوع:</span>
+                                    <span data-oid="k2kg1eb">النوع:</span>
                                 </div>
                             </div>
                         </div>
 
                         {/* New Date Selection */}
-                        <div className="mb-6" data-oid="x8macja">
-                            <h3 className="text-lg font-bold mb-3 text-right" data-oid="u9vc3ds">
+                        <div className="mb-6" data-oid="45hzwq6">
+                            <h3 className="text-lg font-bold mb-3 text-right" data-oid="ldslzr3">
                                 اختر التاريخ الجديد
                             </h3>
-                            <div className="space-y-2" data-oid="y4cu3.4">
+                            <div className="space-y-2" data-oid="v0p2rm6">
                                 {generateDates()
                                     .slice(0, 7)
                                     .map((date) => (
@@ -219,7 +219,7 @@ export default function ReschedulePage() {
                                                     ? 'border-yellow-500 bg-yellow-50'
                                                     : 'border-gray-200 hover:border-gray-300'
                                             }`}
-                                            data-oid=".4k5kl0"
+                                            data-oid="fthdz2r"
                                         >
                                             <input
                                                 type="radio"
@@ -228,12 +228,12 @@ export default function ReschedulePage() {
                                                 checked={selectedDate === date.value}
                                                 onChange={(e) => setSelectedDate(e.target.value)}
                                                 className="text-yellow-600"
-                                                data-oid="t41n_9b"
+                                                data-oid="m7.o-nl"
                                             />
 
                                             <span
                                                 className="font-medium text-right"
-                                                data-oid="nb7pehm"
+                                                data-oid="l._-rwh"
                                             >
                                                 {date.label}
                                             </span>
@@ -244,14 +244,14 @@ export default function ReschedulePage() {
 
                         {/* New Time Selection */}
                         {selectedDate && (
-                            <div className="mb-6" data-oid="k2wbmzr">
+                            <div className="mb-6" data-oid="zrskp5l">
                                 <h3
                                     className="text-lg font-bold mb-3 text-right"
-                                    data-oid="qj4e-5o"
+                                    data-oid="ebw8r8a"
                                 >
                                     اختر الوقت الجديد
                                 </h3>
-                                <div className="grid grid-cols-2 gap-3" data-oid="zte3cow">
+                                <div className="grid grid-cols-2 gap-3" data-oid=":4r20cp">
                                     {availableSlots.map((slot) => (
                                         <button
                                             key={slot}
@@ -261,7 +261,7 @@ export default function ReschedulePage() {
                                                     ? 'border-yellow-500 bg-yellow-500 text-white'
                                                     : 'border-gray-200 hover:border-yellow-300'
                                             }`}
-                                            data-oid="d24movv"
+                                            data-oid="4c9x1ss"
                                         >
                                             {slot}
                                         </button>
@@ -271,8 +271,8 @@ export default function ReschedulePage() {
                         )}
 
                         {/* Reason for Reschedule */}
-                        <div className="mb-6" data-oid="5iwvcp3">
-                            <h3 className="text-lg font-bold mb-3 text-right" data-oid="lyedciy">
+                        <div className="mb-6" data-oid="fvuox70">
+                            <h3 className="text-lg font-bold mb-3 text-right" data-oid="x0ffeiv">
                                 سبب التغيير (اختياري)
                             </h3>
                             <textarea
@@ -280,7 +280,7 @@ export default function ReschedulePage() {
                                 onChange={(e) => setReason(e.target.value)}
                                 className="w-full p-3 border border-gray-300 rounded-xl text-right h-20 resize-none"
                                 placeholder="اكتب سبب تغيير الموعد..."
-                                data-oid="so-1bf9"
+                                data-oid="riq:pgw"
                             />
                         </div>
 
@@ -288,50 +288,50 @@ export default function ReschedulePage() {
                         {selectedDate && selectedTime && (
                             <div
                                 className="bg-green-50 rounded-xl p-4 border border-green-200 mb-6"
-                                data-oid="a:_vtqp"
+                                data-oid="_:93g2r"
                             >
                                 <h3
                                     className="font-bold text-green-800 mb-3 text-right"
-                                    data-oid="5a-5y9t"
+                                    data-oid="g3y2h1n"
                                 >
                                     الموعد الجديد
                                 </h3>
                                 <div
                                     className="space-y-2 text-sm text-green-700 text-right"
-                                    data-oid="vor5u98"
+                                    data-oid="72q-r0e"
                                 >
-                                    <div className="flex justify-between" data-oid="fduxq8j">
-                                        <span data-oid="5vgfejv">
+                                    <div className="flex justify-between" data-oid="-b4t43t">
+                                        <span data-oid="k9xgbms">
                                             {
                                                 generateDates().find(
                                                     (d) => d.value === selectedDate,
                                                 )?.label
                                             }
                                         </span>
-                                        <span data-oid="5w4ce1o">التاريخ:</span>
+                                        <span data-oid="2kavup0">التاريخ:</span>
                                     </div>
-                                    <div className="flex justify-between" data-oid="21d189:">
-                                        <span data-oid="c6url3n">{selectedTime}</span>
-                                        <span data-oid="sdc6uf3">الوقت:</span>
+                                    <div className="flex justify-between" data-oid="f:4lm.h">
+                                        <span data-oid="2pqqaqs">{selectedTime}</span>
+                                        <span data-oid="a-1_joh">الوقت:</span>
                                     </div>
                                     <div
                                         className="flex justify-between font-bold border-t border-green-300 pt-2"
-                                        data-oid="m40_10m"
+                                        data-oid="9nu_myg"
                                     >
-                                        <span data-oid="534sx-5">مجاناً</span>
-                                        <span data-oid="1c7l_wz">رسوم التغيير:</span>
+                                        <span data-oid="pke03-z">مجاناً</span>
+                                        <span data-oid="4baqopr">رسوم التغيير:</span>
                                     </div>
                                 </div>
                             </div>
                         )}
 
                         {/* Action Buttons */}
-                        <div className="space-y-3" data-oid="iplmuqt">
+                        <div className="space-y-3" data-oid="f3gkhcq">
                             {selectedDate && selectedTime && (
                                 <button
                                     onClick={handleReschedule}
                                     className="w-full bg-gradient-to-r from-yellow-600 to-orange-600 text-white py-4 rounded-xl font-bold text-lg shadow-lg hover:shadow-xl transition-all"
-                                    data-oid="e1qi4jt"
+                                    data-oid="tx:5e:x"
                                 >
                                     تأكيد التغيير
                                 </button>
@@ -339,7 +339,7 @@ export default function ReschedulePage() {
                             <button
                                 onClick={() => window.history.back()}
                                 className="w-full bg-gray-200 text-gray-700 py-3 rounded-xl font-medium"
-                                data-oid="4nqnic3"
+                                data-oid="wa2ppfm"
                             >
                                 إلغاء
                             </button>
@@ -348,26 +348,26 @@ export default function ReschedulePage() {
                         {/* Important Notes */}
                         <div
                             className="mt-6 bg-blue-50 rounded-xl p-4 border border-blue-200"
-                            data-oid="obdmidq"
+                            data-oid="pthsx2l"
                         >
                             <h3
                                 className="font-bold text-blue-800 mb-2 text-right"
-                                data-oid="zqa:2yp"
+                                data-oid="fl0gkp:"
                             >
                                 ملاحظات مهمة
                             </h3>
                             <ul
                                 className="text-sm text-blue-700 space-y-1 text-right"
-                                data-oid="xo0d:mn"
+                                data-oid="_zbcxm4"
                             >
-                                <li data-oid="xrdpxfu">
+                                <li data-oid="77wgtkr">
                                     • يمكن تغيير الموعد مجاناً حتى 24 ساعة قبل الموعد
                                 </li>
-                                <li data-oid="gs:3zku">• سيتم إشعار المستشار بالموعد الجديد</li>
-                                <li data-oid="wfdeti9">
+                                <li data-oid="ppgejyx">• سيتم إشعار المستشار بالموعد الجديد</li>
+                                <li data-oid="4a2_o4p">
                                     • في حالة عدم توفر المستشار، سيتم اقتراح بدائل
                                 </li>
-                                <li data-oid="f31r59w">
+                                <li data-oid="q0u.j-_">
                                     • يمكن إلغاء الحجز نهائياً إذا لم تجد موعداً مناسباً
                                 </li>
                             </ul>

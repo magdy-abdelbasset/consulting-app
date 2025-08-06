@@ -215,40 +215,40 @@ export default function CurrentBookingsPage() {
     return (
         <div
             className="min-h-screen bg-gray-50 flex justify-center items-center p-4"
-            data-oid="current-bookings-container"
+            data-oid="s.e381y"
         >
             {/* Mobile Phone Frame */}
             <div
                 className="w-80 h-[680px] bg-black rounded-[3rem] p-2 shadow-2xl"
-                data-oid="phone-frame"
+                data-oid="ubh27tz"
             >
                 <div
                     className="w-full h-full bg-white rounded-[2.5rem] overflow-hidden flex flex-col"
-                    data-oid="phone-content"
+                    data-oid="04oab-v"
                 >
                     {/* Status Bar */}
                     <div
                         className="flex justify-between items-center px-6 py-2 text-sm font-medium"
-                        data-oid="status-bar"
+                        data-oid="lctu9rh"
                     >
-                        <span data-oid="time">
+                        <span data-oid="ipve:rk">
                             {currentTime.toLocaleTimeString('ar-SA', {
                                 hour: '2-digit',
                                 minute: '2-digit',
                             })}
                         </span>
-                        <div className="flex gap-1" data-oid="battery-indicators">
+                        <div className="flex gap-1" data-oid="tjnu328">
                             <div
                                 className="w-4 h-2 bg-green-500 rounded-sm"
-                                data-oid="battery-1"
+                                data-oid="fb_4a7e"
                             ></div>
                             <div
                                 className="w-4 h-2 bg-green-500 rounded-sm"
-                                data-oid="battery-2"
+                                data-oid="bqpvm:t"
                             ></div>
                             <div
                                 className="w-4 h-2 bg-gray-300 rounded-sm"
-                                data-oid="battery-3"
+                                data-oid="kbj.3rr"
                             ></div>
                         </div>
                     </div>
@@ -256,42 +256,36 @@ export default function CurrentBookingsPage() {
                     {/* Header */}
                     <div
                         className="px-6 py-4 bg-gradient-to-r from-green-600 to-blue-600 text-white"
-                        data-oid="header"
+                        data-oid="dxcr3hj"
                     >
-                        <div
-                            className="flex items-center justify-between"
-                            data-oid="header-content"
-                        >
+                        <div className="flex items-center justify-between" data-oid="_7fmac1">
                             <button
                                 onClick={() => window.history.back()}
                                 className="text-white"
-                                data-oid="back-button"
+                                data-oid="804qmy0"
                             >
                                 <svg
                                     className="w-6 h-6"
                                     fill="none"
                                     stroke="currentColor"
                                     viewBox="0 0 24 24"
-                                    data-oid="back-icon"
+                                    data-oid="fxxydfa"
                                 >
                                     <path
                                         strokeLinecap="round"
                                         strokeLinejoin="round"
                                         strokeWidth={2}
                                         d="M15 19l-7-7 7-7"
-                                        data-oid="back-path"
+                                        data-oid="xuye3ue"
                                     />
                                 </svg>
                             </button>
-                            <h1 className="text-xl font-bold" data-oid="page-title">
+                            <h1 className="text-xl font-bold" data-oid="-wyb6kd">
                                 الحجوزات الجارية
                             </h1>
-                            <div className="w-6" data-oid="header-spacer"></div>
+                            <div className="w-6" data-oid="5l7cjc_"></div>
                         </div>
-                        <p
-                            className="text-center text-green-100 text-sm mt-1"
-                            data-oid="page-subtitle"
-                        >
+                        <p className="text-center text-green-100 text-sm mt-1" data-oid="l.n-o1k">
                             الاستشارات النشطة والجارية اليوم
                         </p>
                     </div>
@@ -299,57 +293,54 @@ export default function CurrentBookingsPage() {
                     {/* Live Status Indicator */}
                     <div
                         className="px-6 py-3 bg-gradient-to-r from-red-500 to-pink-500 text-white"
-                        data-oid="live-indicator"
+                        data-oid="7klr3c8"
                     >
-                        <div
-                            className="flex items-center justify-center gap-2"
-                            data-oid="live-content"
-                        >
+                        <div className="flex items-center justify-center gap-2" data-oid="yu-05ex">
                             <div
                                 className="w-3 h-3 bg-white rounded-full animate-pulse"
-                                data-oid="live-dot"
+                                data-oid="5wv6m_n"
                             ></div>
-                            <span className="text-sm font-bold" data-oid="live-text">
+                            <span className="text-sm font-bold" data-oid="a5df2eq">
                                 مباشر الآن
                             </span>
                             <div
                                 className="w-3 h-3 bg-white rounded-full animate-pulse"
-                                data-oid="live-dot-2"
+                                data-oid="-at.j0w"
                             ></div>
                         </div>
                     </div>
 
                     {/* Main Content */}
-                    <div className="flex-1 overflow-y-auto" data-oid="main-content">
+                    <div className="flex-1 overflow-y-auto" data-oid="birzr55">
                         {!showDetails ? (
-                            <div className="p-6" data-oid="bookings-list">
+                            <div className="p-6" data-oid="0-1:_zk">
                                 {sortedBookings.length === 0 ? (
-                                    <div className="text-center py-12" data-oid="empty-state">
-                                        <div className="text-6xl mb-4" data-oid="empty-icon">
+                                    <div className="text-center py-12" data-oid="9-_qtt1">
+                                        <div className="text-6xl mb-4" data-oid="7j96ony">
                                             📅
                                         </div>
                                         <h3
                                             className="text-lg font-bold text-gray-800 mb-2"
-                                            data-oid="empty-title"
+                                            data-oid="zw1pcpu"
                                         >
                                             لا توجد حجوزات جارية
                                         </h3>
                                         <p
                                             className="text-gray-500 text-sm mb-6"
-                                            data-oid="empty-description"
+                                            data-oid="_-i:y3v"
                                         >
                                             ستظهر هنا الاستشارات النشطة والجارية
                                         </p>
                                         <button
                                             onClick={() => (window.location.href = '/book-now')}
                                             className="bg-gradient-to-r from-green-600 to-blue-600 text-white px-6 py-3 rounded-xl font-bold"
-                                            data-oid="book-now-button"
+                                            data-oid="6exv77o"
                                         >
                                             احجز استشارة جديدة
                                         </button>
                                     </div>
                                 ) : (
-                                    <div className="space-y-4" data-oid="bookings-grid">
+                                    <div className="space-y-4" data-oid="a4rxitk">
                                         {sortedBookings.map((booking) => (
                                             <div
                                                 key={booking.id}
@@ -360,51 +351,48 @@ export default function CurrentBookingsPage() {
                                                           ? 'bg-gradient-to-r from-yellow-50 to-orange-50 border-yellow-300'
                                                           : 'bg-white border-blue-200'
                                                 }`}
-                                                data-oid="booking-card"
+                                                data-oid="3tbulo9"
                                             >
                                                 {/* Status Header */}
                                                 <div
                                                     className="flex items-center justify-between mb-3"
-                                                    data-oid="booking-header"
+                                                    data-oid="fjhm-py"
                                                 >
                                                     <div
                                                         className="flex items-center gap-2"
-                                                        data-oid="status-info"
+                                                        data-oid="s6gabc3"
                                                     >
                                                         <span
                                                             className="text-lg"
-                                                            data-oid="status-icon"
+                                                            data-oid="r24e4ve"
                                                         >
                                                             {getStatusIcon(booking.status)}
                                                         </span>
                                                         <span
                                                             className={`px-3 py-1 rounded-full text-xs font-bold border ${getStatusColor(booking.status)}`}
-                                                            data-oid="status-badge"
+                                                            data-oid="xqp9.h8"
                                                         >
                                                             {getStatusText(booking.status)}
                                                         </span>
                                                         {booking.isLive && (
                                                             <span
                                                                 className="px-2 py-1 bg-red-500 text-white text-xs rounded-full font-bold animate-pulse"
-                                                                data-oid="live-badge"
+                                                                data-oid="5l08:-4"
                                                             >
                                                                 LIVE
                                                             </span>
                                                         )}
                                                     </div>
-                                                    <div
-                                                        className="text-right"
-                                                        data-oid="booking-info"
-                                                    >
+                                                    <div className="text-right" data-oid="lz1bomf">
                                                         <h3
                                                             className="font-bold text-gray-800 text-sm"
-                                                            data-oid="consultant-name"
+                                                            data-oid="y.0x.9e"
                                                         >
                                                             {booking.consultantName}
                                                         </h3>
                                                         <p
                                                             className="text-xs text-blue-600"
-                                                            data-oid="consultant-specialty"
+                                                            data-oid="10.4657"
                                                         >
                                                             {booking.specialty}
                                                         </p>
@@ -412,34 +400,31 @@ export default function CurrentBookingsPage() {
                                                 </div>
 
                                                 {/* Booking Details */}
-                                                <div
-                                                    className="space-y-2 mb-4"
-                                                    data-oid="booking-details"
-                                                >
+                                                <div className="space-y-2 mb-4" data-oid="wm0:-oz">
                                                     <div
                                                         className="flex items-center justify-between text-sm"
-                                                        data-oid="time-info"
+                                                        data-oid="rtusw80"
                                                     >
                                                         <span
                                                             className="font-medium text-gray-800"
-                                                            data-oid="time-value"
+                                                            data-oid="3tw5oek"
                                                         >
                                                             {booking.time}
                                                         </span>
                                                         <span
                                                             className="text-gray-500"
-                                                            data-oid="time-label"
+                                                            data-oid="o7.8dhu"
                                                         >
                                                             🕐 الوقت:
                                                         </span>
                                                     </div>
                                                     <div
                                                         className="flex items-center justify-between text-sm"
-                                                        data-oid="type-info"
+                                                        data-oid="0th9bjn"
                                                     >
                                                         <span
                                                             className="text-gray-600"
-                                                            data-oid="type-value"
+                                                            data-oid="qldfmo:"
                                                         >
                                                             {booking.type === 'written'
                                                                 ? 'استشارة كتابية'
@@ -447,7 +432,7 @@ export default function CurrentBookingsPage() {
                                                         </span>
                                                         <span
                                                             className="text-gray-500"
-                                                            data-oid="type-label"
+                                                            data-oid="9l:a5xn"
                                                         >
                                                             {booking.type === 'written'
                                                                 ? '📝'
@@ -458,17 +443,17 @@ export default function CurrentBookingsPage() {
                                                     {booking.status === 'confirmed' && (
                                                         <div
                                                             className="flex items-center justify-between text-sm"
-                                                            data-oid="countdown-info"
+                                                            data-oid="fm4m4.r"
                                                         >
                                                             <span
                                                                 className="text-blue-600 font-medium"
-                                                                data-oid="countdown-value"
+                                                                data-oid="..0tl_3"
                                                             >
                                                                 {getTimeUntilBooking(booking.time)}
                                                             </span>
                                                             <span
                                                                 className="text-gray-500"
-                                                                data-oid="countdown-label"
+                                                                data-oid="wh.c7qg"
                                                             >
                                                                 ⏰ متبقي:
                                                             </span>
@@ -478,17 +463,17 @@ export default function CurrentBookingsPage() {
                                                         booking.status === 'in-progress' && (
                                                             <div
                                                                 className="flex items-center justify-between text-sm"
-                                                                data-oid="duration-info"
+                                                                data-oid="pi9cdms"
                                                             >
                                                                 <span
                                                                     className="text-green-600 font-medium"
-                                                                    data-oid="duration-value"
+                                                                    data-oid="fitizl5"
                                                                 >
                                                                     {booking.duration} دقيقة
                                                                 </span>
                                                                 <span
                                                                     className="text-gray-500"
-                                                                    data-oid="duration-label"
+                                                                    data-oid="m5gze3f"
                                                                 >
                                                                     ⏱️ المدة:
                                                                 </span>
@@ -498,13 +483,10 @@ export default function CurrentBookingsPage() {
 
                                                 {/* Description */}
                                                 {booking.description && (
-                                                    <div
-                                                        className="mb-4"
-                                                        data-oid="description-section"
-                                                    >
+                                                    <div className="mb-4" data-oid="fya054d">
                                                         <p
                                                             className="text-xs text-gray-600 bg-gray-50 p-2 rounded-lg text-right"
-                                                            data-oid="description-text"
+                                                            data-oid="jvapxt7"
                                                         >
                                                             {booking.description}
                                                         </p>
@@ -512,19 +494,16 @@ export default function CurrentBookingsPage() {
                                                 )}
 
                                                 {/* Action Buttons */}
-                                                <div
-                                                    className="flex gap-2"
-                                                    data-oid="action-buttons"
-                                                >
+                                                <div className="flex gap-2" data-oid="kt8x7-:">
                                                     {booking.status === 'in-progress' && (
                                                         <button
                                                             onClick={() =>
                                                                 handleJoinSession(booking)
                                                             }
                                                             className="flex-1 bg-gradient-to-r from-green-600 to-blue-600 text-white py-3 px-4 rounded-xl text-sm font-bold hover:from-green-700 hover:to-blue-700 flex items-center justify-center gap-2"
-                                                            data-oid="join-session-button"
+                                                            data-oid="vhmjyea"
                                                         >
-                                                            <span data-oid="join-icon">
+                                                            <span data-oid="s6:hct2">
                                                                 {booking.type === 'voice'
                                                                     ? '📞'
                                                                     : '💬'}
@@ -540,7 +519,7 @@ export default function CurrentBookingsPage() {
                                                                     handleJoinSession(booking)
                                                                 }
                                                                 className="flex-1 bg-gradient-to-r from-yellow-500 to-orange-500 text-white py-3 px-4 rounded-xl text-sm font-bold hover:from-yellow-600 hover:to-orange-600"
-                                                                data-oid="waiting-join-button"
+                                                                data-oid="x54l:z-"
                                                             >
                                                                 دخول الانتظار
                                                             </button>
@@ -549,7 +528,7 @@ export default function CurrentBookingsPage() {
                                                                     handleContactConsultant(booking)
                                                                 }
                                                                 className="flex-1 bg-blue-500 text-white py-3 px-4 rounded-xl text-sm font-bold hover:bg-blue-600"
-                                                                data-oid="contact-waiting-button"
+                                                                data-oid=":j-y-k9"
                                                             >
                                                                 تواصل سريع
                                                             </button>
@@ -563,7 +542,7 @@ export default function CurrentBookingsPage() {
                                                                     handleContactConsultant(booking)
                                                                 }
                                                                 className="flex-1 bg-blue-500 text-white py-2 px-3 rounded-lg text-sm font-medium hover:bg-blue-600"
-                                                                data-oid="contact-confirmed-button"
+                                                                data-oid="48us3sh"
                                                             >
                                                                 تواصل مسبق
                                                             </button>
@@ -573,7 +552,7 @@ export default function CurrentBookingsPage() {
                                                                     setShowDetails(true);
                                                                 }}
                                                                 className="flex-1 bg-gray-100 text-gray-700 py-2 px-3 rounded-lg text-sm font-medium hover:bg-gray-200"
-                                                                data-oid="details-confirmed-button"
+                                                                data-oid="ftvp0v2"
                                                             >
                                                                 التفاصيل
                                                             </button>
@@ -587,37 +566,31 @@ export default function CurrentBookingsPage() {
                             </div>
                         ) : (
                             /* Booking Details View */
-                            <div className="p-6" data-oid="details-view">
-                                <div className="space-y-6" data-oid="details-content">
+                            <div className="p-6" data-oid="d4nsim7">
+                                <div className="space-y-6" data-oid="50z8j_8">
                                     {/* Live Status for Details */}
                                     {selectedBooking?.isLive && (
                                         <div
                                             className="bg-gradient-to-r from-red-500 to-pink-500 text-white p-4 rounded-xl text-center"
-                                            data-oid="live-status-detail"
+                                            data-oid="1645hwx"
                                         >
                                             <div
                                                 className="flex items-center justify-center gap-2 mb-2"
-                                                data-oid="live-indicator-detail"
+                                                data-oid="yjr6w8l"
                                             >
                                                 <div
                                                     className="w-3 h-3 bg-white rounded-full animate-pulse"
-                                                    data-oid="live-dot-detail"
+                                                    data-oid="rrm6leu"
                                                 ></div>
-                                                <span
-                                                    className="font-bold"
-                                                    data-oid="live-text-detail"
-                                                >
+                                                <span className="font-bold" data-oid="9t7uifq">
                                                     الاستشارة جارية الآن
                                                 </span>
                                                 <div
                                                     className="w-3 h-3 bg-white rounded-full animate-pulse"
-                                                    data-oid="live-dot-detail-2"
+                                                    data-oid=":-1f37o"
                                                 ></div>
                                             </div>
-                                            <p
-                                                className="text-sm opacity-90"
-                                                data-oid="live-description"
-                                            >
+                                            <p className="text-sm opacity-90" data-oid="jne_6rl">
                                                 يمكنك الانضمام للاستشارة في أي وقت
                                             </p>
                                         </div>
@@ -626,49 +599,43 @@ export default function CurrentBookingsPage() {
                                     {/* Consultant Info */}
                                     <div
                                         className="bg-white rounded-xl p-4 border border-gray-200 shadow-sm"
-                                        data-oid="consultant-info-detail"
+                                        data-oid="6prg8l7"
                                     >
                                         <div
                                             className="flex items-center gap-4 mb-4"
-                                            data-oid="consultant-header-detail"
+                                            data-oid="ib1lhrj"
                                         >
                                             <div
                                                 className="w-16 h-16 bg-gradient-to-br from-green-400 to-blue-500 rounded-full flex items-center justify-center text-white text-xl font-bold"
-                                                data-oid="consultant-avatar-detail"
+                                                data-oid="7kip_6l"
                                             >
                                                 {selectedBooking?.consultantAvatar}
                                             </div>
-                                            <div
-                                                className="text-right flex-1"
-                                                data-oid="consultant-details-detail"
-                                            >
+                                            <div className="text-right flex-1" data-oid="ighsqx:">
                                                 <h3
                                                     className="text-lg font-bold text-gray-800"
-                                                    data-oid="consultant-name-detail"
+                                                    data-oid="7vmj9dy"
                                                 >
                                                     {selectedBooking?.consultantName}
                                                 </h3>
                                                 <p
                                                     className="text-blue-600 font-medium"
-                                                    data-oid="consultant-specialty-detail"
+                                                    data-oid="z37h18-"
                                                 >
                                                     {selectedBooking?.specialty}
                                                 </p>
                                                 <div
                                                     className="flex items-center gap-2 mt-2"
-                                                    data-oid="status-container-detail"
+                                                    data-oid="9ht9mhl"
                                                 >
-                                                    <span
-                                                        className="text-lg"
-                                                        data-oid="status-icon-detail"
-                                                    >
+                                                    <span className="text-lg" data-oid="9yeraka">
                                                         {getStatusIcon(
                                                             selectedBooking?.status || '',
                                                         )}
                                                     </span>
                                                     <span
                                                         className={`px-3 py-1 rounded-full text-xs font-bold border ${getStatusColor(selectedBooking?.status || '')}`}
-                                                        data-oid="status-badge-detail"
+                                                        data-oid="-51:e16"
                                                     >
                                                         {getStatusText(
                                                             selectedBooking?.status || '',
@@ -682,64 +649,61 @@ export default function CurrentBookingsPage() {
                                     {/* Booking Details */}
                                     <div
                                         className="bg-white rounded-xl p-4 border border-gray-200 shadow-sm"
-                                        data-oid="booking-details-card"
+                                        data-oid="dss1vto"
                                     >
                                         <h3
                                             className="font-bold text-gray-800 mb-4 text-right"
-                                            data-oid="details-title"
+                                            data-oid="_.yg35g"
                                         >
                                             تفاصيل الحجز الجاري
                                         </h3>
-                                        <div className="space-y-3" data-oid="details-list">
+                                        <div className="space-y-3" data-oid="ij_3j8_">
                                             <div
                                                 className="flex justify-between items-center"
-                                                data-oid="detail-time"
+                                                data-oid="ckbfvfj"
                                             >
                                                 <span
                                                     className="text-gray-600 font-medium"
-                                                    data-oid="detail-time-value"
+                                                    data-oid="_mx1n14"
                                                 >
                                                     {selectedBooking?.time}
                                                 </span>
                                                 <span
                                                     className="text-sm text-gray-500"
-                                                    data-oid="detail-time-label"
+                                                    data-oid=".w__2ze"
                                                 >
                                                     الوقت
                                                 </span>
                                             </div>
                                             <div
                                                 className="flex justify-between items-center"
-                                                data-oid="detail-type"
+                                                data-oid="32v4xk1"
                                             >
-                                                <span
-                                                    className="text-gray-600"
-                                                    data-oid="detail-type-value"
-                                                >
+                                                <span className="text-gray-600" data-oid="3dwry3y">
                                                     {selectedBooking?.type === 'written'
                                                         ? 'استشارة كتابية'
                                                         : 'مكالمة صوتية'}
                                                 </span>
                                                 <span
                                                     className="text-sm text-gray-500"
-                                                    data-oid="detail-type-label"
+                                                    data-oid="yblh69-"
                                                 >
                                                     نوع الاستشارة
                                                 </span>
                                             </div>
                                             <div
                                                 className="flex justify-between items-center"
-                                                data-oid="detail-price"
+                                                data-oid="6z2tzq9"
                                             >
                                                 <span
                                                     className="text-blue-600 font-bold"
-                                                    data-oid="detail-price-value"
+                                                    data-oid="18_bsk3"
                                                 >
                                                     {selectedBooking?.price} ريال
                                                 </span>
                                                 <span
                                                     className="text-sm text-gray-500"
-                                                    data-oid="detail-price-label"
+                                                    data-oid="x6_e-sm"
                                                 >
                                                     التكلفة
                                                 </span>
@@ -747,17 +711,17 @@ export default function CurrentBookingsPage() {
                                             {selectedBooking?.duration && (
                                                 <div
                                                     className="flex justify-between items-center"
-                                                    data-oid="detail-duration"
+                                                    data-oid="wr6_2l5"
                                                 >
                                                     <span
                                                         className="text-green-600 font-medium"
-                                                        data-oid="detail-duration-value"
+                                                        data-oid="5hlb19x"
                                                     >
                                                         {selectedBooking.duration} دقيقة
                                                     </span>
                                                     <span
                                                         className="text-sm text-gray-500"
-                                                        data-oid="detail-duration-label"
+                                                        data-oid="v4kffrx"
                                                     >
                                                         مدة الاستشارة
                                                     </span>
@@ -770,17 +734,17 @@ export default function CurrentBookingsPage() {
                                     {selectedBooking?.description && (
                                         <div
                                             className="bg-white rounded-xl p-4 border border-gray-200 shadow-sm"
-                                            data-oid="description-card-detail"
+                                            data-oid="_56f.am"
                                         >
                                             <h3
                                                 className="font-bold text-gray-800 mb-3 text-right"
-                                                data-oid="description-title-detail"
+                                                data-oid="luezdff"
                                             >
                                                 وصف الاستشارة
                                             </h3>
                                             <p
                                                 className="text-gray-600 text-right leading-relaxed"
-                                                data-oid="description-content-detail"
+                                                data-oid="wd-82ty"
                                             >
                                                 {selectedBooking.description}
                                             </p>
@@ -788,17 +752,14 @@ export default function CurrentBookingsPage() {
                                     )}
 
                                     {/* Action Buttons */}
-                                    <div className="space-y-3" data-oid="detail-actions">
+                                    <div className="space-y-3" data-oid="g76864:">
                                         {selectedBooking?.status === 'in-progress' && (
                                             <button
                                                 onClick={() => handleJoinSession(selectedBooking)}
                                                 className="w-full bg-gradient-to-r from-green-600 to-blue-600 text-white py-4 rounded-xl font-bold text-lg hover:from-green-700 hover:to-blue-700 flex items-center justify-center gap-3"
-                                                data-oid="join-session-detail-button"
+                                                data-oid="52-_n1q"
                                             >
-                                                <span
-                                                    className="text-2xl"
-                                                    data-oid="join-icon-detail"
-                                                >
+                                                <span className="text-2xl" data-oid="xa9kg5v">
                                                     {selectedBooking.type === 'voice' ? '📞' : '💬'}
                                                 </span>
                                                 انضم للاستشارة الآن
@@ -806,13 +767,13 @@ export default function CurrentBookingsPage() {
                                         )}
 
                                         {selectedBooking?.status === 'waiting' && (
-                                            <div className="space-y-3" data-oid="waiting-actions">
+                                            <div className="space-y-3" data-oid="00.a3io">
                                                 <button
                                                     onClick={() =>
                                                         handleJoinSession(selectedBooking)
                                                     }
                                                     className="w-full bg-gradient-to-r from-yellow-500 to-orange-500 text-white py-4 rounded-xl font-bold text-lg hover:from-yellow-600 hover:to-orange-600"
-                                                    data-oid="join-waiting-detail-button"
+                                                    data-oid="pl1ghu."
                                                 >
                                                     دخول غرفة الانتظار
                                                 </button>
@@ -821,7 +782,7 @@ export default function CurrentBookingsPage() {
                                                         handleContactConsultant(selectedBooking)
                                                     }
                                                     className="w-full bg-blue-500 text-white py-3 rounded-xl font-bold hover:bg-blue-600"
-                                                    data-oid="contact-waiting-detail-button"
+                                                    data-oid="g4c2fez"
                                                 >
                                                     تواصل مع المستشار
                                                 </button>
@@ -829,23 +790,23 @@ export default function CurrentBookingsPage() {
                                         )}
 
                                         {selectedBooking?.status === 'confirmed' && (
-                                            <div className="space-y-3" data-oid="confirmed-actions">
+                                            <div className="space-y-3" data-oid="mmjcf.v">
                                                 <button
                                                     onClick={() =>
                                                         handleContactConsultant(selectedBooking)
                                                     }
                                                     className="w-full bg-blue-600 text-white py-4 rounded-xl font-bold text-lg hover:bg-blue-700"
-                                                    data-oid="contact-confirmed-detail-button"
+                                                    data-oid="45eb-j8"
                                                 >
                                                     تواصل مع المستشار الآن
                                                 </button>
                                                 <div
                                                     className="text-center p-3 bg-blue-50 rounded-xl"
-                                                    data-oid="countdown-section"
+                                                    data-oid="n4ketj6"
                                                 >
                                                     <p
                                                         className="text-blue-700 font-medium"
-                                                        data-oid="countdown-text"
+                                                        data-oid="mx19m.0"
                                                     >
                                                         ⏰{' '}
                                                         {getTimeUntilBooking(selectedBooking.time)}
@@ -857,7 +818,7 @@ export default function CurrentBookingsPage() {
                                         <button
                                             onClick={() => setShowDetails(false)}
                                             className="w-full bg-gray-200 text-gray-700 py-3 rounded-xl font-bold hover:bg-gray-300"
-                                            data-oid="back-to-list-detail-button"
+                                            data-oid="z4hlavp"
                                         >
                                             العودة للقائمة
                                         </button>
@@ -868,22 +829,19 @@ export default function CurrentBookingsPage() {
                     </div>
 
                     {/* Quick Actions Footer */}
-                    <div
-                        className="p-4 bg-gray-50 border-t border-gray-200"
-                        data-oid="quick-actions-footer"
-                    >
-                        <div className="flex gap-2" data-oid="footer-buttons">
+                    <div className="p-4 bg-gray-50 border-t border-gray-200" data-oid="vja8krx">
+                        <div className="flex gap-2" data-oid="_6fk6sk">
                             <button
                                 onClick={() => (window.location.href = '/my-reservations')}
                                 className="flex-1 bg-white text-gray-700 py-2 px-3 rounded-lg text-sm font-medium border border-gray-200 hover:bg-gray-50"
-                                data-oid="all-reservations-button"
+                                data-oid="dp8iii6"
                             >
                                 جميع الحجوزات
                             </button>
                             <button
                                 onClick={() => (window.location.href = '/book-now')}
                                 className="flex-1 bg-gradient-to-r from-green-600 to-blue-600 text-white py-2 px-3 rounded-lg text-sm font-bold hover:from-green-700 hover:to-blue-700"
-                                data-oid="new-booking-footer-button"
+                                data-oid="4c09e-0"
                             >
                                 حجز جديد
                             </button>
