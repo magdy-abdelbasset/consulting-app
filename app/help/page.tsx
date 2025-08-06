@@ -19,25 +19,25 @@ const faqItems: FAQItem[] = [
     {
         id: 2,
         question: 'ما هي طرق الدفع المتاحة؟',
-        answer: 'نقبل جميع البطاقات الائتمانية (فيزا، ماستركارد، مدى) بالإضافة إلى Apple Pay و STC Pay.',
+        answer: 'نقبل جميع البطاقات الائتمانية (فيزا، ماستركارد، مدى) بالإضافة إلى Apple Pay و STC Pay والتحويل البنكي.',
         category: 'payment',
     },
     {
         id: 3,
         question: 'هل يمكنني إلغاء أو تعديل موعد الاستشارة؟',
-        answer: 'يمكنك إلغاء أو تعديل موعد الاستشارة حتى 24 ساعة قبل الموعد المحدد. بعد ذلك، قد تطبق رسوم إلغاء.',
+        answer: 'يمكنك إلغاء أو تعديل موعد الاستشارة حتى 24 ساعة قبل الموعد المحدد. بعد ذلك، قد تطبق رسوم إلغاء بنسبة 50% من قيمة الاستشارة.',
         category: 'booking',
     },
     {
         id: 4,
         question: 'كيف تتم الاستشارة الصوتية؟',
-        answer: 'ستتلقى إشعاراً قبل موعد الاستشارة بـ 15 دقيقة. يمكنك الدخول إلى التطبيق والضغط على "بدء المكالمة" في الوقت المحدد.',
+        answer: 'ستتلقى إشعاراً قبل موعد الاستشارة بـ 15 دقيقة. يمكنك الدخول إلى التطبيق والضغط على "بدء المكالمة" في الوقت المحدد. تأكد من وجود اتصال إنترنت مستقر.',
         category: 'technical',
     },
     {
         id: 5,
         question: 'هل معلوماتي الشخصية آمنة؟',
-        answer: 'نعم، نحن نستخدم أحدث تقنيات التشفير لحماية معلوماتك الشخصية ولا نشاركها مع أي طرف ثالث.',
+        answer: 'نعم، نحن نستخدم أحدث تقنيات التشفير لحماية معلوماتك الشخصية ولا نشاركها مع أي طرف ثالث. جميع المحادثات محمية بتشفير من طرف إلى طرف.',
         category: 'general',
     },
     {
@@ -45,6 +45,42 @@ const faqItems: FAQItem[] = [
         question: 'كيف يمكنني استرداد المبلغ؟',
         answer: 'يمكنك طلب استرداد المبلغ خلال 7 أيام من تاريخ الاستشارة إذا لم تكن راضياً عن الخدمة. سيتم مراجعة الطلب خلال 3-5 أيام عمل.',
         category: 'payment',
+    },
+    {
+        id: 7,
+        question: 'ما هي مدة الاستشارة الواحدة؟',
+        answer: 'مدة الاستشارة الواحدة تتراوح بين 30-60 دقيقة حسب نوع الاستشارة والمستشار. يمكنك رؤية المدة المحددة عند الحجز.',
+        category: 'booking',
+    },
+    {
+        id: 8,
+        question: 'هل يمكنني تقييم المستشار بعد الاستشارة؟',
+        answer: 'نعم، يمكنك تقييم المستشار وكتابة مراجعة بعد انتهاء الاستشارة مباشرة. هذا يساعد المستشارين الآخرين على تحسين خدماتهم.',
+        category: 'general',
+    },
+    {
+        id: 9,
+        question: 'ماذا لو انقطع الاتصال أثناء الاستشارة؟',
+        answer: 'في حالة انقطاع الاتصال، سيتم إعادة الاتصال تلقائياً. إذا لم يتم حل المشكلة، تواصل مع الدعم الفني فوراً وسنقوم بتعويض الوقت المفقود.',
+        category: 'technical',
+    },
+    {
+        id: 10,
+        question: 'هل يمكنني الحصول على تقرير بعد الاستشارة؟',
+        answer: 'نعم، سيقوم المستشار بإرسال ملخص للاستشارة والتوصيات خلال 24 ساعة من انتهاء الجلسة إلى بريدك الإلكتروني.',
+        category: 'general',
+    },
+    {
+        id: 11,
+        question: 'كيف أعرف أن المستشار مؤهل؟',
+        answer: 'جميع المستشارين في منصتنا معتمدون ومرخصون. يمكنك رؤية مؤهلاتهم وخبراتهم وتقييمات العملاء السابقين في ملفهم الشخصي.',
+        category: 'general',
+    },
+    {
+        id: 12,
+        question: 'هل يمكنني حجز أكثر من استشارة مع نفس المستشار؟',
+        answer: 'نعم، يمكنك حجز جلسات متعددة مع نفس المستشار. كما يمكنك الاستفادة من خصومات الجلسات المتعددة.',
+        category: 'booking',
     },
 ];
 
@@ -55,6 +91,7 @@ const supportOptions = [
         description: 'تحدث مع فريق الدعم الآن',
         icon: '💬',
         available: true,
+        hours: '24/7',
     },
     {
         id: 'email',
@@ -62,6 +99,7 @@ const supportOptions = [
         description: 'support@consultation-app.com',
         icon: '📧',
         available: true,
+        hours: 'خلال 24 ساعة',
     },
     {
         id: 'phone',
@@ -69,6 +107,7 @@ const supportOptions = [
         description: '+966 11 123 4567',
         icon: '📞',
         available: true,
+        hours: '8 ص - 10 م',
     },
     {
         id: 'whatsapp',
@@ -76,6 +115,38 @@ const supportOptions = [
         description: 'تواصل معنا عبر واتساب',
         icon: '📱',
         available: true,
+        hours: '24/7',
+    },
+];
+
+const helpCategories = [
+    {
+        id: 'getting-started',
+        title: 'البدء',
+        description: 'تعلم كيفية استخدام التطبيق',
+        icon: '🚀',
+        articles: ['إنشاء حساب جديد', 'إعداد الملف الشخصي', 'البحث عن مستشار'],
+    },
+    {
+        id: 'booking',
+        title: 'الحجوزات',
+        description: 'كل ما تحتاج معرفته عن الحجوزات',
+        icon: '📅',
+        articles: ['كيفية حجز استشارة', 'تعديل أو إلغاء الحجز', 'أنواع الاستشارات المتاحة'],
+    },
+    {
+        id: 'payment',
+        title: 'المدفوعات',
+        description: 'معلومات حول الدفع والفواتير',
+        icon: '💳',
+        articles: ['طرق الدفع المقبولة', 'سياسة الاسترداد', 'فهم الفواتير'],
+    },
+    {
+        id: 'technical',
+        title: 'الدعم التقني',
+        description: 'حل المشاكل التقنية',
+        icon: '🔧',
+        articles: ['مشاكل الاتصال', 'جودة الصوت', 'متطلبات النظام'],
     },
 ];
 
@@ -85,11 +156,14 @@ export default function HelpPage() {
     >('all');
     const [expandedFAQ, setExpandedFAQ] = useState<number | null>(null);
     const [showContactForm, setShowContactForm] = useState(false);
+    const [showHelpCategories, setShowHelpCategories] = useState(false);
+    const [searchQuery, setSearchQuery] = useState('');
     const [contactForm, setContactForm] = useState({
         name: '',
         email: '',
         subject: '',
         message: '',
+        priority: 'medium',
     });
 
     const categories = [
@@ -131,9 +205,29 @@ export default function HelpPage() {
             return;
         }
 
-        alert('تم إرسال رسالتك بنجاح. سنتواصل معك قريباً');
-        setShowContactForm(false);
-        setContactForm({ name: '', email: '', subject: '', message: '' });
+        // Simulate API call
+        setTimeout(() => {
+            alert('تم إرسال رسالتك بنجاح. سنتواصل معك قريباً');
+            setShowContactForm(false);
+            setContactForm({ name: '', email: '', subject: '', message: '', priority: 'medium' });
+        }, 1000);
+    };
+
+    const handleSupportOptionClick = (optionId: string) => {
+        switch (optionId) {
+            case 'chat':
+                alert('سيتم توجيهك إلى الدردشة المباشرة...');
+                break;
+            case 'email':
+                window.location.href = 'mailto:support@consultation-app.com';
+                break;
+            case 'phone':
+                window.location.href = 'tel:+966111234567';
+                break;
+            case 'whatsapp':
+                window.open('https://wa.me/966111234567', '_blank');
+                break;
+        }
     };
 
     return (
@@ -203,7 +297,7 @@ export default function HelpPage() {
                                 المساعدة والدعم
                             </h1>
                             <button
-                                onClick={() => setShowContactForm(true)}
+                                onClick={() => setShowHelpCategories(!showHelpCategories)}
                                 className="text-white"
                                 data-oid="b.r0txp"
                             >
@@ -218,24 +312,61 @@ export default function HelpPage() {
                                         strokeLinecap="round"
                                         strokeLinejoin="round"
                                         strokeWidth={2}
-                                        d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"
+                                        d="M4 6h16M4 12h16M4 18h16"
                                         data-oid="xeu2-q7"
                                     />
                                 </svg>
                             </button>
                         </div>
                         <p className="text-center text-blue-100 text-sm mt-1" data-oid="t.0hngj">
-                            نحن هنا لمساعدتك
+                            نحن هنا لمساعدتك 24/7
                         </p>
+
+                        {/* Search Bar */}
+                        <div className="mt-4" data-oid="search-bar">
+                            <div className="relative" data-oid="2mbi18e">
+                                <input
+                                    type="text"
+                                    value={searchQuery}
+                                    onChange={(e) => setSearchQuery(e.target.value)}
+                                    placeholder="ابحث في الأسئلة الشائعة..."
+                                    className="w-full p-3 pr-10 rounded-xl text-gray-800 text-right"
+                                    data-oid="3qarqls"
+                                />
+
+                                <svg
+                                    className="absolute right-3 top-1/2 transform -translate-y-1/2 w-5 h-5 text-gray-400"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    viewBox="0 0 24 24"
+                                    data-oid="c9w1yag"
+                                >
+                                    <path
+                                        strokeLinecap="round"
+                                        strokeLinejoin="round"
+                                        strokeWidth={2}
+                                        d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
+                                        data-oid="tzksx61"
+                                    />
+                                </svg>
+                            </div>
+                        </div>
                     </div>
 
                     {/* Quick Support Options */}
                     <div className="p-4 bg-white border-b border-gray-200" data-oid="hny5i5w">
+                        <h2
+                            className="text-lg font-bold text-gray-800 mb-3 text-right"
+                            data-oid="px37smv"
+                        >
+                            تواصل معنا
+                        </h2>
                         <div className="grid grid-cols-2 gap-3" data-oid="3eg_h1h">
-                            {supportOptions.slice(0, 4).map((option) => (
+                            {supportOptions.map((option) => (
                                 <button
                                     key={option.id}
-                                    className="flex items-center gap-2 p-3 bg-gray-50 rounded-lg hover:bg-gray-100 transition-colors"
+                                    onClick={() => handleSupportOptionClick(option.id)}
+                                    className="flex items-center gap-2 p-3 bg-gray-50 rounded-lg hover:bg-gray-100 transition-colors border border-gray-200"
                                     data-oid="eyoi2a0"
                                 >
                                     <div className="text-lg" data-oid="rttnahr">
@@ -249,13 +380,107 @@ export default function HelpPage() {
                                             {option.title}
                                         </div>
                                         <div className="text-xs text-gray-500" data-oid="8wm4vps">
-                                            {option.description}
+                                            {option.hours}
                                         </div>
                                     </div>
+                                    {option.available && (
+                                        <div
+                                            className="w-2 h-2 bg-green-500 rounded-full"
+                                            data-oid="eckqksu"
+                                        ></div>
+                                    )}
                                 </button>
                             ))}
                         </div>
                     </div>
+
+                    {/* Help Categories Modal */}
+                    {showHelpCategories && (
+                        <div
+                            className="absolute inset-0 bg-white z-40 overflow-y-auto"
+                            data-oid="k4hpk2:"
+                        >
+                            <div
+                                className="p-4 bg-gradient-to-r from-blue-600 to-purple-600 text-white"
+                                data-oid="d-9pkey"
+                            >
+                                <div
+                                    className="flex items-center justify-between"
+                                    data-oid="bq5of81"
+                                >
+                                    <button
+                                        onClick={() => setShowHelpCategories(false)}
+                                        className="text-white"
+                                        data-oid="-bmx2.u"
+                                    >
+                                        <svg
+                                            className="w-6 h-6"
+                                            fill="none"
+                                            stroke="currentColor"
+                                            viewBox="0 0 24 24"
+                                            data-oid="fotamv9"
+                                        >
+                                            <path
+                                                strokeLinecap="round"
+                                                strokeLinejoin="round"
+                                                strokeWidth={2}
+                                                d="M15 19l-7-7 7-7"
+                                                data-oid=":xf6obs"
+                                            />
+                                        </svg>
+                                    </button>
+                                    <h2 className="text-xl font-bold" data-oid=":xhpwj.">
+                                        مركز المساعدة
+                                    </h2>
+                                    <div data-oid="4olyjoa"></div>
+                                </div>
+                            </div>
+
+                            <div className="p-4 space-y-4" data-oid=".8frlmx">
+                                {helpCategories.map((category) => (
+                                    <div
+                                        key={category.id}
+                                        className="bg-white rounded-xl border border-gray-200 p-4"
+                                        data-oid="av30x3g"
+                                    >
+                                        <div
+                                            className="flex items-center gap-3 mb-3"
+                                            data-oid="y75b.ym"
+                                        >
+                                            <div className="text-2xl" data-oid="jv1_suj">
+                                                {category.icon}
+                                            </div>
+                                            <div className="flex-1 text-right" data-oid="-e5i56n">
+                                                <h3
+                                                    className="font-bold text-gray-800"
+                                                    data-oid="tot8f_q"
+                                                >
+                                                    {category.title}
+                                                </h3>
+                                                <p
+                                                    className="text-sm text-gray-600"
+                                                    data-oid="93o0v_l"
+                                                >
+                                                    {category.description}
+                                                </p>
+                                            </div>
+                                        </div>
+                                        <div className="space-y-2" data-oid="5mno3ks">
+                                            {category.articles.map((article, index) => (
+                                                <button
+                                                    key={index}
+                                                    className="w-full text-right p-2 text-sm text-blue-600 hover:bg-blue-50 rounded-lg transition-colors"
+                                                    data-oid="yx1-zn9"
+                                                >
+                                                    • {article}
+                                                </button>
+                                            ))}
+                                        </div>
+                                    </div>
+                                ))}
+                            </div>
+                        </div>
+                    )}
 
                     {/* FAQ Categories */}
                     <div
@@ -471,6 +696,39 @@ export default function HelpPage() {
                                             placeholder="موضوع الرسالة"
                                             data-oid="kujmw9l"
                                         />
+                                    </div>
+
+                                    <div data-oid="priority-select">
+                                        <label
+                                            className="block text-sm font-medium text-gray-700 mb-2 text-right"
+                                            data-oid="x_6eols"
+                                        >
+                                            الأولوية
+                                        </label>
+                                        <select
+                                            value={contactForm.priority}
+                                            onChange={(e) =>
+                                                setContactForm({
+                                                    ...contactForm,
+                                                    priority: e.target.value,
+                                                })
+                                            }
+                                            className="w-full p-3 border border-gray-300 rounded-xl text-right"
+                                            data-oid="5hqzxuv"
+                                        >
+                                            <option value="low" data-oid="af4h5f1">
+                                                منخفضة
+                                            </option>
+                                            <option value="medium" data-oid="jw34kg6">
+                                                متوسطة
+                                            </option>
+                                            <option value="high" data-oid="emlpx-:">
+                                                عالية
+                                            </option>
+                                            <option value="urgent" data-oid="-aau61b">
+                                                عاجلة
+                                            </option>
+                                        </select>
                                     </div>
 
                                     <div data-oid="357:hvs">
