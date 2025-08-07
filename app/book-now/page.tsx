@@ -147,35 +147,35 @@ export default function BookNowPage() {
     return (
         <div
             className="min-h-screen bg-gray-50 flex justify-center items-center p-4"
-            data-oid="nkudonn"
+            data-oid="osotlk6"
         >
             {/* Mobile Phone Frame */}
             <div
                 className="w-80 h-[680px] bg-black rounded-[3rem] p-2 shadow-2xl"
-                data-oid="-u-m_ws"
+                data-oid="6qnu7-f"
             >
                 <div
                     className="w-full h-full bg-white rounded-[2.5rem] overflow-hidden flex flex-col"
-                    data-oid="0g0y2-0"
+                    data-oid="p:lf:z8"
                 >
                     {/* Status Bar */}
                     <div
                         className="flex justify-between items-center px-6 py-2 text-sm font-medium"
-                        data-oid="z7j.yn:"
+                        data-oid="ssthal:"
                     >
-                        <span data-oid="2lsp__x">9:41</span>
-                        <div className="flex gap-1" data-oid="om3vc43">
+                        <span data-oid="6hfmoeu">9:41</span>
+                        <div className="flex gap-1" data-oid="yl:48l3">
                             <div
                                 className="w-4 h-2 bg-green-500 rounded-sm"
-                                data-oid="xoe_285"
+                                data-oid="kev.6:l"
                             ></div>
                             <div
                                 className="w-4 h-2 bg-gray-300 rounded-sm"
-                                data-oid="ntuzt3v"
+                                data-oid="zypwlhk"
                             ></div>
                             <div
                                 className="w-4 h-2 bg-gray-300 rounded-sm"
-                                data-oid="rkup-7v"
+                                data-oid="mrgdl_a"
                             ></div>
                         </div>
                     </div>
@@ -183,46 +183,46 @@ export default function BookNowPage() {
                     {/* Header */}
                     <div
                         className="px-6 py-4 bg-gradient-to-r from-blue-600 to-purple-600 text-white"
-                        data-oid="zz2.3i-"
+                        data-oid="6qlq_o2"
                     >
-                        <div className="flex items-center justify-between" data-oid="ha2v5xe">
+                        <div className="flex items-center justify-between" data-oid="hsv8poh">
                             <button
                                 onClick={() => window.history.back()}
                                 className="text-white"
-                                data-oid="lpy313h"
+                                data-oid="rbm.l5d"
                             >
                                 <svg
                                     className="w-6 h-6"
                                     fill="none"
                                     stroke="currentColor"
                                     viewBox="0 0 24 24"
-                                    data-oid="719rgcq"
+                                    data-oid="602mkj6"
                                 >
                                     <path
                                         strokeLinecap="round"
                                         strokeLinejoin="round"
                                         strokeWidth={2}
                                         d="M15 19l-7-7 7-7"
-                                        data-oid="4hqn636"
+                                        data-oid="s2f8pmz"
                                     />
                                 </svg>
                             </button>
-                            <h1 className="text-xl font-bold" data-oid="9v12iz_">
+                            <h1 className="text-xl font-bold" data-oid="g7dh11w">
                                 احجز الآن
                             </h1>
-                            <div className="w-6" data-oid="khvf0r1"></div>
+                            <div className="w-6" data-oid="y9_bv_7"></div>
                         </div>
-                        <p className="text-center text-blue-100 text-sm mt-1" data-oid="jd.8lg5">
+                        <p className="text-center text-blue-100 text-sm mt-1" data-oid="h45g06r">
                             اختر المستشار المناسب لك
                         </p>
                     </div>
 
                     {/* Main Content */}
-                    <div className="flex-1 overflow-y-auto p-6" data-oid="5hayk_6">
+                    <div className="flex-1 overflow-y-auto p-6" data-oid="c.xqdhb">
                         {!showBookingForm ? (
                             <>
                                 {/* Consultants List */}
-                                <div className="space-y-4 mb-6" data-oid="cclk2cr">
+                                <div className="space-y-4 mb-6" data-oid="bi-..6d">
                                     {consultants.map((consultant) => (
                                         <div
                                             key={consultant.id}
@@ -232,84 +232,84 @@ export default function BookNowPage() {
                                                     : 'border-gray-100 hover:border-gray-200'
                                             }`}
                                             onClick={() => setSelectedConsultant(consultant)}
-                                            data-oid="_luhqq."
+                                            data-oid="cjuho1c"
                                         >
                                             <div
                                                 className="flex items-center justify-between mb-3"
-                                                data-oid="98wrj:5"
+                                                data-oid="thrw.wq"
                                             >
                                                 <div
                                                     className="flex items-center gap-3"
-                                                    data-oid="6nlu0e_"
+                                                    data-oid="2v7j-.s"
                                                 >
                                                     <div
                                                         className="w-12 h-12 bg-gradient-to-br from-blue-400 to-purple-500 rounded-full flex items-center justify-center text-white font-bold"
-                                                        data-oid="z24ka6n"
+                                                        data-oid="::ybmlv"
                                                     >
                                                         {consultant.avatar}
                                                     </div>
-                                                    <div className="text-right" data-oid="b32m3yq">
+                                                    <div className="text-right" data-oid="4sr7_s6">
                                                         <h3
                                                             className="font-bold text-gray-800"
-                                                            data-oid="oyxarvi"
+                                                            data-oid="hy8su0m"
                                                         >
                                                             {consultant.name}
                                                         </h3>
                                                         <p
                                                             className="text-sm text-blue-600 font-medium"
-                                                            data-oid=":uj87pe"
+                                                            data-oid="v3_zy1l"
                                                         >
                                                             {consultant.specialty}
                                                         </p>
                                                         <p
                                                             className="text-xs text-gray-500 bg-gray-100 px-2 py-1 rounded-full inline-block mb-1"
-                                                            data-oid="xy3th5."
+                                                            data-oid="xv1zfn1"
                                                         >
                                                             {consultant.subspecialty}
                                                         </p>
                                                         <p
                                                             className="text-xs text-gray-400"
-                                                            data-oid="sa1d01e"
+                                                            data-oid="nifv6f6"
                                                         >
                                                             {consultant.experience}
                                                         </p>
                                                     </div>
                                                 </div>
-                                                <div className="text-right" data-oid="7iv2vxk">
+                                                <div className="text-right" data-oid="rm98eyk">
                                                     <div
                                                         className="flex items-center gap-1 mb-2"
-                                                        data-oid="6n3_-ek"
+                                                        data-oid="f42rl1y"
                                                     >
                                                         <span
                                                             className="text-yellow-500"
-                                                            data-oid="at.de:p"
+                                                            data-oid="n8e11:-"
                                                         >
                                                             ⭐
                                                         </span>
                                                         <span
                                                             className="text-sm text-gray-600"
-                                                            data-oid="5dghqir"
+                                                            data-oid="5t10vq:"
                                                         >
                                                             {consultant.rating}
                                                         </span>
                                                     </div>
                                                     <div
                                                         className="text-right space-y-1"
-                                                        data-oid="ut38n71"
+                                                        data-oid="mf_q6sw"
                                                     >
                                                         <div
                                                             className="text-sm text-gray-600"
-                                                            data-oid="x_hoe:s"
+                                                            data-oid="d81kjkq"
                                                         >
                                                             <span
                                                                 className="font-medium text-blue-600"
-                                                                data-oid="-a1ko1-"
+                                                                data-oid="jeduc2:"
                                                             >
                                                                 {consultant.writtenPrice} ريال
                                                             </span>
                                                             <span
                                                                 className="text-xs"
-                                                                data-oid="z74o:do"
+                                                                data-oid="s13-psx"
                                                             >
                                                                 {' '}
                                                                 كتابية
@@ -317,17 +317,17 @@ export default function BookNowPage() {
                                                         </div>
                                                         <div
                                                             className="text-sm text-gray-600"
-                                                            data-oid="wnfk1ui"
+                                                            data-oid="hl4.iai"
                                                         >
                                                             <span
                                                                 className="font-medium text-blue-600"
-                                                                data-oid="fzv3a6m"
+                                                                data-oid="du78ov3"
                                                             >
                                                                 {consultant.voicePrice} ريال
                                                             </span>
                                                             <span
                                                                 className="text-xs"
-                                                                data-oid="jzhw19t"
+                                                                data-oid="mbw3onk"
                                                             >
                                                                 {' '}
                                                                 صوتية
@@ -338,28 +338,28 @@ export default function BookNowPage() {
                                             </div>
                                             <p
                                                 className="text-sm text-gray-600 text-right mb-3"
-                                                data-oid="5r7mq25"
+                                                data-oid="ul9kgbo"
                                             >
                                                 {consultant.description}
                                             </p>
                                             {selectedConsultant?.id === consultant.id && (
-                                                <div className="border-t pt-3" data-oid="yv24hcz">
+                                                <div className="border-t pt-3" data-oid=".oas:_d">
                                                     <p
                                                         className="text-sm font-medium text-gray-700 mb-2 text-right"
-                                                        data-oid="yz0rq8c"
+                                                        data-oid=".ejtm71"
                                                     >
                                                         الأوقات المتاحة اليوم:
                                                     </p>
                                                     <div
                                                         className="flex flex-wrap gap-2 justify-end"
-                                                        data-oid="7ezc9wt"
+                                                        data-oid="v:_zkb2"
                                                     >
                                                         {consultant.availableSlots.map(
                                                             (slot, index) => (
                                                                 <span
                                                                     key={index}
                                                                     className="bg-green-100 text-green-700 px-2 py-1 rounded-full text-xs"
-                                                                    data-oid="q1u8d8k"
+                                                                    data-oid="5sf6kr:"
                                                                 >
                                                                     {slot}
                                                                 </span>
@@ -374,14 +374,14 @@ export default function BookNowPage() {
 
                                 {/* Date Selection */}
                                 {selectedConsultant && (
-                                    <div className="mb-6" data-oid=":e0wi4n">
+                                    <div className="mb-6" data-oid="03:a6au">
                                         <h3
                                             className="text-lg font-bold mb-3 text-right"
-                                            data-oid="sdp.or2"
+                                            data-oid="cjm76pw"
                                         >
                                             اختر التاريخ
                                         </h3>
-                                        <div className="space-y-2" data-oid="xg44om:">
+                                        <div className="space-y-2" data-oid="90283yr">
                                             {generateDates().map((date) => (
                                                 <label
                                                     key={date.value}
@@ -390,7 +390,7 @@ export default function BookNowPage() {
                                                             ? 'border-blue-500 bg-blue-50'
                                                             : 'border-gray-200 hover:border-gray-300'
                                                     }`}
-                                                    data-oid="6m672v7"
+                                                    data-oid="8qmdgii"
                                                 >
                                                     <input
                                                         type="radio"
@@ -401,12 +401,12 @@ export default function BookNowPage() {
                                                             setSelectedDate(e.target.value)
                                                         }
                                                         className="text-blue-600"
-                                                        data-oid="43.913-"
+                                                        data-oid="rak_2oi"
                                                     />
 
                                                     <span
                                                         className="font-medium text-right"
-                                                        data-oid="hbe3mq:"
+                                                        data-oid="331e5y6"
                                                     >
                                                         {date.label}
                                                     </span>
@@ -418,14 +418,14 @@ export default function BookNowPage() {
 
                                 {/* Time Selection */}
                                 {selectedConsultant && selectedDate && (
-                                    <div className="mb-6" data-oid="yx-gmx3">
+                                    <div className="mb-6" data-oid="pxh5vnz">
                                         <h3
                                             className="text-lg font-bold mb-3 text-right"
-                                            data-oid="8p4xay:"
+                                            data-oid="ek4gofx"
                                         >
                                             اختر الوقت
                                         </h3>
-                                        <div className="grid grid-cols-2 gap-3" data-oid=":u.vbkw">
+                                        <div className="grid grid-cols-2 gap-3" data-oid="2g:un12">
                                             {selectedConsultant.availableSlots.map((slot) => (
                                                 <button
                                                     key={slot}
@@ -435,7 +435,7 @@ export default function BookNowPage() {
                                                             ? 'border-blue-500 bg-blue-500 text-white'
                                                             : 'border-gray-200 hover:border-blue-300'
                                                     }`}
-                                                    data-oid="fzmeu:j"
+                                                    data-oid="_7gjqeq"
                                                 >
                                                     {slot}
                                                 </button>
@@ -446,21 +446,21 @@ export default function BookNowPage() {
 
                                 {/* Consultation Type */}
                                 {selectedConsultant && selectedDate && selectedTime && (
-                                    <div className="mb-6" data-oid="rbqyuzr">
+                                    <div className="mb-6" data-oid="619lmpf">
                                         <h3
                                             className="text-lg font-bold mb-3 text-right"
-                                            data-oid="66be-3s"
+                                            data-oid="z7i_ra8"
                                         >
                                             نوع الاستشارة
                                         </h3>
-                                        <div className="space-y-3" data-oid="lmdsv-.">
+                                        <div className="space-y-3" data-oid="fqliu02">
                                             <label
                                                 className={`flex items-center justify-between p-4 rounded-xl border-2 cursor-pointer transition-all ${
                                                     consultationType === 'written'
                                                         ? 'border-blue-500 bg-blue-50'
                                                         : 'border-gray-200 hover:border-gray-300'
                                                 }`}
-                                                data-oid="oiposm7"
+                                                data-oid="7xu_xzt"
                                             >
                                                 <input
                                                     type="radio"
@@ -471,42 +471,42 @@ export default function BookNowPage() {
                                                         setConsultationType(e.target.value)
                                                     }
                                                     className="text-blue-600"
-                                                    data-oid="vuvjz2p"
+                                                    data-oid="7dlst2l"
                                                 />
 
-                                                <div className="text-right" data-oid="xxbq8fd">
+                                                <div className="text-right" data-oid="i6xocz0">
                                                     <div
                                                         className="flex items-center gap-2 mb-1"
-                                                        data-oid="f_i:1w5"
+                                                        data-oid="xqzpopb"
                                                     >
                                                         <span
                                                             className="text-lg"
-                                                            data-oid="x6cln-3"
+                                                            data-oid="dtl3sg4"
                                                         >
                                                             📝
                                                         </span>
                                                         <div
                                                             className="font-medium text-lg"
-                                                            data-oid="70jara4"
+                                                            data-oid="gt9zp23"
                                                         >
                                                             استشارة كتابية
                                                         </div>
                                                     </div>
                                                     <div
                                                         className="text-sm text-gray-500"
-                                                        data-oid="6:q9g77"
+                                                        data-oid="eabj8-b"
                                                     >
                                                         احصل على استشارة مكتوبة مفصلة من المستشار
                                                     </div>
                                                     <div
                                                         className="text-xs text-blue-600 mt-1 font-medium"
-                                                        data-oid="5xhe-:1"
+                                                        data-oid="ugkka4v"
                                                     >
                                                         • رد خلال 24 ساعة
                                                     </div>
                                                     <div
                                                         className="text-xs text-blue-600 font-medium"
-                                                        data-oid="ze5ygzh"
+                                                        data-oid="cz0-u10"
                                                     >
                                                         • تقرير مفصل ومكتوب
                                                     </div>
@@ -518,7 +518,7 @@ export default function BookNowPage() {
                                                         ? 'border-blue-500 bg-blue-50'
                                                         : 'border-gray-200 hover:border-gray-300'
                                                 }`}
-                                                data-oid="nczkhc-"
+                                                data-oid="gqle438"
                                             >
                                                 <input
                                                     type="radio"
@@ -529,42 +529,42 @@ export default function BookNowPage() {
                                                         setConsultationType(e.target.value)
                                                     }
                                                     className="text-blue-600"
-                                                    data-oid="m-7:b9f"
+                                                    data-oid="j4hf4wl"
                                                 />
 
-                                                <div className="text-right" data-oid="-5c6r0_">
+                                                <div className="text-right" data-oid="qj-73hb">
                                                     <div
                                                         className="flex items-center gap-2 mb-1"
-                                                        data-oid="t8q07xv"
+                                                        data-oid="a.q4::_"
                                                     >
                                                         <span
                                                             className="text-lg"
-                                                            data-oid="i-qe47u"
+                                                            data-oid="409yjho"
                                                         >
                                                             📞
                                                         </span>
                                                         <div
                                                             className="font-medium text-lg"
-                                                            data-oid="v6cc85_"
+                                                            data-oid=".1e6qpd"
                                                         >
                                                             مكالمة صوتية
                                                         </div>
                                                     </div>
                                                     <div
                                                         className="text-sm text-gray-500"
-                                                        data-oid="swt69lc"
+                                                        data-oid="xc4:84y"
                                                     >
                                                         تحدث مباشرة مع المستشار عبر مكالمة صوتية
                                                     </div>
                                                     <div
                                                         className="text-xs text-blue-600 mt-1 font-medium"
-                                                        data-oid="gr84mm-"
+                                                        data-oid="z0y64:l"
                                                     >
                                                         • مكالمة مباشرة في الوقت المحدد
                                                     </div>
                                                     <div
                                                         className="text-xs text-blue-600 font-medium"
-                                                        data-oid="k0gvq3n"
+                                                        data-oid="l9yv.qj"
                                                     >
                                                         • مدة المكالمة: 30 دقيقة
                                                     </div>
@@ -576,72 +576,72 @@ export default function BookNowPage() {
 
                                 {/* Booking Summary */}
                                 {selectedConsultant && selectedDate && selectedTime && (
-                                    <div className="mb-6" data-oid="zmp7zdl">
+                                    <div className="mb-6" data-oid="_w3etj9">
                                         <div
                                             className="bg-blue-50 rounded-xl p-4 border border-blue-200"
-                                            data-oid="wrdlp4l"
+                                            data-oid="l7wcgbw"
                                         >
                                             <h3
                                                 className="font-bold text-blue-800 mb-3 text-right"
-                                                data-oid="im82mkj"
+                                                data-oid="d7aelke"
                                             >
                                                 ملخص الحجز
                                             </h3>
                                             <div
                                                 className="space-y-2 text-sm text-blue-700 text-right"
-                                                data-oid="3gm5q.-"
+                                                data-oid="jn53wsv"
                                             >
                                                 <div
                                                     className="flex justify-between"
-                                                    data-oid=":zbn242"
+                                                    data-oid="89imamo"
                                                 >
-                                                    <span data-oid="z_2f1xe">
+                                                    <span data-oid="-7pic5b">
                                                         {selectedConsultant.name}
                                                     </span>
-                                                    <span data-oid="_zjzvxb">المستشار:</span>
+                                                    <span data-oid="nr-z6yb">المستشار:</span>
                                                 </div>
                                                 <div
                                                     className="flex justify-between"
-                                                    data-oid="rk1da.b"
+                                                    data-oid="o4t4fep"
                                                 >
-                                                    <span data-oid="jl7wr7o">
+                                                    <span data-oid="ftk:v8n">
                                                         {
                                                             generateDates().find(
                                                                 (d) => d.value === selectedDate,
                                                             )?.label
                                                         }
                                                     </span>
-                                                    <span data-oid="_h2wskk">التاريخ:</span>
+                                                    <span data-oid="1o0.-bd">التاريخ:</span>
                                                 </div>
                                                 <div
                                                     className="flex justify-between"
-                                                    data-oid=":64pfil"
+                                                    data-oid="80wlz6:"
                                                 >
-                                                    <span data-oid="p:ou-l8">{selectedTime}</span>
-                                                    <span data-oid="1pwj-oj">الوقت:</span>
+                                                    <span data-oid="gufy.b_">{selectedTime}</span>
+                                                    <span data-oid="yo7:gh8">الوقت:</span>
                                                 </div>
                                                 <div
                                                     className="flex justify-between"
-                                                    data-oid="-nqej-i"
+                                                    data-oid="6zs9ll."
                                                 >
-                                                    <span data-oid="b5-yche">
+                                                    <span data-oid="a6w8776">
                                                         {consultationType === 'written'
                                                             ? 'استشارة كتابية'
                                                             : 'مكالمة صوتية'}
                                                     </span>
-                                                    <span data-oid="wycy40n">النوع:</span>
+                                                    <span data-oid="e3zpalw">النوع:</span>
                                                 </div>
                                                 <div
                                                     className="flex justify-between font-bold border-t border-blue-300 pt-2"
-                                                    data-oid="2_qa0kd"
+                                                    data-oid="z8gqgu-"
                                                 >
-                                                    <span data-oid="ors.j-f">
+                                                    <span data-oid="uf0pepe">
                                                         {consultationType === 'written'
                                                             ? selectedConsultant.writtenPrice
                                                             : selectedConsultant.voicePrice}{' '}
                                                         ريال
                                                     </span>
-                                                    <span data-oid="zijgfm2">المجموع:</span>
+                                                    <span data-oid="-8ecka1">المجموع:</span>
                                                 </div>
                                             </div>
                                         </div>
@@ -650,11 +650,11 @@ export default function BookNowPage() {
 
                                 {/* Book Button */}
                                 {selectedConsultant && selectedDate && selectedTime && (
-                                    <div className="space-y-3" data-oid="8u9y_-:">
+                                    <div className="space-y-3" data-oid="q--f1fj">
                                         <button
                                             onClick={handleBooking}
                                             className="w-full bg-gradient-to-r from-blue-500 to-blue-600 text-white py-3 rounded-lg font-semibold text-base shadow-md hover:shadow-lg hover:from-blue-600 hover:to-blue-700 transition-all duration-200 transform hover:scale-[1.02]"
-                                            data-oid="m8t4nqw"
+                                            data-oid="rn:wkt3"
                                         >
                                             تأكيد الحجز -{' '}
                                             {consultationType === 'written'
@@ -662,20 +662,20 @@ export default function BookNowPage() {
                                                 : selectedConsultant.voicePrice}{' '}
                                             ريال
                                         </button>
-                                        <div className="flex gap-3" data-oid=":9j1o38">
+                                        <div className="flex gap-3" data-oid="a4ai40i">
                                             <button
                                                 onClick={() =>
                                                     (window.location.href = '/consultant-profile')
                                                 }
                                                 className="flex-1 bg-gray-100 text-gray-700 py-3 rounded-xl font-medium"
-                                                data-oid="tk8uaza"
+                                                data-oid="iwor-1y"
                                             >
                                                 الملف الشخصي
                                             </button>
                                             <button
                                                 onClick={() => (window.location.href = '/chat')}
                                                 className="flex-1 bg-green-100 text-green-700 py-3 rounded-xl font-medium"
-                                                data-oid="fm.qi:8"
+                                                data-oid="pw2v:ht"
                                             >
                                                 تواصل أولاً
                                             </button>
@@ -685,45 +685,45 @@ export default function BookNowPage() {
                             </>
                         ) : (
                             /* Booking Form */
-                            <div className="space-y-6" data-oid="_j:2lh0">
+                            <div className="space-y-6" data-oid="g036mqh">
                                 <div
                                     className="bg-blue-50 rounded-xl p-4 border border-blue-200"
-                                    data-oid="b.ibk12"
+                                    data-oid="cli1wz9"
                                 >
                                     <h3
                                         className="font-bold text-blue-800 mb-2 text-right"
-                                        data-oid="8b8s4hc"
+                                        data-oid="ju0k43o"
                                     >
                                         ملخص الحجز
                                     </h3>
                                     <div
                                         className="text-sm text-blue-700 text-right space-y-1"
-                                        data-oid="2ozq781"
+                                        data-oid="q1xsk0o"
                                     >
-                                        <p data-oid="766hy0i">
-                                            <strong data-oid="phsg5pe">المستشار:</strong>{' '}
+                                        <p data-oid="ih0y:x.">
+                                            <strong data-oid="c9oiz-r">المستشار:</strong>{' '}
                                             {selectedConsultant?.name}
                                         </p>
-                                        <p data-oid="6x40eve">
-                                            <strong data-oid="vms3obr">التاريخ:</strong>{' '}
+                                        <p data-oid="5y6x-ve">
+                                            <strong data-oid="hbv4hur">التاريخ:</strong>{' '}
                                             {
                                                 generateDates().find(
                                                     (d) => d.value === selectedDate,
                                                 )?.label
                                             }
                                         </p>
-                                        <p data-oid="kk87zkr">
-                                            <strong data-oid="8-a9cu5">الوقت:</strong>{' '}
+                                        <p data-oid=".ce23zo">
+                                            <strong data-oid="e3bnqhu">الوقت:</strong>{' '}
                                             {selectedTime}
                                         </p>
-                                        <p data-oid="ozvsof5">
-                                            <strong data-oid="fd5-lna">نوع الاستشارة:</strong>{' '}
+                                        <p data-oid="vp1vv.x">
+                                            <strong data-oid="978c4w4">نوع الاستشارة:</strong>{' '}
                                             {consultationType === 'written'
                                                 ? 'استشارة كتابية'
                                                 : 'مكالمة صوتية'}
                                         </p>
-                                        <p data-oid="mmi-snn">
-                                            <strong data-oid="ltzmr_f">التكلفة:</strong>{' '}
+                                        <p data-oid="mukl-ij">
+                                            <strong data-oid="w2mg-oy">التكلفة:</strong>{' '}
                                             {consultationType === 'written'
                                                 ? selectedConsultant?.writtenPrice
                                                 : selectedConsultant?.voicePrice}{' '}
@@ -732,11 +732,11 @@ export default function BookNowPage() {
                                     </div>
                                 </div>
 
-                                <div className="space-y-4" data-oid="y0vsm-p">
-                                    <div data-oid="gazidfb">
+                                <div className="space-y-4" data-oid="0nbplea">
+                                    <div data-oid="l-ep7h3">
                                         <label
                                             className="block text-sm font-medium text-gray-700 mb-2 text-right"
-                                            data-oid="h2xtcu9"
+                                            data-oid="jtrh:5b"
                                         >
                                             الاسم الكامل *
                                         </label>
@@ -751,14 +751,14 @@ export default function BookNowPage() {
                                             }
                                             className="w-full p-3 border border-gray-300 rounded-xl text-right"
                                             placeholder="أدخل اسمك الكامل"
-                                            data-oid="uxg52s:"
+                                            data-oid="otx_-jt"
                                         />
                                     </div>
 
-                                    <div data-oid="3vvrnlm">
+                                    <div data-oid="9kftont">
                                         <label
                                             className="block text-sm font-medium text-gray-700 mb-2 text-right"
-                                            data-oid="bif_v73"
+                                            data-oid="iyb.6xv"
                                         >
                                             رقم الهاتف *
                                         </label>
@@ -773,14 +773,14 @@ export default function BookNowPage() {
                                             }
                                             className="w-full p-3 border border-gray-300 rounded-xl text-right"
                                             placeholder="05xxxxxxxx"
-                                            data-oid="l--n3xs"
+                                            data-oid="ggg7v4n"
                                         />
                                     </div>
 
-                                    <div data-oid="soaizrs">
+                                    <div data-oid="fo.veeq">
                                         <label
                                             className="block text-sm font-medium text-gray-700 mb-2 text-right"
-                                            data-oid="xcpwb:_"
+                                            data-oid="0f0br9f"
                                         >
                                             البريد الإلكتروني
                                         </label>
@@ -795,14 +795,14 @@ export default function BookNowPage() {
                                             }
                                             className="w-full p-3 border border-gray-300 rounded-xl text-right"
                                             placeholder="example@email.com"
-                                            data-oid="-o.x-kd"
+                                            data-oid="q1m1cei"
                                         />
                                     </div>
 
-                                    <div data-oid="_dsn_qz">
+                                    <div data-oid="ypcg3ac">
                                         <label
                                             className="block text-sm font-medium text-gray-700 mb-2 text-right"
-                                            data-oid="9u-lj6k"
+                                            data-oid="tsappkr"
                                         >
                                             وصف موجز للاستشارة
                                         </label>
@@ -816,23 +816,23 @@ export default function BookNowPage() {
                                             }
                                             className="w-full p-3 border border-gray-300 rounded-xl text-right h-24 resize-none"
                                             placeholder="اكتب وصفاً موجزاً عن موضوع الاستشارة..."
-                                            data-oid="9t-fucc"
+                                            data-oid="m7h0_74"
                                         />
                                     </div>
                                 </div>
 
-                                <div className="flex gap-3" data-oid="nq.rg3u">
+                                <div className="flex gap-3" data-oid="71p6trj">
                                     <button
                                         onClick={() => setShowBookingForm(false)}
                                         className="flex-1 bg-gray-200 text-gray-700 py-3 rounded-xl font-medium"
-                                        data-oid="g-u.a3:"
+                                        data-oid="u5_16pe"
                                     >
                                         رجوع
                                     </button>
                                     <button
                                         onClick={confirmBooking}
                                         className="flex-1 bg-gradient-to-r from-blue-500 to-blue-600 text-white py-2.5 rounded-lg font-semibold text-sm hover:from-blue-600 hover:to-blue-700 transition-all duration-200 shadow-md hover:shadow-lg"
-                                        data-oid="mn77xln"
+                                        data-oid="8as9m8s"
                                     >
                                         تأكيد الحجز
                                     </button>

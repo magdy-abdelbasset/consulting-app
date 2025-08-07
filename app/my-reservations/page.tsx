@@ -176,35 +176,35 @@ export default function MyReservationsPage() {
     return (
         <div
             className="min-h-screen bg-gray-50 flex justify-center items-center p-4"
-            data-oid="dqnk5q3"
+            data-oid="x.gcrt8"
         >
             {/* Mobile Phone Frame */}
             <div
                 className="w-80 h-[680px] bg-black rounded-[3rem] p-2 shadow-2xl"
-                data-oid="3ukib2a"
+                data-oid="5eu:8eh"
             >
                 <div
                     className="w-full h-full bg-white rounded-[2.5rem] overflow-hidden flex flex-col"
-                    data-oid="4xaydsw"
+                    data-oid="7j032bq"
                 >
                     {/* Status Bar */}
                     <div
                         className="flex justify-between items-center px-6 py-2 text-sm font-medium"
-                        data-oid="ayn89yj"
+                        data-oid="gsub_es"
                     >
-                        <span data-oid="gks191h">9:41</span>
-                        <div className="flex gap-1" data-oid="i63vhrs">
+                        <span data-oid="fvxtvoi">9:41</span>
+                        <div className="flex gap-1" data-oid="akvzrk9">
                             <div
                                 className="w-4 h-2 bg-green-500 rounded-sm"
-                                data-oid="qty1_ec"
+                                data-oid="pycfo5p"
                             ></div>
                             <div
                                 className="w-4 h-2 bg-gray-300 rounded-sm"
-                                data-oid="3:f8843"
+                                data-oid="0p.5hd:"
                             ></div>
                             <div
                                 className="w-4 h-2 bg-gray-300 rounded-sm"
-                                data-oid="rlt7ftl"
+                                data-oid="i1-p_rt"
                             ></div>
                         </div>
                     </div>
@@ -212,42 +212,42 @@ export default function MyReservationsPage() {
                     {/* Header */}
                     <div
                         className="px-6 py-4 bg-gradient-to-r from-blue-600 to-purple-600 text-white"
-                        data-oid="6mbm6iz"
+                        data-oid="5m-b.l."
                     >
-                        <div className="flex items-center justify-between" data-oid="mayq53.">
+                        <div className="flex items-center justify-between" data-oid="784bhu3">
                             <button
                                 onClick={() => window.history.back()}
                                 className="text-white"
-                                data-oid="aiiaj:x"
+                                data-oid="zyczn8v"
                             >
                                 <svg
                                     className="w-6 h-6"
                                     fill="none"
                                     stroke="currentColor"
                                     viewBox="0 0 24 24"
-                                    data-oid="vf4:owc"
+                                    data-oid="jxcd7pj"
                                 >
                                     <path
                                         strokeLinecap="round"
                                         strokeLinejoin="round"
                                         strokeWidth={2}
                                         d="M15 19l-7-7 7-7"
-                                        data-oid="o9-i4jw"
+                                        data-oid="ra:vs8g"
                                     />
                                 </svg>
                             </button>
-                            <h1 className="text-xl font-bold" data-oid="ofj_rms">
+                            <h1 className="text-xl font-bold" data-oid="mhej825">
                                 حجوزاتي
                             </h1>
-                            <div className="w-6" data-oid="nziht2l"></div>
+                            <div className="w-6" data-oid="qvq7r:o"></div>
                         </div>
-                        <p className="text-center text-blue-100 text-sm mt-1" data-oid="u6jgroy">
+                        <p className="text-center text-blue-100 text-sm mt-1" data-oid="8dq174m">
                             إدارة جميع حجوزاتك
                         </p>
                     </div>
 
                     {/* Tabs */}
-                    <div className="flex border-b border-gray-200 bg-white" data-oid="lq_1rx1">
+                    <div className="flex border-b border-gray-200 bg-white" data-oid="ly7srka">
                         <button
                             onClick={() => setActiveTab('upcoming')}
                             className={`flex-1 py-3 px-4 text-sm font-medium ${
@@ -255,7 +255,7 @@ export default function MyReservationsPage() {
                                     ? 'text-blue-600 border-b-2 border-blue-600'
                                     : 'text-gray-500'
                             }`}
-                            data-oid="o_mum5c"
+                            data-oid="e.zlw_h"
                         >
                             القادمة ({upcomingReservations.length})
                         </button>
@@ -266,24 +266,24 @@ export default function MyReservationsPage() {
                                     ? 'text-blue-600 border-b-2 border-blue-600'
                                     : 'text-gray-500'
                             }`}
-                            data-oid="n:cjbtw"
+                            data-oid="b8x-xjg"
                         >
                             السابقة ({pastReservations.length})
                         </button>
                     </div>
 
                     {/* Main Content */}
-                    <div className="flex-1 overflow-y-auto" data-oid="pcq_vt_">
+                    <div className="flex-1 overflow-y-auto" data-oid="0qguboj">
                         {!showDetails ? (
-                            <div className="p-6" data-oid="gcma45o">
+                            <div className="p-6" data-oid="av1twr-">
                                 {currentReservations.length === 0 ? (
-                                    <div className="text-center py-12" data-oid="zgu8mvc">
-                                        <div className="text-6xl mb-4" data-oid="6od9l98">
+                                    <div className="text-center py-12" data-oid="q6nhwee">
+                                        <div className="text-6xl mb-4" data-oid="g3a2-1h">
                                             📅
                                         </div>
                                         <h3
                                             className="text-lg font-bold text-gray-800 mb-2"
-                                            data-oid="s0o-g-o"
+                                            data-oid="ryqj5fw"
                                         >
                                             {activeTab === 'upcoming'
                                                 ? 'لا توجد حجوزات قادمة'
@@ -291,7 +291,7 @@ export default function MyReservationsPage() {
                                         </h3>
                                         <p
                                             className="text-gray-500 text-sm mb-6"
-                                            data-oid="wwodda_"
+                                            data-oid="xt36zjz"
                                         >
                                             {activeTab === 'upcoming'
                                                 ? 'احجز استشارة جديدة للبدء'
@@ -301,90 +301,90 @@ export default function MyReservationsPage() {
                                             <button
                                                 onClick={() => (window.location.href = '/book-now')}
                                                 className="bg-gradient-to-r from-blue-600 to-purple-600 text-white px-6 py-3 rounded-xl font-bold"
-                                                data-oid="0ds7ktk"
+                                                data-oid="y540g2h"
                                             >
                                                 احجز الآن
                                             </button>
                                         )}
                                     </div>
                                 ) : (
-                                    <div className="space-y-4" data-oid="ylrnldg">
+                                    <div className="space-y-4" data-oid="e9tbcg0">
                                         {currentReservations.map((reservation) => (
                                             <div
                                                 key={reservation.id}
                                                 className="bg-white rounded-xl p-4 shadow-sm border border-gray-100"
-                                                data-oid="1o_6ysp"
+                                                data-oid="z3heqj_"
                                             >
                                                 <div
                                                     className="flex items-center justify-between mb-3"
-                                                    data-oid="f:odp75"
+                                                    data-oid="_0i1v.:"
                                                 >
                                                     <span
                                                         className={`px-3 py-1 rounded-full text-xs font-medium border ${getStatusColor(
                                                             reservation.status,
                                                         )}`}
-                                                        data-oid="gzhcro1"
+                                                        data-oid="sqwyq6e"
                                                     >
                                                         {getStatusText(reservation.status)}
                                                     </span>
-                                                    <div className="text-right" data-oid="j2-9m1s">
+                                                    <div className="text-right" data-oid="yx74rfa">
                                                         <h3
                                                             className="font-bold text-gray-800"
-                                                            data-oid="1ur:.az"
+                                                            data-oid="r4nkurj"
                                                         >
                                                             {reservation.consultantName}
                                                         </h3>
                                                         <p
                                                             className="text-sm text-blue-600"
-                                                            data-oid="u.49jdy"
+                                                            data-oid="mroysz5"
                                                         >
                                                             {reservation.specialty}
                                                         </p>
                                                     </div>
                                                 </div>
 
-                                                <div className="space-y-2 mb-4" data-oid="dofs.zf">
+                                                <div className="space-y-2 mb-4" data-oid="3f4ykuf">
                                                     <div
                                                         className="flex items-center justify-between text-sm"
-                                                        data-oid="nzjv42c"
+                                                        data-oid=":ol8--r"
                                                     >
                                                         <span
                                                             className="text-gray-600"
-                                                            data-oid="hdn4zw2"
+                                                            data-oid=".d9pb5x"
                                                         >
                                                             {formatDate(reservation.date)}
                                                         </span>
                                                         <span
                                                             className="text-gray-500"
-                                                            data-oid="0hk:8h:"
+                                                            data-oid="s.4euq9"
                                                         >
                                                             📅 التاريخ:
                                                         </span>
                                                     </div>
                                                     <div
                                                         className="flex items-center justify-between text-sm"
-                                                        data-oid="od8sdgv"
+                                                        data-oid="bw9dvqm"
                                                     >
                                                         <span
                                                             className="text-gray-600"
-                                                            data-oid="j4hu7c7"
+                                                            data-oid="39a3f_f"
                                                         >
                                                             {reservation.time}
                                                         </span>
                                                         <span
                                                             className="text-gray-500"
-                                                            data-oid="v.ey6wt"
+                                                            data-oid="uy7kilk"
                                                         >
                                                             🕐 الوقت:
                                                         </span>
                                                     </div>
                                                     <div
                                                         className="flex items-center justify-between text-sm"
-                                                        data-oid=":yvj6l."
+                                                        data-oid="8r7lhfc"
                                                     >
                                                         <span
                                                             className="text-gray-600"
-                                                            data-oid="m4dlkow"
+                                                            data-oid="xxz62p6"
                                                         >
                                                             {reservation.type === 'written'
                                                                 ? 'استشارة كتابية'
@@ -392,7 +392,7 @@ export default function MyReservationsPage() {
                                                         </span>
                                                         <span
                                                             className="text-gray-500"
-                                                            data-oid="fya1ayj"
+                                                            data-oid="hw77mm6"
                                                         >
                                                             {reservation.type === 'written'
                                                                 ? '📝'
@@ -402,17 +402,17 @@ export default function MyReservationsPage() {
                                                     </div>
                                                     <div
                                                         className="flex items-center justify-between text-sm"
-                                                        data-oid="5nmh-uo"
+                                                        data-oid="g-jp1kf"
                                                     >
                                                         <span
                                                             className="text-blue-600 font-medium"
-                                                            data-oid="_24wkmg"
+                                                            data-oid="m7nj06v"
                                                         >
                                                             {reservation.price} ريال
                                                         </span>
                                                         <span
                                                             className="text-gray-500"
-                                                            data-oid="ytihwfm"
+                                                            data-oid=":u4kdec"
                                                         >
                                                             💰 التكلفة:
                                                         </span>
@@ -420,24 +420,24 @@ export default function MyReservationsPage() {
                                                 </div>
 
                                                 {reservation.description && (
-                                                    <div className="mb-4" data-oid="9685ryi">
+                                                    <div className="mb-4" data-oid="2eooijx">
                                                         <p
                                                             className="text-sm text-gray-600 bg-gray-50 p-3 rounded-lg text-right"
-                                                            data-oid="-:d1eo2"
+                                                            data-oid="tcw36ep"
                                                         >
                                                             {reservation.description}
                                                         </p>
                                                     </div>
                                                 )}
 
-                                                <div className="flex gap-2" data-oid="0mon9fk">
+                                                <div className="flex gap-2" data-oid="3ip.vrk">
                                                     <button
                                                         onClick={() => {
                                                             setSelectedReservation(reservation);
                                                             setShowDetails(true);
                                                         }}
                                                         className="flex-1 bg-blue-50 text-blue-600 py-2 px-3 rounded-lg text-sm font-medium hover:bg-blue-100"
-                                                        data-oid="v8hpmkd"
+                                                        data-oid="_lrsp5e"
                                                     >
                                                         التفاصيل
                                                     </button>
@@ -452,7 +452,7 @@ export default function MyReservationsPage() {
                                                                         )
                                                                     }
                                                                     className="flex-1 bg-green-50 text-green-600 py-2 px-3 rounded-lg text-sm font-medium hover:bg-green-100"
-                                                                    data-oid="uuusf:l"
+                                                                    data-oid="gd8d524"
                                                                 >
                                                                     تواصل
                                                                 </button>
@@ -463,7 +463,7 @@ export default function MyReservationsPage() {
                                                                         )
                                                                     }
                                                                     className="flex-1 bg-yellow-50 text-yellow-600 py-2 px-3 rounded-lg text-sm font-medium hover:bg-yellow-100"
-                                                                    data-oid="fcycple"
+                                                                    data-oid="l1a7sow"
                                                                 >
                                                                     إعادة جدولة
                                                                 </button>
@@ -478,7 +478,7 @@ export default function MyReservationsPage() {
                                                                 )
                                                             }
                                                             className="flex-1 bg-purple-50 text-purple-600 py-2 px-3 rounded-lg text-sm font-medium hover:bg-purple-100"
-                                                            data-oid="g1or_vi"
+                                                            data-oid="6il75pd"
                                                         >
                                                             الملف الشخصي
                                                         </button>
@@ -491,33 +491,33 @@ export default function MyReservationsPage() {
                             </div>
                         ) : (
                             /* Reservation Details View */
-                            <div className="p-6" data-oid="cta.d6f">
-                                <div className="space-y-6" data-oid="qe1s8ue">
+                            <div className="p-6" data-oid="knx0fve">
+                                <div className="space-y-6" data-oid="7mqc1-b">
                                     {/* Consultant Info */}
                                     <div
                                         className="bg-white rounded-xl p-4 border border-gray-200"
-                                        data-oid="3ek7xgr"
+                                        data-oid="9fex3e8"
                                     >
                                         <div
                                             className="flex items-center gap-4 mb-4"
-                                            data-oid="onf8.94"
+                                            data-oid="7.0pt-b"
                                         >
                                             <div
                                                 className="w-16 h-16 bg-gradient-to-br from-blue-400 to-purple-500 rounded-full flex items-center justify-center text-white text-xl font-bold"
-                                                data-oid="jatw3ce"
+                                                data-oid="wryakmt"
                                             >
                                                 {selectedReservation?.consultantAvatar}
                                             </div>
-                                            <div className="text-right" data-oid="52_v9ba">
+                                            <div className="text-right" data-oid="wuix_uf">
                                                 <h3
                                                     className="text-lg font-bold text-gray-800"
-                                                    data-oid="qdzfgwt"
+                                                    data-oid=".rf.mo-"
                                                 >
                                                     {selectedReservation?.consultantName}
                                                 </h3>
                                                 <p
                                                     className="text-blue-600 font-medium"
-                                                    data-oid="4-_h651"
+                                                    data-oid="vyug0_k"
                                                 >
                                                     {selectedReservation?.specialty}
                                                 </p>
@@ -525,7 +525,7 @@ export default function MyReservationsPage() {
                                                     className={`inline-block px-3 py-1 rounded-full text-xs font-medium border mt-2 ${getStatusColor(
                                                         selectedReservation?.status || '',
                                                     )}`}
-                                                    data-oid="bpt7q_v"
+                                                    data-oid="qqmmryd"
                                                 >
                                                     {getStatusText(
                                                         selectedReservation?.status || '',
@@ -538,88 +538,88 @@ export default function MyReservationsPage() {
                                     {/* Reservation Details */}
                                     <div
                                         className="bg-white rounded-xl p-4 border border-gray-200"
-                                        data-oid="auudfhd"
+                                        data-oid="4r70q08"
                                     >
                                         <h3
                                             className="font-bold text-gray-800 mb-4 text-right"
-                                            data-oid=":2.5d.7"
+                                            data-oid="pihbmi1"
                                         >
                                             تفاصيل الحجز
                                         </h3>
-                                        <div className="space-y-3" data-oid="rt6qg5d">
+                                        <div className="space-y-3" data-oid="4v3:706">
                                             <div
                                                 className="flex justify-between items-center"
-                                                data-oid="kajg_zt"
+                                                data-oid="-hd.zti"
                                             >
-                                                <span className="text-gray-600" data-oid=":9pjnvu">
+                                                <span className="text-gray-600" data-oid="atf6v2k">
                                                     {formatDate(selectedReservation?.date || '')}
                                                 </span>
                                                 <span
                                                     className="text-sm text-gray-500"
-                                                    data-oid="bay:7ox"
+                                                    data-oid=".622oxe"
                                                 >
                                                     التاريخ
                                                 </span>
                                             </div>
                                             <div
                                                 className="flex justify-between items-center"
-                                                data-oid="1fd:gd8"
+                                                data-oid="3j2.okz"
                                             >
-                                                <span className="text-gray-600" data-oid="t.2w_mu">
+                                                <span className="text-gray-600" data-oid="sepgvu1">
                                                     {selectedReservation?.time}
                                                 </span>
                                                 <span
                                                     className="text-sm text-gray-500"
-                                                    data-oid="6bcp7zi"
+                                                    data-oid="nd5b:67"
                                                 >
                                                     الوقت
                                                 </span>
                                             </div>
                                             <div
                                                 className="flex justify-between items-center"
-                                                data-oid="u0alz:n"
+                                                data-oid="lq_t9lr"
                                             >
-                                                <span className="text-gray-600" data-oid="rkc.w1d">
+                                                <span className="text-gray-600" data-oid="aft:syz">
                                                     {selectedReservation?.type === 'written'
                                                         ? 'استشارة كتابية'
                                                         : 'مكالمة صوتية'}
                                                 </span>
                                                 <span
                                                     className="text-sm text-gray-500"
-                                                    data-oid="49j8g-q"
+                                                    data-oid="i6bywc9"
                                                 >
                                                     نوع الاستشارة
                                                 </span>
                                             </div>
                                             <div
                                                 className="flex justify-between items-center"
-                                                data-oid="ip4he_4"
+                                                data-oid="tgl8tvk"
                                             >
                                                 <span
                                                     className="text-blue-600 font-medium"
-                                                    data-oid="fn187cr"
+                                                    data-oid="mlin61v"
                                                 >
                                                     {selectedReservation?.price} ريال
                                                 </span>
                                                 <span
                                                     className="text-sm text-gray-500"
-                                                    data-oid="81fb89u"
+                                                    data-oid="95px.sg"
                                                 >
                                                     التكلفة
                                                 </span>
                                             </div>
                                             <div
                                                 className="flex justify-between items-center"
-                                                data-oid="jkitj3q"
+                                                data-oid="7z.9cwa"
                                             >
-                                                <span className="text-gray-600" data-oid="ixcvtna">
+                                                <span className="text-gray-600" data-oid="wpq779y">
                                                     {formatDate(
                                                         selectedReservation?.bookingDate || '',
                                                     )}
                                                 </span>
                                                 <span
                                                     className="text-sm text-gray-500"
-                                                    data-oid="4d3nrd_"
+                                                    data-oid="0nqrwl_"
                                                 >
                                                     تاريخ الحجز
                                                 </span>
@@ -631,17 +631,17 @@ export default function MyReservationsPage() {
                                     {selectedReservation?.description && (
                                         <div
                                             className="bg-white rounded-xl p-4 border border-gray-200"
-                                            data-oid="q:2rg6p"
+                                            data-oid="-wcb0n9"
                                         >
                                             <h3
                                                 className="font-bold text-gray-800 mb-3 text-right"
-                                                data-oid="wo7n9ke"
+                                                data-oid="mmrlkp5"
                                             >
                                                 وصف الاستشارة
                                             </h3>
                                             <p
                                                 className="text-gray-600 text-right leading-relaxed"
-                                                data-oid="8r6bob2"
+                                                data-oid="dwx7d:a"
                                             >
                                                 {selectedReservation.description}
                                             </p>
@@ -649,7 +649,7 @@ export default function MyReservationsPage() {
                                     )}
 
                                     {/* Action Buttons */}
-                                    <div className="space-y-3" data-oid=":scltqh">
+                                    <div className="space-y-3" data-oid="a9xd_ve">
                                         {selectedReservation?.status === 'confirmed' &&
                                             isUpcoming(selectedReservation.date) && (
                                                 <>
@@ -660,11 +660,11 @@ export default function MyReservationsPage() {
                                                             )
                                                         }
                                                         className="w-full bg-green-600 text-white py-3 rounded-xl font-bold hover:bg-green-700"
-                                                        data-oid="ia--n87"
+                                                        data-oid="dvu5222"
                                                     >
                                                         تواصل مع المستشار
                                                     </button>
-                                                    <div className="flex gap-3" data-oid="tc4935m">
+                                                    <div className="flex gap-3" data-oid="mev29vt">
                                                         <button
                                                             onClick={() =>
                                                                 handleRescheduleReservation(
@@ -672,7 +672,7 @@ export default function MyReservationsPage() {
                                                                 )
                                                             }
                                                             className="flex-1 bg-yellow-600 text-white py-3 rounded-xl font-bold hover:bg-yellow-700"
-                                                            data-oid="umrl4q9"
+                                                            data-oid="ezd8k14"
                                                         >
                                                             إعادة جدولة
                                                         </button>
@@ -683,7 +683,7 @@ export default function MyReservationsPage() {
                                                                 )
                                                             }
                                                             className="flex-1 bg-red-600 text-white py-3 rounded-xl font-bold hover:bg-red-700"
-                                                            data-oid="gou90s-"
+                                                            data-oid="9-p1w:m"
                                                         >
                                                             إلغاء الحجز
                                                         </button>
@@ -699,7 +699,7 @@ export default function MyReservationsPage() {
                                                     )
                                                 }
                                                 className="w-full bg-purple-600 text-white py-3 rounded-xl font-bold hover:bg-purple-700"
-                                                data-oid="jj8os5r"
+                                                data-oid=":9perpl"
                                             >
                                                 عرض الملف الشخصي للمستشار
                                             </button>
@@ -708,7 +708,7 @@ export default function MyReservationsPage() {
                                         <button
                                             onClick={() => setShowDetails(false)}
                                             className="w-full bg-gray-200 text-gray-700 py-3 rounded-xl font-bold hover:bg-gray-300"
-                                            data-oid="imw3mcj"
+                                            data-oid="8a6jo.r"
                                         >
                                             العودة للقائمة
                                         </button>

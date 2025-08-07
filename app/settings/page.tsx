@@ -149,35 +149,35 @@ export default function SettingsPage() {
     return (
         <div
             className="min-h-screen bg-gray-50 flex justify-center items-center p-4"
-            data-oid="0_rkyc3"
+            data-oid="ga:bt:-"
         >
             {/* Mobile Phone Frame */}
             <div
                 className="w-80 h-[680px] bg-black rounded-[3rem] p-2 shadow-2xl"
-                data-oid="7ei3g3j"
+                data-oid="n_qct:5"
             >
                 <div
                     className="w-full h-full bg-white rounded-[2.5rem] overflow-hidden flex flex-col"
-                    data-oid="w5ru2sf"
+                    data-oid="-5l6czd"
                 >
                     {/* Status Bar */}
                     <div
                         className="flex justify-between items-center px-6 py-2 text-sm font-medium"
-                        data-oid="8ou9upp"
+                        data-oid="4ouxnuz"
                     >
-                        <span data-oid="c-9454j">9:41</span>
-                        <div className="flex gap-1" data-oid="rbtz0_l">
+                        <span data-oid="b49y8f7">9:41</span>
+                        <div className="flex gap-1" data-oid="0rm5gu4">
                             <div
                                 className="w-4 h-2 bg-green-500 rounded-sm"
-                                data-oid="qeedei:"
+                                data-oid="jfepig7"
                             ></div>
                             <div
                                 className="w-4 h-2 bg-gray-300 rounded-sm"
-                                data-oid="r6migi1"
+                                data-oid="qp45pw9"
                             ></div>
                             <div
                                 className="w-4 h-2 bg-gray-300 rounded-sm"
-                                data-oid="ukeooel"
+                                data-oid="gqynl9s"
                             ></div>
                         </div>
                     </div>
@@ -185,56 +185,56 @@ export default function SettingsPage() {
                     {/* Header */}
                     <div
                         className="px-6 py-4 bg-gradient-to-r from-blue-600 to-purple-600 text-white"
-                        data-oid="g1d35.1"
+                        data-oid="-jx5x:5"
                     >
-                        <div className="flex items-center justify-between" data-oid="n81q2qp">
+                        <div className="flex items-center justify-between" data-oid="542y.2w">
                             <button
                                 onClick={() => window.history.back()}
                                 className="text-white"
-                                data-oid="muvkipt"
+                                data-oid="7c_f:8."
                             >
                                 <svg
                                     className="w-6 h-6"
                                     fill="none"
                                     stroke="currentColor"
                                     viewBox="0 0 24 24"
-                                    data-oid="315m._f"
+                                    data-oid="4twt0s8"
                                 >
                                     <path
                                         strokeLinecap="round"
                                         strokeLinejoin="round"
                                         strokeWidth={2}
                                         d="M15 19l-7-7 7-7"
-                                        data-oid="ar0a3y4"
+                                        data-oid="w82t6f7"
                                     />
                                 </svg>
                             </button>
-                            <h1 className="text-xl font-bold" data-oid="zu7fa5i">
+                            <h1 className="text-xl font-bold" data-oid="934d08:">
                                 الإعدادات
                             </h1>
                             <button
                                 onClick={() => setShowResetConfirm(true)}
                                 className="text-white"
-                                data-oid="wro4wx4"
+                                data-oid="ishhyfx"
                             >
                                 <svg
                                     className="w-6 h-6"
                                     fill="none"
                                     stroke="currentColor"
                                     viewBox="0 0 24 24"
-                                    data-oid="ii1fnq-"
+                                    data-oid="j38lubg"
                                 >
                                     <path
                                         strokeLinecap="round"
                                         strokeLinejoin="round"
                                         strokeWidth={2}
                                         d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"
-                                        data-oid="bqsl12p"
+                                        data-oid="1.8wkzj"
                                     />
                                 </svg>
                             </button>
                         </div>
-                        <p className="text-center text-blue-100 text-sm mt-1" data-oid="h9neodu">
+                        <p className="text-center text-blue-100 text-sm mt-1" data-oid="n9cbkbi">
                             تخصيص تجربتك
                         </p>
                     </div>
@@ -242,7 +242,7 @@ export default function SettingsPage() {
                     {/* Categories */}
                     <div
                         className="flex overflow-x-auto bg-white border-b border-gray-200 px-4"
-                        data-oid="6pmeu:c"
+                        data-oid="2rxt2ek"
                     >
                         {settingsCategories.map((category) => (
                             <button
@@ -253,36 +253,36 @@ export default function SettingsPage() {
                                         ? 'text-blue-600 border-blue-600'
                                         : 'text-gray-500 border-transparent'
                                 }`}
-                                data-oid="9zcu4n9"
+                                data-oid="gjhohm-"
                             >
-                                <span className="text-sm" data-oid="c7r_yei">
+                                <span className="text-sm" data-oid="w25_o48">
                                     {category.icon}
                                 </span>
-                                <span data-oid="4mplfo3">{category.label}</span>
+                                <span data-oid="2-zy3s2">{category.label}</span>
                             </button>
                         ))}
                     </div>
 
                     {/* Settings Content */}
-                    <div className="flex-1 overflow-y-auto" data-oid="r2pynw8">
+                    <div className="flex-1 overflow-y-auto" data-oid="u:5o7rv">
                         {activeCategory === 'general' && (
-                            <div className="p-4 space-y-4" data-oid="zgrzcl8">
+                            <div className="p-4 space-y-4" data-oid="nly97st">
                                 <div
                                     className="bg-white rounded-xl p-4 border border-gray-200"
-                                    data-oid=".jwijwn"
+                                    data-oid="-.bhlud"
                                 >
                                     <h3
                                         className="font-bold text-gray-800 mb-4 text-right"
-                                        data-oid="b5asak2"
+                                        data-oid="atef905"
                                     >
                                         الإعدادات العامة
                                     </h3>
 
-                                    <div className="space-y-4" data-oid="yhdzevb">
-                                        <div data-oid="04b3pdl">
+                                    <div className="space-y-4" data-oid="xszhwvh">
+                                        <div data-oid="rfhrvuu">
                                             <label
                                                 className="block text-sm font-medium text-gray-700 mb-2 text-right"
-                                                data-oid="0ff8rwt"
+                                                data-oid="707m2gf"
                                             >
                                                 اللغة
                                             </label>
@@ -292,24 +292,24 @@ export default function SettingsPage() {
                                                     updateSimpleSetting('language', e.target.value)
                                                 }
                                                 className="w-full p-3 border border-gray-300 rounded-xl text-right"
-                                                data-oid="01ai7x1"
+                                                data-oid="7t61n67"
                                             >
-                                                <option value="ar" data-oid="i1hvxuk">
+                                                <option value="ar" data-oid="_mc-kkh">
                                                     العربية
                                                 </option>
-                                                <option value="en" data-oid="u-dthmv">
+                                                <option value="en" data-oid="b5mxd82">
                                                     English
                                                 </option>
-                                                <option value="fr" data-oid="efla1pa">
+                                                <option value="fr" data-oid="adple1t">
                                                     Français
                                                 </option>
                                             </select>
                                         </div>
 
-                                        <div data-oid="x00m1qs">
+                                        <div data-oid="_u_zdkd">
                                             <label
                                                 className="block text-sm font-medium text-gray-700 mb-2 text-right"
-                                                data-oid="mi79u5-"
+                                                data-oid="cu:b-2b"
                                             >
                                                 المظهر
                                             </label>
@@ -319,24 +319,24 @@ export default function SettingsPage() {
                                                     updateSimpleSetting('theme', e.target.value)
                                                 }
                                                 className="w-full p-3 border border-gray-300 rounded-xl text-right"
-                                                data-oid="hz2-fh_"
+                                                data-oid="h1j59c3"
                                             >
-                                                <option value="light" data-oid="27h7dpx">
+                                                <option value="light" data-oid="b.f7:jj">
                                                     فاتح
                                                 </option>
-                                                <option value="dark" data-oid="sbz.z:5">
+                                                <option value="dark" data-oid="jwj5dt6">
                                                     داكن
                                                 </option>
-                                                <option value="auto" data-oid="zn4j2o.">
+                                                <option value="auto" data-oid="p07u63i">
                                                     تلقائي
                                                 </option>
                                             </select>
                                         </div>
 
-                                        <div data-oid="_xh3lwx">
+                                        <div data-oid="of_rdit">
                                             <label
                                                 className="block text-sm font-medium text-gray-700 mb-2 text-right"
-                                                data-oid="_vh-nbv"
+                                                data-oid="3d5vjmn"
                                             >
                                                 المنطقة الزمنية
                                             </label>
@@ -346,18 +346,18 @@ export default function SettingsPage() {
                                                     updateSimpleSetting('timezone', e.target.value)
                                                 }
                                                 className="w-full p-3 border border-gray-300 rounded-xl text-right"
-                                                data-oid="2n2n7-w"
+                                                data-oid="d7u_mr3"
                                             >
-                                                <option value="Asia/Riyadh" data-oid=":yqe.ei">
+                                                <option value="Asia/Riyadh" data-oid="2_zvn2f">
                                                     الرياض (GMT+3)
                                                 </option>
-                                                <option value="Asia/Dubai" data-oid="q2_l0y1">
+                                                <option value="Asia/Dubai" data-oid="-:p5wht">
                                                     دبي (GMT+4)
                                                 </option>
-                                                <option value="Africa/Cairo" data-oid="7gwbd__">
+                                                <option value="Africa/Cairo" data-oid="aofboq_">
                                                     القاهرة (GMT+2)
                                                 </option>
-                                                <option value="Europe/London" data-oid="-nlilfr">
+                                                <option value="Europe/London" data-oid="4s7gu62">
                                                     لندن (GMT+0)
                                                 </option>
                                             </select>
@@ -368,19 +368,19 @@ export default function SettingsPage() {
                         )}
 
                         {activeCategory === 'notifications' && (
-                            <div className="p-4 space-y-4" data-oid="ky7_i4:">
+                            <div className="p-4 space-y-4" data-oid=".5maf73">
                                 <div
                                     className="bg-white rounded-xl p-4 border border-gray-200"
-                                    data-oid="w8zjnce"
+                                    data-oid="4bdgat7"
                                 >
                                     <h3
                                         className="font-bold text-gray-800 mb-4 text-right"
-                                        data-oid="epehus0"
+                                        data-oid="-otcu-u"
                                     >
                                         إعدادات الإشعارات
                                     </h3>
 
-                                    <div className="space-y-4" data-oid="6zbp4ou">
+                                    <div className="space-y-4" data-oid="nt_mvt7">
                                         {[
                                             {
                                                 key: 'email',
@@ -416,7 +416,7 @@ export default function SettingsPage() {
                                             <div
                                                 key={item.key}
                                                 className="flex items-center justify-between"
-                                                data-oid="-_odm4z"
+                                                data-oid="yj2sx1i"
                                             >
                                                 <input
                                                     type="checkbox"
@@ -433,19 +433,19 @@ export default function SettingsPage() {
                                                         )
                                                     }
                                                     className="text-blue-600"
-                                                    data-oid="2s1z0s1"
+                                                    data-oid="nf-vm.g"
                                                 />
 
                                                 <div
                                                     className="text-right flex-1 mr-3"
-                                                    data-oid="vbus6_5"
+                                                    data-oid="_ylipr9"
                                                 >
-                                                    <div className="font-medium" data-oid="-kzfc-s">
+                                                    <div className="font-medium" data-oid="py3ctin">
                                                         {item.label}
                                                     </div>
                                                     <div
                                                         className="text-sm text-gray-500"
-                                                        data-oid="n12so:b"
+                                                        data-oid="jq05ryi"
                                                     >
                                                         {item.desc}
                                                     </div>
@@ -458,23 +458,23 @@ export default function SettingsPage() {
                         )}
 
                         {activeCategory === 'privacy' && (
-                            <div className="p-4 space-y-4" data-oid="eegwim2">
+                            <div className="p-4 space-y-4" data-oid="n:11d:h">
                                 <div
                                     className="bg-white rounded-xl p-4 border border-gray-200"
-                                    data-oid="8f3c-cq"
+                                    data-oid="6y3j6u0"
                                 >
                                     <h3
                                         className="font-bold text-gray-800 mb-4 text-right"
-                                        data-oid="5fi9sgo"
+                                        data-oid="pbh9su-"
                                     >
                                         إعدادات الخصوصية
                                     </h3>
 
-                                    <div className="space-y-4" data-oid="8s7y4a7">
-                                        <div data-oid="zyw73tz">
+                                    <div className="space-y-4" data-oid=":r4f..t">
+                                        <div data-oid="96:qzqd">
                                             <label
                                                 className="block text-sm font-medium text-gray-700 mb-2 text-right"
-                                                data-oid="m4:v3sa"
+                                                data-oid="c9-kn34"
                                             >
                                                 رؤية الملف الشخصي
                                             </label>
@@ -488,15 +488,15 @@ export default function SettingsPage() {
                                                     )
                                                 }
                                                 className="w-full p-3 border border-gray-300 rounded-xl text-right"
-                                                data-oid="f-obsiy"
+                                                data-oid="s79fcwc"
                                             >
-                                                <option value="public" data-oid="pdlr-u7">
+                                                <option value="public" data-oid="snnn8v9">
                                                     عام
                                                 </option>
-                                                <option value="private" data-oid="v-3b8le">
+                                                <option value="private" data-oid="c-4-exn">
                                                     خاص
                                                 </option>
-                                                <option value="consultants-only" data-oid="1lwe_xq">
+                                                <option value="consultants-only" data-oid="ai2hmsb">
                                                     للمستشارين فقط
                                                 </option>
                                             </select>
@@ -522,7 +522,7 @@ export default function SettingsPage() {
                                             <div
                                                 key={item.key}
                                                 className="flex items-center justify-between"
-                                                data-oid="._0hr-:"
+                                                data-oid="_rfbu9h"
                                             >
                                                 <input
                                                     type="checkbox"
@@ -539,19 +539,19 @@ export default function SettingsPage() {
                                                         )
                                                     }
                                                     className="text-blue-600"
-                                                    data-oid="61ps8gq"
+                                                    data-oid="bvmy94o"
                                                 />
 
                                                 <div
                                                     className="text-right flex-1 mr-3"
-                                                    data-oid="obc0jp_"
+                                                    data-oid="v-l73p5"
                                                 >
-                                                    <div className="font-medium" data-oid="t5.86o6">
+                                                    <div className="font-medium" data-oid="zdu:ipj">
                                                         {item.label}
                                                     </div>
                                                     <div
                                                         className="text-sm text-gray-500"
-                                                        data-oid="9wnwwk_"
+                                                        data-oid="nngzep7"
                                                     >
                                                         {item.desc}
                                                     </div>
@@ -564,35 +564,35 @@ export default function SettingsPage() {
                         )}
 
                         {activeCategory === 'audio-video' && (
-                            <div className="p-4 space-y-4" data-oid="66b2dea">
+                            <div className="p-4 space-y-4" data-oid="ilw9ryl">
                                 <div
                                     className="bg-white rounded-xl p-4 border border-gray-200"
-                                    data-oid="a5:n7:7"
+                                    data-oid="ycs1c5g"
                                 >
                                     <div
                                         className="flex items-center justify-between mb-4"
-                                        data-oid="4_5rmn7"
+                                        data-oid="uu.3m4:"
                                     >
                                         <button
                                             onClick={testAudioVideo}
                                             className="text-blue-600 text-sm font-medium"
-                                            data-oid="vnrfwzn"
+                                            data-oid="67fpqth"
                                         >
                                             اختبار الأجهزة
                                         </button>
                                         <h3
                                             className="font-bold text-gray-800 text-right"
-                                            data-oid="gj7-2y_"
+                                            data-oid="m1r_ev."
                                         >
                                             الصوت والفيديو
                                         </h3>
                                     </div>
 
-                                    <div className="space-y-4" data-oid="2phg7y3">
-                                        <div data-oid="tykntns">
+                                    <div className="space-y-4" data-oid="7pdi5vm">
+                                        <div data-oid="9uf0h6a">
                                             <label
                                                 className="block text-sm font-medium text-gray-700 mb-2 text-right"
-                                                data-oid="4ggx625"
+                                                data-oid="6-r_awl"
                                             >
                                                 جودة الصوت
                                             </label>
@@ -606,24 +606,24 @@ export default function SettingsPage() {
                                                     )
                                                 }
                                                 className="w-full p-3 border border-gray-300 rounded-xl text-right"
-                                                data-oid="xld6b7l"
+                                                data-oid="24oqt-g"
                                             >
-                                                <option value="low" data-oid="x86oydb">
+                                                <option value="low" data-oid="0bq8m_j">
                                                     منخفضة
                                                 </option>
-                                                <option value="medium" data-oid="bnwpyy.">
+                                                <option value="medium" data-oid="cjhr29k">
                                                     متوسطة
                                                 </option>
-                                                <option value="high" data-oid="rkm3ik.">
+                                                <option value="high" data-oid="q6t-.wl">
                                                     عالية
                                                 </option>
                                             </select>
                                         </div>
 
-                                        <div data-oid="pq2-ciu">
+                                        <div data-oid="5.zxwm-">
                                             <label
                                                 className="block text-sm font-medium text-gray-700 mb-2 text-right"
-                                                data-oid=":.-5jmt"
+                                                data-oid=".9d15y4"
                                             >
                                                 جودة الفيديو
                                             </label>
@@ -637,15 +637,15 @@ export default function SettingsPage() {
                                                     )
                                                 }
                                                 className="w-full p-3 border border-gray-300 rounded-xl text-right"
-                                                data-oid="idnl:0d"
+                                                data-oid="ay684ex"
                                             >
-                                                <option value="sd" data-oid="zwxbv1o">
+                                                <option value="sd" data-oid="4-t.f34">
                                                     SD (480p)
                                                 </option>
-                                                <option value="hd" data-oid="q8:9igz">
+                                                <option value="hd" data-oid="9j_fzrm">
                                                     HD (720p)
                                                 </option>
-                                                <option value="fhd" data-oid="o3mb6lx">
+                                                <option value="fhd" data-oid=".pjyy:q">
                                                     Full HD (1080p)
                                                 </option>
                                             </select>
@@ -666,7 +666,7 @@ export default function SettingsPage() {
                                             <div
                                                 key={item.key}
                                                 className="flex items-center justify-between"
-                                                data-oid="ais:wqq"
+                                                data-oid="fr.-fbc"
                                             >
                                                 <input
                                                     type="checkbox"
@@ -683,19 +683,19 @@ export default function SettingsPage() {
                                                         )
                                                     }
                                                     className="text-blue-600"
-                                                    data-oid="_j56du7"
+                                                    data-oid=".bmy-ph"
                                                 />
 
                                                 <div
                                                     className="text-right flex-1 mr-3"
-                                                    data-oid="yrqt41r"
+                                                    data-oid="d:ib3em"
                                                 >
-                                                    <div className="font-medium" data-oid="kb42jh5">
+                                                    <div className="font-medium" data-oid="0h00h54">
                                                         {item.label}
                                                     </div>
                                                     <div
                                                         className="text-sm text-gray-500"
-                                                        data-oid=":yvp0km"
+                                                        data-oid="hha21o2"
                                                     >
                                                         {item.desc}
                                                     </div>
@@ -708,23 +708,23 @@ export default function SettingsPage() {
                         )}
 
                         {activeCategory === 'security' && (
-                            <div className="p-4 space-y-4" data-oid=".v8-9lj">
+                            <div className="p-4 space-y-4" data-oid="ly1x_s4">
                                 <div
                                     className="bg-white rounded-xl p-4 border border-gray-200"
-                                    data-oid="e4xdc7a"
+                                    data-oid="goci6oa"
                                 >
                                     <h3
                                         className="font-bold text-gray-800 mb-4 text-right"
-                                        data-oid="wkw22ce"
+                                        data-oid="1.7248h"
                                     >
                                         إعدادات الأمان
                                     </h3>
 
-                                    <div className="space-y-4" data-oid="j1l.x_s">
-                                        <div data-oid="iecfyrw">
+                                    <div className="space-y-4" data-oid="hh2x_-x">
+                                        <div data-oid="a4y-5_m">
                                             <label
                                                 className="block text-sm font-medium text-gray-700 mb-2 text-right"
-                                                data-oid="n6nlz27"
+                                                data-oid="ybh7pj2"
                                             >
                                                 انتهاء الجلسة (بالدقائق)
                                             </label>
@@ -738,21 +738,21 @@ export default function SettingsPage() {
                                                     )
                                                 }
                                                 className="w-full p-3 border border-gray-300 rounded-xl text-right"
-                                                data-oid="lwucb15"
+                                                data-oid="nt12f:4"
                                             >
-                                                <option value={15} data-oid="nk0jdks">
+                                                <option value={15} data-oid="2lw64:e">
                                                     15 دقيقة
                                                 </option>
-                                                <option value={30} data-oid="qt8zfue">
+                                                <option value={30} data-oid="s.rac_r">
                                                     30 دقيقة
                                                 </option>
-                                                <option value={60} data-oid="rc__j49">
+                                                <option value={60} data-oid="1n_f:f6">
                                                     ساعة واحدة
                                                 </option>
-                                                <option value={120} data-oid="08d0u92">
+                                                <option value={120} data-oid="fm_4soe">
                                                     ساعتان
                                                 </option>
-                                                <option value={0} data-oid="b_93weg">
+                                                <option value={0} data-oid="989rez7">
                                                     لا تنتهي
                                                 </option>
                                             </select>
@@ -778,7 +778,7 @@ export default function SettingsPage() {
                                             <div
                                                 key={item.key}
                                                 className="flex items-center justify-between"
-                                                data-oid="41t.9s4"
+                                                data-oid="y040c_o"
                                             >
                                                 <input
                                                     type="checkbox"
@@ -795,19 +795,19 @@ export default function SettingsPage() {
                                                         )
                                                     }
                                                     className="text-blue-600"
-                                                    data-oid="6z0qupx"
+                                                    data-oid="q8_-2re"
                                                 />
 
                                                 <div
                                                     className="text-right flex-1 mr-3"
-                                                    data-oid="y2k4r-d"
+                                                    data-oid="p.-.ei3"
                                                 >
-                                                    <div className="font-medium" data-oid="no1csgm">
+                                                    <div className="font-medium" data-oid="y-zy0pg">
                                                         {item.label}
                                                     </div>
                                                     <div
                                                         className="text-sm text-gray-500"
-                                                        data-oid="g97azk1"
+                                                        data-oid="87bg9cr"
                                                     >
                                                         {item.desc}
                                                     </div>
@@ -820,7 +820,7 @@ export default function SettingsPage() {
                                                 alert('سيتم توجيهك لتغيير كلمة المرور...')
                                             }
                                             className="w-full p-3 bg-blue-50 text-blue-600 rounded-xl font-medium text-right"
-                                            data-oid=":39ptuu"
+                                            data-oid="blok:4z"
                                         >
                                             تغيير كلمة المرور
                                         </button>
@@ -830,23 +830,23 @@ export default function SettingsPage() {
                         )}
 
                         {activeCategory === 'accessibility' && (
-                            <div className="p-4 space-y-4" data-oid="c3g.v.u">
+                            <div className="p-4 space-y-4" data-oid="wj4tw4g">
                                 <div
                                     className="bg-white rounded-xl p-4 border border-gray-200"
-                                    data-oid="k9xnfum"
+                                    data-oid="jh6:r9b"
                                 >
                                     <h3
                                         className="font-bold text-gray-800 mb-4 text-right"
-                                        data-oid="mt4vcqt"
+                                        data-oid="5-z_r2r"
                                     >
                                         إمكانية الوصول
                                     </h3>
 
-                                    <div className="space-y-4" data-oid="nn.dnrf">
-                                        <div data-oid="a:t0-g9">
+                                    <div className="space-y-4" data-oid="b052e46">
+                                        <div data-oid="3awp45r">
                                             <label
                                                 className="block text-sm font-medium text-gray-700 mb-2 text-right"
-                                                data-oid="5-0ndzz"
+                                                data-oid="cx1:pr7"
                                             >
                                                 حجم الخط
                                             </label>
@@ -860,18 +860,18 @@ export default function SettingsPage() {
                                                     )
                                                 }
                                                 className="w-full p-3 border border-gray-300 rounded-xl text-right"
-                                                data-oid="ey4ds4e"
+                                                data-oid="09hg6rn"
                                             >
-                                                <option value="small" data-oid="t121u20">
+                                                <option value="small" data-oid="2:n--lz">
                                                     صغير
                                                 </option>
-                                                <option value="medium" data-oid="79:xpls">
+                                                <option value="medium" data-oid="azp53uy">
                                                     متوسط
                                                 </option>
-                                                <option value="large" data-oid="1ls_xvz">
+                                                <option value="large" data-oid="ou88xdp">
                                                     كبير
                                                 </option>
-                                                <option value="extra-large" data-oid="02-1dc-">
+                                                <option value="extra-large" data-oid="yx3sxb5">
                                                     كبير جداً
                                                 </option>
                                             </select>
@@ -902,7 +902,7 @@ export default function SettingsPage() {
                                             <div
                                                 key={item.key}
                                                 className="flex items-center justify-between"
-                                                data-oid="e-wa0i3"
+                                                data-oid="tobpp0e"
                                             >
                                                 <input
                                                     type="checkbox"
@@ -919,19 +919,19 @@ export default function SettingsPage() {
                                                         )
                                                     }
                                                     className="text-blue-600"
-                                                    data-oid="bj0ceww"
+                                                    data-oid="4jzqgwb"
                                                 />
 
                                                 <div
                                                     className="text-right flex-1 mr-3"
-                                                    data-oid="10c4srj"
+                                                    data-oid="z-.4spq"
                                                 >
-                                                    <div className="font-medium" data-oid="lhso-:u">
+                                                    <div className="font-medium" data-oid="5v.oc0q">
                                                         {item.label}
                                                     </div>
                                                     <div
                                                         className="text-sm text-gray-500"
-                                                        data-oid="ygy4aza"
+                                                        data-oid="c9kq1.i"
                                                     >
                                                         {item.desc}
                                                     </div>
@@ -944,35 +944,35 @@ export default function SettingsPage() {
                         )}
 
                         {activeCategory === 'about' && (
-                            <div className="p-4 space-y-4" data-oid="dr.nas8">
+                            <div className="p-4 space-y-4" data-oid="b8dpr9r">
                                 <div
                                     className="bg-white rounded-xl p-4 border border-gray-200"
-                                    data-oid="vz1ctt."
+                                    data-oid="hlwzcxn"
                                 >
                                     <h3
                                         className="font-bold text-gray-800 mb-4 text-right"
-                                        data-oid="u5yc7az"
+                                        data-oid="k8:w2p2"
                                     >
                                         حول التطبيق
                                     </h3>
 
-                                    <div className="space-y-4" data-oid="np7v76m">
-                                        <div className="text-center py-4" data-oid="mmkdl.m">
+                                    <div className="space-y-4" data-oid="u190cc1">
+                                        <div className="text-center py-4" data-oid="7oiapmx">
                                             <div
                                                 className="w-16 h-16 bg-gradient-to-br from-blue-400 to-purple-500 rounded-full mx-auto mb-3 flex items-center justify-center text-white text-2xl font-bold"
-                                                data-oid="0i9jy46"
+                                                data-oid="x3mj7.8"
                                             >
                                                 📱
                                             </div>
-                                            <h4 className="font-bold text-lg" data-oid="5l20h08">
+                                            <h4 className="font-bold text-lg" data-oid="ea2s:it">
                                                 تطبيق الاستشارات
                                             </h4>
-                                            <p className="text-gray-500 text-sm" data-oid="4n7yzoa">
+                                            <p className="text-gray-500 text-sm" data-oid="6k0oe67">
                                                 الإصدار 2.1.0
                                             </p>
                                         </div>
 
-                                        <div className="space-y-3" data-oid="r3aykw_">
+                                        <div className="space-y-3" data-oid="-n1q1do">
                                             {[
                                                 {
                                                     label: 'شروط الاستخدام',
@@ -1008,9 +1008,9 @@ export default function SettingsPage() {
                                                     key={index}
                                                     onClick={item.action}
                                                     className="w-full text-right p-3 hover:bg-gray-50 rounded-lg border border-gray-200"
-                                                    data-oid="z6vcf31"
+                                                    data-oid="0hrtg9s"
                                                 >
-                                                    <div className="font-medium" data-oid="16bhq6:">
+                                                    <div className="font-medium" data-oid="u68s9q-">
                                                         {item.label}
                                                     </div>
                                                 </button>
@@ -1019,12 +1019,12 @@ export default function SettingsPage() {
 
                                         <div
                                             className="pt-4 border-t border-gray-200"
-                                            data-oid=".lfb-wb"
+                                            data-oid="60ge5ie"
                                         >
                                             <button
                                                 onClick={() => setShowLogoutConfirm(true)}
                                                 className="w-full p-3 bg-red-50 text-red-600 rounded-xl font-medium"
-                                                data-oid=":ri465c"
+                                                data-oid="du6bx85"
                                             >
                                                 تسجيل الخروج
                                             </button>
@@ -1039,33 +1039,33 @@ export default function SettingsPage() {
                     {showResetConfirm && (
                         <div
                             className="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center p-4 z-50"
-                            data-oid="s023_91"
+                            data-oid="z2l23ya"
                         >
                             <div
                                 className="bg-white rounded-xl p-6 w-full max-w-sm"
-                                data-oid="3tk6ui5"
+                                data-oid="z6w2ejm"
                             >
                                 <h3
                                     className="font-bold text-lg mb-3 text-right"
-                                    data-oid="u8_3q_e"
+                                    data-oid="98vw0xa"
                                 >
                                     إعادة تعيين الإعدادات
                                 </h3>
-                                <p className="text-gray-600 mb-6 text-right" data-oid="9yu36_y">
+                                <p className="text-gray-600 mb-6 text-right" data-oid="3.esp0:">
                                     هل أنت متأكد من إعادة تعيين جميع الإعدادات إلى القيم الافتراضية؟
                                 </p>
-                                <div className="flex gap-3" data-oid="0i7lh.0">
+                                <div className="flex gap-3" data-oid="hqo8qjp">
                                     <button
                                         onClick={() => setShowResetConfirm(false)}
                                         className="flex-1 bg-gray-200 text-gray-700 py-3 rounded-xl font-medium"
-                                        data-oid="4jh92.f"
+                                        data-oid="1mcj.66"
                                     >
                                         إلغاء
                                     </button>
                                     <button
                                         onClick={resetSettings}
                                         className="flex-1 bg-red-600 text-white py-3 rounded-xl font-bold"
-                                        data-oid="7iobohi"
+                                        data-oid=":o.jnuu"
                                     >
                                         إعادة تعيين
                                     </button>
@@ -1078,33 +1078,33 @@ export default function SettingsPage() {
                     {showLogoutConfirm && (
                         <div
                             className="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center p-4 z-50"
-                            data-oid="b79qjad"
+                            data-oid="if.56jr"
                         >
                             <div
                                 className="bg-white rounded-xl p-6 w-full max-w-sm"
-                                data-oid="drc-97e"
+                                data-oid="m6.mcn-"
                             >
                                 <h3
                                     className="font-bold text-lg mb-3 text-right"
-                                    data-oid="bk11763"
+                                    data-oid="04hjeto"
                                 >
                                     تسجيل الخروج
                                 </h3>
-                                <p className="text-gray-600 mb-6 text-right" data-oid="q_mkctl">
+                                <p className="text-gray-600 mb-6 text-right" data-oid="ha2h442">
                                     هل أنت متأكد من تسجيل الخروج من التطبيق؟
                                 </p>
-                                <div className="flex gap-3" data-oid="ez702n2">
+                                <div className="flex gap-3" data-oid="fi9vomv">
                                     <button
                                         onClick={() => setShowLogoutConfirm(false)}
                                         className="flex-1 bg-gray-200 text-gray-700 py-3 rounded-xl font-medium"
-                                        data-oid="q_mrntw"
+                                        data-oid="kw2vsto"
                                     >
                                         إلغاء
                                     </button>
                                     <button
                                         onClick={handleLogout}
                                         className="flex-1 bg-red-600 text-white py-3 rounded-xl font-bold"
-                                        data-oid="g2oi.r-"
+                                        data-oid="i_70xri"
                                     >
                                         تسجيل الخروج
                                     </button>
