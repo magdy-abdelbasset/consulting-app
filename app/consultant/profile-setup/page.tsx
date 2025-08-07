@@ -29,34 +29,34 @@ export default function ConsultantProfileSetup() {
     return (
         <div
             className="min-h-screen bg-gray-50 flex justify-center items-center p-4"
-            data-oid="xk2vonl"
+            data-oid="q.bvs:6"
         >
             <div
                 className="w-80 h-[680px] bg-black rounded-[3rem] p-2 shadow-2xl"
-                data-oid="7n.k4nr"
+                data-oid="e3vbh9m"
             >
                 <div
                     className="w-full h-full bg-white rounded-[2.5rem] overflow-hidden flex flex-col"
-                    data-oid="nf_b7np"
+                    data-oid="lt0l48i"
                 >
                     {/* Status Bar */}
                     <div
                         className="flex justify-between items-center px-6 py-2 text-sm font-medium"
-                        data-oid="j6z1r6g"
+                        data-oid="q2x045x"
                     >
-                        <span data-oid="0u9160m">9:41</span>
-                        <div className="flex gap-1" data-oid="7mwqukk">
+                        <span data-oid="re.:dti">9:41</span>
+                        <div className="flex gap-1" data-oid=".03:c6d">
                             <div
                                 className="w-4 h-2 bg-green-500 rounded-sm"
-                                data-oid="owcr412"
+                                data-oid="7mret:l"
                             ></div>
                             <div
                                 className="w-4 h-2 bg-gray-300 rounded-sm"
-                                data-oid="hf6rkld"
+                                data-oid="ywtuuom"
                             ></div>
                             <div
                                 className="w-4 h-2 bg-gray-300 rounded-sm"
-                                data-oid="_9:yc9f"
+                                data-oid="whmcyvd"
                             ></div>
                         </div>
                     </div>
@@ -64,69 +64,69 @@ export default function ConsultantProfileSetup() {
                     {/* Header */}
                     <div
                         className="px-6 py-4 bg-gradient-to-r from-green-600 to-blue-600 text-white"
-                        data-oid="znu2c4h"
+                        data-oid="sm5b67z"
                     >
-                        <div className="flex items-center justify-between mb-2" data-oid="7aoddnx">
+                        <div className="flex items-center justify-between mb-2" data-oid="7-fobpe">
                             <button
                                 onClick={() => window.history.back()}
                                 className="text-white"
-                                data-oid="n7gv3hq"
+                                data-oid="quqt.t4"
                             >
                                 <svg
                                     className="w-6 h-6"
                                     fill="none"
                                     stroke="currentColor"
                                     viewBox="0 0 24 24"
-                                    data-oid="a2ii5lm"
+                                    data-oid="ota-27u"
                                 >
                                     <path
                                         strokeLinecap="round"
                                         strokeLinejoin="round"
                                         strokeWidth={2}
                                         d="M15 19l-7-7 7-7"
-                                        data-oid="e1n.3l."
+                                        data-oid="db:fpo-"
                                     />
                                 </svg>
                             </button>
-                            <h1 className="text-xl font-bold" data-oid="15wvzhk">
+                            <h1 className="text-xl font-bold" data-oid=".m8:jbg">
                                 إعداد الملف الشخصي
                             </h1>
-                            <div className="w-6" data-oid="3vqsihb"></div>
+                            <div className="w-6" data-oid="vn812h."></div>
                         </div>
 
                         {/* Progress Bar */}
-                        <div className="flex items-center justify-center gap-2" data-oid="ci-ks7o">
+                        <div className="flex items-center justify-center gap-2" data-oid="xkb60ic">
                             {[1, 2, 3, 4].map((step) => (
                                 <div
                                     key={step}
                                     className={`w-8 h-2 rounded-full ${
                                         step <= currentStep ? 'bg-white' : 'bg-white/30'
                                     }`}
-                                    data-oid="598lqi7"
+                                    data-oid="o_rz0ty"
                                 ></div>
                             ))}
                         </div>
-                        <p className="text-center text-green-100 text-sm mt-2" data-oid="w2n_ywq">
+                        <p className="text-center text-green-100 text-sm mt-2" data-oid="0ce2chs">
                             الخطوة {currentStep} من 4
                         </p>
                     </div>
 
                     {/* Main Content */}
-                    <div className="flex-1 overflow-y-auto p-6" data-oid="w5vulgr">
+                    <div className="flex-1 overflow-y-auto p-6" data-oid="11u518g">
                         {currentStep === 1 && (
-                            <div data-oid="-t8d8hd">
+                            <div data-oid="8b9r__s">
                                 <h2
                                     className="text-lg font-bold text-right mb-4"
-                                    data-oid="0xxg:46"
+                                    data-oid="ppcev06"
                                 >
                                     المعلومات الأساسية
                                 </h2>
 
-                                <div className="space-y-4" data-oid="pl0dy92">
-                                    <div data-oid="e0av:ma">
+                                <div className="space-y-4" data-oid="qzjipvk">
+                                    <div data-oid=":uoabey">
                                         <label
                                             className="block text-right text-sm font-medium text-gray-700 mb-2"
-                                            data-oid="6rbhlkr"
+                                            data-oid="9ztwh3p"
                                         >
                                             الاسم الكامل
                                         </label>
@@ -138,14 +138,14 @@ export default function ConsultantProfileSetup() {
                                             }
                                             className="w-full p-3 border border-gray-200 rounded-xl text-right"
                                             placeholder="أدخل اسمك الكامل"
-                                            data-oid="9815tl1"
+                                            data-oid="900yi8g"
                                         />
                                     </div>
 
-                                    <div data-oid="39z_04y">
+                                    <div data-oid="618upb1">
                                         <label
                                             className="block text-right text-sm font-medium text-gray-700 mb-2"
-                                            data-oid="5rlzui."
+                                            data-oid="e43irjv"
                                         >
                                             التخصص
                                         </label>
@@ -158,16 +158,16 @@ export default function ConsultantProfileSetup() {
                                                 })
                                             }
                                             className="w-full p-3 border border-gray-200 rounded-xl text-right"
-                                            data-oid="tgen3mq"
+                                            data-oid="xix.v12"
                                         >
-                                            <option value="" data-oid="ib_u8-8">
+                                            <option value="" data-oid=".ab:.v0">
                                                 اختر التخصص
                                             </option>
                                             {specialties.map((specialty, index) => (
                                                 <option
                                                     key={index}
                                                     value={specialty}
-                                                    data-oid="9aqlm7m"
+                                                    data-oid="dwxji4w"
                                                 >
                                                     {specialty}
                                                 </option>
@@ -175,10 +175,10 @@ export default function ConsultantProfileSetup() {
                                         </select>
                                     </div>
 
-                                    <div data-oid="et5954u">
+                                    <div data-oid="_t9a2ad">
                                         <label
                                             className="block text-right text-sm font-medium text-gray-700 mb-2"
-                                            data-oid="roybb68"
+                                            data-oid="3rg2jtz"
                                         >
                                             سنوات الخبرة
                                         </label>
@@ -193,14 +193,14 @@ export default function ConsultantProfileSetup() {
                                             }
                                             className="w-full p-3 border border-gray-200 rounded-xl text-right"
                                             placeholder="عدد سنوات الخبرة"
-                                            data-oid="923ps8e"
+                                            data-oid="832i0uh"
                                         />
                                     </div>
 
-                                    <div data-oid="qrrl-3j">
+                                    <div data-oid="-nvj:43">
                                         <label
                                             className="block text-right text-sm font-medium text-gray-700 mb-2"
-                                            data-oid="i2_aq-x"
+                                            data-oid="a90v0oh"
                                         >
                                             السعر بالساعة (ريال)
                                         </label>
@@ -215,7 +215,7 @@ export default function ConsultantProfileSetup() {
                                             }
                                             className="w-full p-3 border border-gray-200 rounded-xl text-right"
                                             placeholder="150"
-                                            data-oid="5nyesxu"
+                                            data-oid="sriv.9g"
                                         />
                                     </div>
                                 </div>
@@ -223,19 +223,19 @@ export default function ConsultantProfileSetup() {
                         )}
 
                         {currentStep === 2 && (
-                            <div data-oid="d0._bi_">
+                            <div data-oid="6sq_fmd">
                                 <h2
                                     className="text-lg font-bold text-right mb-4"
-                                    data-oid="tm-lc8."
+                                    data-oid="l6d97vg"
                                 >
                                     نبذة عنك
                                 </h2>
 
-                                <div className="space-y-4" data-oid="aq48gcs">
-                                    <div data-oid="ejs19qq">
+                                <div className="space-y-4" data-oid="u.o5swe">
+                                    <div data-oid=".u0xazd">
                                         <label
                                             className="block text-right text-sm font-medium text-gray-700 mb-2"
-                                            data-oid="o7uje3f"
+                                            data-oid="h-x-.dp"
                                         >
                                             نبذة شخصية
                                         </label>
@@ -247,14 +247,14 @@ export default function ConsultantProfileSetup() {
                                             rows={4}
                                             className="w-full p-3 border border-gray-200 rounded-xl text-right"
                                             placeholder="اكتب نبذة مختصرة عن خبرتك وتخصصك..."
-                                            data-oid="0dfcxpm"
+                                            data-oid="itt6f6-"
                                         />
                                     </div>
 
-                                    <div data-oid="nk1uy:q">
+                                    <div data-oid="pfl4uev">
                                         <label
                                             className="block text-right text-sm font-medium text-gray-700 mb-2"
-                                            data-oid="vgvvkyz"
+                                            data-oid="d5xda1g"
                                         >
                                             المؤهلات والشهادات
                                         </label>
@@ -269,23 +269,23 @@ export default function ConsultantProfileSetup() {
                                             rows={3}
                                             className="w-full p-3 border border-gray-200 rounded-xl text-right"
                                             placeholder="اذكر مؤهلاتك وشهادتك..."
-                                            data-oid="fcqc.sp"
+                                            data-oid="zo4x.tt"
                                         />
                                     </div>
 
-                                    <div data-oid="bge:g1e">
+                                    <div data-oid="_4bo.w3">
                                         <label
                                             className="block text-right text-sm font-medium text-gray-700 mb-2"
-                                            data-oid="h.stavn"
+                                            data-oid="enzs:zs"
                                         >
                                             اللغات
                                         </label>
-                                        <div className="grid grid-cols-2 gap-2" data-oid="28ah.ea">
+                                        <div className="grid grid-cols-2 gap-2" data-oid="4jysro-">
                                             {languages.map((language, index) => (
                                                 <label
                                                     key={index}
                                                     className="flex items-center gap-2 p-2 border border-gray-200 rounded-lg"
-                                                    data-oid="ldprkxa"
+                                                    data-oid="g4nj9m:"
                                                 >
                                                     <input
                                                         type="checkbox"
@@ -308,10 +308,10 @@ export default function ConsultantProfileSetup() {
                                                                 });
                                                             }
                                                         }}
-                                                        data-oid="ouuy:ml"
+                                                        data-oid="ieuvjsh"
                                                     />
 
-                                                    <span className="text-sm" data-oid=".01cr54">
+                                                    <span className="text-sm" data-oid="dm.0g_z">
                                                         {language}
                                                     </span>
                                                 </label>
@@ -323,15 +323,15 @@ export default function ConsultantProfileSetup() {
                         )}
 
                         {currentStep === 3 && (
-                            <div data-oid="q3gufi_">
+                            <div data-oid="2filtwn">
                                 <h2
                                     className="text-lg font-bold text-right mb-4"
-                                    data-oid="2b7cp6r"
+                                    data-oid="y4.iokm"
                                 >
                                     أوقات العمل
                                 </h2>
 
-                                <div className="space-y-4" data-oid="9sr4:3y">
+                                <div className="space-y-4" data-oid="my.jkfl">
                                     {[
                                         'الأحد',
                                         'الاثنين',
@@ -344,50 +344,49 @@ export default function ConsultantProfileSetup() {
                                         <div
                                             key={index}
                                             className="bg-white border border-gray-200 rounded-xl p-4"
-                                            data-oid="we4iuc0"
+                                            data-oid="_6uli29"
                                         >
                                             <div
                                                 className="flex items-center justify-between mb-3"
-                                                data-oid="afbdv2v"
+                                                data-oid="iqo-28k"
                                             >
                                                 <input
                                                     type="checkbox"
                                                     className="w-4 h-4"
-                                                    data-oid="rohyafq"
+                                                    data-oid="nwhkkv1"
                                                 />
-
-                                                <span className="font-medium" data-oid="v3y-w7o">
+                                                <span className="font-medium" data-oid="tpm:hek">
                                                     {day}
                                                 </span>
                                             </div>
                                             <div
                                                 className="grid grid-cols-2 gap-3"
-                                                data-oid="zor8b7c"
+                                                data-oid="4k8o8:6"
                                             >
-                                                <div data-oid="7ctr40a">
+                                                <div data-oid="9nsh32q">
                                                     <label
                                                         className="block text-xs text-gray-500 mb-1"
-                                                        data-oid="m9c1gg:"
+                                                        data-oid="mu.f7.."
                                                     >
                                                         إلى
                                                     </label>
                                                     <input
                                                         type="time"
                                                         className="w-full p-2 border border-gray-200 rounded-lg text-sm"
-                                                        data-oid="3il461r"
+                                                        data-oid="e6g7v-_"
                                                     />
                                                 </div>
-                                                <div data-oid="q4r74in">
+                                                <div data-oid="bu54txp">
                                                     <label
                                                         className="block text-xs text-gray-500 mb-1"
-                                                        data-oid="ucump08"
+                                                        data-oid="8y3ch97"
                                                     >
                                                         من
                                                     </label>
                                                     <input
                                                         type="time"
                                                         className="w-full p-2 border border-gray-200 rounded-lg text-sm"
-                                                        data-oid="_hwfc.-"
+                                                        data-oid="acg30tx"
                                                     />
                                                 </div>
                                             </div>
@@ -398,39 +397,39 @@ export default function ConsultantProfileSetup() {
                         )}
 
                         {currentStep === 4 && (
-                            <div data-oid=".6i9:tt">
+                            <div data-oid="0mp2dy:">
                                 <h2
                                     className="text-lg font-bold text-right mb-4"
-                                    data-oid="-xgn.w:"
+                                    data-oid="18m-cig"
                                 >
                                     مراجعة البيانات
                                 </h2>
 
-                                <div className="space-y-4" data-oid="4ipm5gh">
+                                <div className="space-y-4" data-oid="n6yyzog">
                                     <div
                                         className="bg-white border border-gray-200 rounded-xl p-4"
-                                        data-oid="obpycl:"
+                                        data-oid="gseovb3"
                                     >
                                         <h3
                                             className="font-bold text-right mb-2"
-                                            data-oid="hzbcjbj"
+                                            data-oid="dq6fqgf"
                                         >
                                             المعلومات الأساسية
                                         </h3>
                                         <div
                                             className="space-y-2 text-sm text-gray-600"
-                                            data-oid="_hn_p5b"
+                                            data-oid="a.7st_8"
                                         >
-                                            <p className="text-right" data-oid="ff1r0mo">
+                                            <p className="text-right" data-oid="9:_7-nu">
                                                 الاسم: {formData.name || 'غير محدد'}
                                             </p>
-                                            <p className="text-right" data-oid=".vx0ts5">
+                                            <p className="text-right" data-oid="l_:ixig">
                                                 التخصص: {formData.specialty || 'غير محدد'}
                                             </p>
-                                            <p className="text-right" data-oid="dxl741n">
+                                            <p className="text-right" data-oid="dp9glza">
                                                 الخبرة: {formData.experience || 'غير محدد'} سنة
                                             </p>
-                                            <p className="text-right" data-oid="px5:3b5">
+                                            <p className="text-right" data-oid="c_uar1z">
                                                 السعر: {formData.hourlyRate || 'غير محدد'} ريال/ساعة
                                             </p>
                                         </div>
@@ -438,17 +437,17 @@ export default function ConsultantProfileSetup() {
 
                                     <div
                                         className="bg-white border border-gray-200 rounded-xl p-4"
-                                        data-oid="sx-ku7_"
+                                        data-oid="v87-9h_"
                                     >
                                         <h3
                                             className="font-bold text-right mb-2"
-                                            data-oid="bm6k7b8"
+                                            data-oid="1y2jd.5"
                                         >
                                             النبذة الشخصية
                                         </h3>
                                         <p
                                             className="text-sm text-gray-600 text-right"
-                                            data-oid="70hf74v"
+                                            data-oid="s1sffxm"
                                         >
                                             {formData.bio || 'لم يتم إضافة نبذة'}
                                         </p>
@@ -456,17 +455,17 @@ export default function ConsultantProfileSetup() {
 
                                     <div
                                         className="bg-white border border-gray-200 rounded-xl p-4"
-                                        data-oid="hp34wv3"
+                                        data-oid="ptjyml:"
                                     >
                                         <h3
                                             className="font-bold text-right mb-2"
-                                            data-oid="soh596s"
+                                            data-oid="54ea.ab"
                                         >
                                             اللغات
                                         </h3>
                                         <p
                                             className="text-sm text-gray-600 text-right"
-                                            data-oid="m-fs36z"
+                                            data-oid="lueq7tm"
                                         >
                                             {formData.languages.length > 0
                                                 ? formData.languages.join(', ')
@@ -479,13 +478,13 @@ export default function ConsultantProfileSetup() {
                     </div>
 
                     {/* Bottom Navigation */}
-                    <div className="p-6 border-t border-gray-200" data-oid="djupesz">
-                        <div className="flex gap-3" data-oid="pipry-d">
+                    <div className="p-6 border-t border-gray-200" data-oid="7c1d5ol">
+                        <div className="flex gap-3" data-oid="risn24g">
                             {currentStep > 1 && (
                                 <button
                                     onClick={() => setCurrentStep(currentStep - 1)}
                                     className="flex-1 bg-gray-100 text-gray-600 py-3 rounded-xl font-medium"
-                                    data-oid="jhb-fau"
+                                    data-oid="c9jeja6"
                                 >
                                     السابق
                                 </button>
@@ -496,11 +495,11 @@ export default function ConsultantProfileSetup() {
                                         setCurrentStep(currentStep + 1);
                                     } else {
                                         // Save profile and redirect
-                                        window.location.href = '/consultant-dashboard';
+                                        window.location.href = '/consultant';
                                     }
                                 }}
                                 className="flex-1 bg-gradient-to-r from-green-600 to-blue-600 text-white py-3 rounded-xl font-medium"
-                                data-oid="7_e5v40"
+                                data-oid="owey:a6"
                             >
                                 {currentStep === 4 ? 'حفظ الملف الشخصي' : 'التالي'}
                             </button>

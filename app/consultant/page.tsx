@@ -8,35 +8,35 @@ export default function ConsultantDashboard() {
     return (
         <div
             className="min-h-screen bg-gray-50 flex justify-center items-center p-4"
-            data-oid="bmz6_e7"
+            data-oid="0.ukz3d"
         >
             {/* Mobile Phone Frame */}
             <div
                 className="w-80 h-[680px] bg-black rounded-[3rem] p-2 shadow-2xl"
-                data-oid="0eniyg1"
+                data-oid="ton:68g"
             >
                 <div
                     className="w-full h-full bg-white rounded-[2.5rem] overflow-hidden flex flex-col"
-                    data-oid="nnwn-yv"
+                    data-oid="y3bzes4"
                 >
                     {/* Status Bar */}
                     <div
                         className="flex justify-between items-center px-6 py-2 text-sm font-medium"
-                        data-oid="nqsyd3c"
+                        data-oid="i8bj.5t"
                     >
-                        <span data-oid="4q.f-8e">9:41</span>
-                        <div className="flex gap-1" data-oid="0n45gun">
+                        <span data-oid="s-v64nb">9:41</span>
+                        <div className="flex gap-1" data-oid="fws9syr">
                             <div
                                 className="w-4 h-2 bg-green-500 rounded-sm"
-                                data-oid="45ev_nu"
+                                data-oid="0bkp-u7"
                             ></div>
                             <div
                                 className="w-4 h-2 bg-gray-300 rounded-sm"
-                                data-oid="e00n-ph"
+                                data-oid="2by5tfn"
                             ></div>
                             <div
                                 className="w-4 h-2 bg-gray-300 rounded-sm"
-                                data-oid="6ca19ir"
+                                data-oid="uxpu-tw"
                             ></div>
                         </div>
                     </div>
@@ -44,54 +44,54 @@ export default function ConsultantDashboard() {
                     {/* Header */}
                     <div
                         className="px-6 py-4 bg-gradient-to-r from-green-600 to-blue-600 text-white"
-                        data-oid="4aqvdve"
+                        data-oid="jkaiq6d"
                     >
-                        <div className="flex items-center justify-between mb-2" data-oid="fd7dn2r">
-                            <button className="relative text-white" data-oid="dtfx1:3">
+                        <div className="flex items-center justify-between mb-2" data-oid="ou3s1dx">
+                            <button className="relative text-white" data-oid="u4kkg2_">
                                 <svg
                                     className="w-6 h-6"
                                     fill="none"
                                     stroke="currentColor"
                                     viewBox="0 0 24 24"
-                                    data-oid="jvyur4p"
+                                    data-oid="fk2a7zy"
                                 >
                                     <path
                                         strokeLinecap="round"
                                         strokeLinejoin="round"
                                         strokeWidth={2}
                                         d="M15 17h5l-5 5v-5z"
-                                        data-oid="w3iomhm"
+                                        data-oid="d3mdi8."
                                     />
                                 </svg>
                                 <div
                                     className="absolute -top-1 -right-1 w-3 h-3 bg-red-500 rounded-full flex items-center justify-center"
-                                    data-oid="g1w4srw"
+                                    data-oid="-e_rq:h"
                                 >
                                     <span
                                         className="text-xs text-white font-bold"
-                                        data-oid="t2d6wys"
+                                        data-oid="pmobmj1"
                                     >
                                         5
                                     </span>
                                 </div>
                             </button>
-                            <h1 className="text-xl font-bold" data-oid="yknvixj">
+                            <h1 className="text-xl font-bold" data-oid="xqyepeh">
                                 لوحة المستشار
                             </h1>
-                            <button className="text-white" data-oid="8zw17c3">
+                            <button className="text-white" data-oid="zw3:9sj">
                                 <svg
                                     className="w-6 h-6"
                                     fill="none"
                                     stroke="currentColor"
                                     viewBox="0 0 24 24"
-                                    data-oid="8ueh6d5"
+                                    data-oid="dx5v:e2"
                                 >
                                     <path
                                         strokeLinecap="round"
                                         strokeLinejoin="round"
                                         strokeWidth={2}
                                         d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"
-                                        data-oid="7n5dns1"
+                                        data-oid=".dk2i.b"
                                     />
 
                                     <path
@@ -99,88 +99,88 @@ export default function ConsultantDashboard() {
                                         strokeLinejoin="round"
                                         strokeWidth={2}
                                         d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"
-                                        data-oid="ot24u.4"
+                                        data-oid="u.c_yia"
                                     />
                                 </svg>
                             </button>
                         </div>
-                        <p className="text-center text-green-100 text-sm" data-oid="zbzoylv">
+                        <p className="text-center text-green-100 text-sm" data-oid="fzqj-n6">
                             إدارة استشاراتك وعملائك
                         </p>
                     </div>
 
                     {/* Main Content */}
-                    <div className="flex-1 overflow-y-auto" data-oid="xsm60rz">
+                    <div className="flex-1 overflow-y-auto" data-oid="ky9lyvu">
                         {activeTab === 'dashboard' && (
-                            <div className="p-6" data-oid="98c0fpy">
+                            <div className="p-6" data-oid="jc8rjs8">
                                 {/* Stats Cards */}
-                                <div className="grid grid-cols-2 gap-3 mb-6" data-oid="n1dxtjt">
+                                <div className="grid grid-cols-2 gap-3 mb-6" data-oid="oljw0r0">
                                     <div
                                         className="bg-gradient-to-r from-blue-500 to-blue-600 rounded-xl p-4 text-white"
-                                        data-oid="03nizmb"
+                                        data-oid="zgg8_bv"
                                     >
-                                        <div className="text-2xl font-bold" data-oid="88ahrm7">
+                                        <div className="text-2xl font-bold" data-oid="tw9zov0">
                                             24
                                         </div>
-                                        <div className="text-sm opacity-90" data-oid="0fv8omy">
+                                        <div className="text-sm opacity-90" data-oid="a-a1tqq">
                                             استشارات اليوم
                                         </div>
                                     </div>
                                     <div
                                         className="bg-gradient-to-r from-green-500 to-green-600 rounded-xl p-4 text-white"
-                                        data-oid="b0bgyei"
+                                        data-oid="02i..0x"
                                     >
-                                        <div className="text-2xl font-bold" data-oid="2m02p37">
+                                        <div className="text-2xl font-bold" data-oid="tsc8d7p">
                                             3,200
                                         </div>
-                                        <div className="text-sm opacity-90" data-oid="f-jaxf1">
+                                        <div className="text-sm opacity-90" data-oid="9cr0hjo">
                                             ريال هذا الشهر
                                         </div>
                                     </div>
                                     <div
                                         className="bg-gradient-to-r from-purple-500 to-purple-600 rounded-xl p-4 text-white"
-                                        data-oid="s-4amzq"
+                                        data-oid="genx98r"
                                     >
-                                        <div className="text-2xl font-bold" data-oid="wx9md80">
+                                        <div className="text-2xl font-bold" data-oid="m2hjt94">
                                             4.9
                                         </div>
-                                        <div className="text-sm opacity-90" data-oid="_t:9igj">
+                                        <div className="text-sm opacity-90" data-oid="iwlgddr">
                                             التقييم العام
                                         </div>
                                     </div>
                                     <div
                                         className="bg-gradient-to-r from-orange-500 to-orange-600 rounded-xl p-4 text-white"
-                                        data-oid="640g7iw"
+                                        data-oid="1-n:tcq"
                                     >
-                                        <div className="text-2xl font-bold" data-oid="x5ifyn:">
+                                        <div className="text-2xl font-bold" data-oid="wrdc_a8">
                                             156
                                         </div>
-                                        <div className="text-sm opacity-90" data-oid="_qe7621">
+                                        <div className="text-sm opacity-90" data-oid="y-ml0rn">
                                             عميل نشط
                                         </div>
                                     </div>
                                 </div>
 
                                 {/* Today's Schedule */}
-                                <div className="mb-6" data-oid="49c1dqy">
+                                <div className="mb-6" data-oid="e46hzjl">
                                     <div
                                         className="flex items-center justify-between mb-3"
-                                        data-oid="t:t9fdl"
+                                        data-oid="9qdnohw"
                                     >
                                         <button
                                             className="text-blue-600 text-sm font-medium"
-                                            data-oid="0ofbcwq"
+                                            data-oid="6fcjsgl"
                                         >
                                             عرض الكل
                                         </button>
                                         <h2
                                             className="text-lg font-bold text-right"
-                                            data-oid="w0.wc-8"
+                                            data-oid="gvd64tb"
                                         >
                                             جدول اليوم
                                         </h2>
                                     </div>
-                                    <div className="space-y-3" data-oid="4i:7y7r">
+                                    <div className="space-y-3" data-oid="iz514ym">
                                         {[
                                             {
                                                 time: '10:00 ص',
@@ -204,15 +204,15 @@ export default function ConsultantDashboard() {
                                             <div
                                                 key={index}
                                                 className="bg-white rounded-xl p-4 shadow-sm border border-gray-100"
-                                                data-oid="pbo-slt"
+                                                data-oid="x82xk6q"
                                             >
                                                 <div
                                                     className="flex items-center justify-between"
-                                                    data-oid="e1z.5ye"
+                                                    data-oid="l3nwqgn"
                                                 >
                                                     <div
                                                         className="flex items-center gap-2"
-                                                        data-oid="2_2up83"
+                                                        data-oid="o-4rc50"
                                                     >
                                                         <span
                                                             className={`px-2 py-1 rounded-full text-xs ${
@@ -220,7 +220,7 @@ export default function ConsultantDashboard() {
                                                                     ? 'bg-green-100 text-green-600'
                                                                     : 'bg-yellow-100 text-yellow-600'
                                                             }`}
-                                                            data-oid="tl.hgof"
+                                                            data-oid="9_c:abd"
                                                         >
                                                             {appointment.status === 'confirmed'
                                                                 ? 'مؤكد'
@@ -228,21 +228,21 @@ export default function ConsultantDashboard() {
                                                         </span>
                                                         <span
                                                             className="text-sm text-gray-500"
-                                                            data-oid="6ty_s5i"
+                                                            data-oid="sw-efzt"
                                                         >
                                                             {appointment.time}
                                                         </span>
                                                     </div>
-                                                    <div className="text-right" data-oid="xczji-w">
+                                                    <div className="text-right" data-oid="1l6b1w5">
                                                         <h3
                                                             className="font-bold text-gray-800"
-                                                            data-oid="qfvms6l"
+                                                            data-oid="9imkuht"
                                                         >
                                                             {appointment.client}
                                                         </h3>
                                                         <p
                                                             className="text-sm text-gray-500"
-                                                            data-oid="77qvca1"
+                                                            data-oid="ibjrokd"
                                                         >
                                                             {appointment.type}
                                                         </p>
@@ -254,66 +254,78 @@ export default function ConsultantDashboard() {
                                 </div>
 
                                 {/* Quick Actions */}
-                                <div className="mb-6" data-oid="5fack8a">
+                                <div className="mb-6" data-oid="tua.lwf">
                                     <h2
                                         className="text-lg font-bold text-right mb-3"
-                                        data-oid="ubhyfcs"
+                                        data-oid="rn:cf2q"
                                     >
                                         إجراءات سريعة
                                     </h2>
-                                    <div className="grid grid-cols-2 gap-3" data-oid="ytkq875">
+                                    <div className="grid grid-cols-2 gap-3" data-oid="9lq6e7y">
                                         <button
+                                            onClick={() =>
+                                                (window.location.href = '/consultant/appointments')
+                                            }
                                             className="bg-blue-50 border border-blue-200 rounded-xl p-4 text-center"
-                                            data-oid="zkr6mt:"
+                                            data-oid="gfq:8.c"
                                         >
-                                            <div className="text-2xl mb-2" data-oid="u2d.i3v">
+                                            <div className="text-2xl mb-2" data-oid="_5j36n4">
                                                 📅
                                             </div>
                                             <div
                                                 className="text-sm font-medium text-blue-600"
-                                                data-oid="_zdxyz7"
+                                                data-oid="awhrfhw"
                                             >
                                                 إدارة المواعيد
                                             </div>
                                         </button>
                                         <button
+                                            onClick={() =>
+                                                (window.location.href = '/consultant/clients')
+                                            }
                                             className="bg-green-50 border border-green-200 rounded-xl p-4 text-center"
-                                            data-oid="t8z.pwl"
+                                            data-oid="7:c9f6i"
                                         >
-                                            <div className="text-2xl mb-2" data-oid="8mhrqb6">
+                                            <div className="text-2xl mb-2" data-oid="-l-h:05">
                                                 👥
                                             </div>
                                             <div
                                                 className="text-sm font-medium text-green-600"
-                                                data-oid="u6cxs2g"
+                                                data-oid="lew8.:r"
                                             >
                                                 إدارة العملاء
                                             </div>
                                         </button>
                                         <button
+                                            onClick={() =>
+                                                (window.location.href = '/consultant/earnings')
+                                            }
                                             className="bg-purple-50 border border-purple-200 rounded-xl p-4 text-center"
-                                            data-oid="r0qht18"
+                                            data-oid=":3k2vx2"
                                         >
-                                            <div className="text-2xl mb-2" data-oid="863duip">
+                                            <div className="text-2xl mb-2" data-oid="gqrgd2z">
                                                 💰
                                             </div>
                                             <div
                                                 className="text-sm font-medium text-purple-600"
-                                                data-oid="rqtw32v"
+                                                data-oid="r9fve56"
                                             >
                                                 تقارير الأرباح
                                             </div>
                                         </button>
                                         <button
+                                            onClick={() =>
+                                                (window.location.href = '/consultant/availability')
+                                            }
                                             className="bg-orange-50 border border-orange-200 rounded-xl p-4 text-center"
-                                            data-oid="co2zmms"
+                                            data-oid="rh6pr.x"
                                         >
-                                            <div className="text-2xl mb-2" data-oid="de35724">
+                                            <div className="text-2xl mb-2" data-oid="9ecpo0f">
                                                 ⚙️
                                             </div>
                                             <div
                                                 className="text-sm font-medium text-orange-600"
-                                                data-oid="mp3f4wf"
+                                                data-oid="c9vz8p."
                                             >
                                                 الإعدادات
                                             </div>
@@ -324,24 +336,24 @@ export default function ConsultantDashboard() {
                         )}
 
                         {activeTab === 'appointments' && (
-                            <div className="p-6" data-oid="ondvffo">
+                            <div className="p-6" data-oid="8nov-j7">
                                 <div
                                     className="flex items-center justify-between mb-4"
-                                    data-oid="5adg99b"
+                                    data-oid=":wzlfg5"
                                 >
                                     <button
                                         className="bg-blue-600 text-white px-4 py-2 rounded-lg text-sm"
-                                        data-oid="0atw089"
+                                        data-oid="qgpltz8"
                                     >
                                         + موعد جديد
                                     </button>
-                                    <h2 className="text-lg font-bold text-right" data-oid="qwd81os">
+                                    <h2 className="text-lg font-bold text-right" data-oid="qfy317b">
                                         المواعيد
                                     </h2>
                                 </div>
 
                                 {/* Filter Tabs */}
-                                <div className="flex gap-2 mb-4" data-oid="c:u8i5e">
+                                <div className="flex gap-2 mb-4" data-oid="xee3z4w">
                                     {['الكل', 'اليوم', 'هذا الأسبوع', 'مؤكد', 'في الانتظار'].map(
                                         (filter, index) => (
                                             <button
@@ -351,7 +363,7 @@ export default function ConsultantDashboard() {
                                                         ? 'bg-blue-600 text-white'
                                                         : 'bg-gray-100 text-gray-600'
                                                 }`}
-                                                data-oid="csbhw3f"
+                                                data-oid="w3as60v"
                                             >
                                                 {filter}
                                             </button>
@@ -359,7 +371,7 @@ export default function ConsultantDashboard() {
                                     )}
                                 </div>
 
-                                <div className="space-y-3" data-oid="ny9bg7_">
+                                <div className="space-y-3" data-oid="0l0_ni9">
                                     {[
                                         {
                                             date: 'اليوم',
@@ -397,15 +409,15 @@ export default function ConsultantDashboard() {
                                         <div
                                             key={index}
                                             className="bg-white rounded-xl p-4 shadow-sm border border-gray-100"
-                                            data-oid="tksa18g"
+                                            data-oid="xz4nhn8"
                                         >
                                             <div
                                                 className="flex items-center justify-between mb-2"
-                                                data-oid="4nyr5:t"
+                                                data-oid="ebtr73y"
                                             >
                                                 <div
                                                     className="flex items-center gap-2"
-                                                    data-oid="j60r_2e"
+                                                    data-oid="9dijda4"
                                                 >
                                                     <span
                                                         className={`px-2 py-1 rounded-full text-xs ${
@@ -413,7 +425,7 @@ export default function ConsultantDashboard() {
                                                                 ? 'bg-green-100 text-green-600'
                                                                 : 'bg-yellow-100 text-yellow-600'
                                                         }`}
-                                                        data-oid="zlde0.z"
+                                                        data-oid="8s:owp5"
                                                     >
                                                         {appointment.status === 'confirmed'
                                                             ? 'مؤكد'
@@ -421,21 +433,21 @@ export default function ConsultantDashboard() {
                                                     </span>
                                                     <span
                                                         className="text-sm text-gray-500"
-                                                        data-oid="32sy5u8"
+                                                        data-oid="9hy95cq"
                                                     >
                                                         {appointment.date} - {appointment.time}
                                                     </span>
                                                 </div>
-                                                <div className="text-right" data-oid="_as979v">
+                                                <div className="text-right" data-oid=":xt1d5w">
                                                     <h3
                                                         className="font-bold text-gray-800"
-                                                        data-oid="ekq2:jp"
+                                                        data-oid="xs08rg4"
                                                     >
                                                         {appointment.client}
                                                     </h3>
                                                     <p
                                                         className="text-sm text-gray-500"
-                                                        data-oid="exdm-vg"
+                                                        data-oid="gn:3718"
                                                     >
                                                         {appointment.type}
                                                     </p>
@@ -443,25 +455,25 @@ export default function ConsultantDashboard() {
                                             </div>
                                             <div
                                                 className="flex items-center justify-between"
-                                                data-oid="g0xxvy8"
+                                                data-oid="a22ger0"
                                             >
-                                                <div className="flex gap-2" data-oid="-wd8u4d">
+                                                <div className="flex gap-2" data-oid="fb2pst0">
                                                     <button
                                                         className="bg-blue-600 text-white px-3 py-1 rounded text-xs"
-                                                        data-oid="rs10p6g"
+                                                        data-oid="iuqzsh2"
                                                     >
                                                         تأكيد
                                                     </button>
                                                     <button
                                                         className="bg-gray-100 text-gray-600 px-3 py-1 rounded text-xs"
-                                                        data-oid="avhodsd"
+                                                        data-oid="8bgr8qi"
                                                     >
                                                         تعديل
                                                     </button>
                                                 </div>
                                                 <span
                                                     className="text-lg font-bold text-green-600"
-                                                    data-oid=":juv6:f"
+                                                    data-oid="0b16pvr"
                                                 >
                                                     {appointment.price}
                                                 </span>
@@ -473,17 +485,17 @@ export default function ConsultantDashboard() {
                         )}
 
                         {activeTab === 'clients' && (
-                            <div className="p-6" data-oid="-02u9-e">
+                            <div className="p-6" data-oid="-v0p9pm">
                                 <div
                                     className="flex items-center justify-between mb-4"
-                                    data-oid=":akawx5"
+                                    data-oid="35s-h5u"
                                 >
-                                    <div className="relative" data-oid="q0c6chw">
+                                    <div className="relative" data-oid="dvlh50d">
                                         <input
                                             type="text"
                                             placeholder="البحث عن عميل..."
                                             className="w-48 p-2 pr-8 border border-gray-200 rounded-lg bg-gray-50 text-right text-sm"
-                                            data-oid="g7ha:i2"
+                                            data-oid="bvnj:md"
                                         />
 
                                         <svg
@@ -491,23 +503,23 @@ export default function ConsultantDashboard() {
                                             fill="none"
                                             stroke="currentColor"
                                             viewBox="0 0 24 24"
-                                            data-oid="e4ss_fh"
+                                            data-oid="vw-pkud"
                                         >
                                             <path
                                                 strokeLinecap="round"
                                                 strokeLinejoin="round"
                                                 strokeWidth={2}
                                                 d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
-                                                data-oid="m_bz2wh"
+                                                data-oid="wohl1uf"
                                             />
                                         </svg>
                                     </div>
-                                    <h2 className="text-lg font-bold text-right" data-oid="o.bioms">
+                                    <h2 className="text-lg font-bold text-right" data-oid="cc7viur">
                                         العملاء
                                     </h2>
                                 </div>
 
-                                <div className="space-y-3" data-oid="g._mq8i">
+                                <div className="space-y-3" data-oid=".6x1_rb">
                                     {[
                                         {
                                             name: 'أحمد محمد',
@@ -541,44 +553,44 @@ export default function ConsultantDashboard() {
                                         <div
                                             key={index}
                                             className="bg-white rounded-xl p-4 shadow-sm border border-gray-100"
-                                            data-oid="49uyaq8"
+                                            data-oid="kbk1-ze"
                                         >
                                             <div
                                                 className="flex items-center justify-between"
-                                                data-oid="r-1mecj"
+                                                data-oid="ib9gcdx"
                                             >
                                                 <div
                                                     className="flex items-center gap-3"
-                                                    data-oid="oaj4gfa"
+                                                    data-oid="-l1n4rh"
                                                 >
                                                     <div
                                                         className="flex flex-col items-center"
-                                                        data-oid="rx7hd_a"
+                                                        data-oid="rfjykhb"
                                                     >
                                                         <button
                                                             className="bg-blue-600 text-white p-2 rounded-lg text-xs mb-1"
-                                                            data-oid="z1-df9o"
+                                                            data-oid="zl31je3"
                                                         >
                                                             💬
                                                         </button>
                                                         <button
                                                             className="bg-green-600 text-white p-2 rounded-lg text-xs"
-                                                            data-oid="gchuwqt"
+                                                            data-oid="_w7ruav"
                                                         >
                                                             📞
                                                         </button>
                                                     </div>
-                                                    <div className="text-left" data-oid="4musazb">
+                                                    <div className="text-left" data-oid="i:los5-">
                                                         <div
                                                             className="flex items-center gap-1 mb-1"
-                                                            data-oid="eb_rkbe"
+                                                            data-oid="7g9t_yj"
                                                         >
                                                             {[...Array(client.rating)].map(
                                                                 (_, i) => (
                                                                     <span
                                                                         key={i}
                                                                         className="text-yellow-400 text-xs"
-                                                                        data-oid="w_0o6fu"
+                                                                        data-oid="-lc..03"
                                                                     >
                                                                         ⭐
                                                                     </span>
@@ -587,34 +599,34 @@ export default function ConsultantDashboard() {
                                                         </div>
                                                         <p
                                                             className="text-xs text-gray-500"
-                                                            data-oid="q-ro.b6"
+                                                            data-oid="rtp1slv"
                                                         >
                                                             {client.consultations} استشارات
                                                         </p>
                                                         <p
                                                             className="text-xs text-gray-500"
-                                                            data-oid="r89yqix"
+                                                            data-oid="500h.zq"
                                                         >
                                                             آخر زيارة: {client.lastVisit}
                                                         </p>
                                                     </div>
                                                 </div>
-                                                <div className="text-right" data-oid="g_oezxi">
+                                                <div className="text-right" data-oid="kz_a.lb">
                                                     <div
                                                         className="w-10 h-10 bg-gradient-to-br from-blue-400 to-purple-500 rounded-full flex items-center justify-center text-white font-bold text-sm mb-2"
-                                                        data-oid="qtpjmbj"
+                                                        data-oid="zmaiync"
                                                     >
                                                         {client.name.charAt(0)}
                                                     </div>
                                                     <h3
                                                         className="font-bold text-gray-800 text-sm"
-                                                        data-oid=".q0b:w6"
+                                                        data-oid="-j6vtju"
                                                     >
                                                         {client.name}
                                                     </h3>
                                                     <p
                                                         className="text-xs text-gray-500"
-                                                        data-oid="fwvo8u0"
+                                                        data-oid="vafn-m7"
                                                     >
                                                         {client.phone}
                                                     </p>
@@ -627,10 +639,10 @@ export default function ConsultantDashboard() {
                         )}
 
                         {activeTab === 'earnings' && (
-                            <div className="p-6" data-oid="eyq374o">
+                            <div className="p-6" data-oid="nj5:2jl">
                                 <h2
                                     className="text-lg font-bold text-right mb-4"
-                                    data-oid=":ujk_nr"
+                                    data-oid="xgwpwu7"
                                 >
                                     الأرباح والتقارير
                                 </h2>
@@ -638,23 +650,23 @@ export default function ConsultantDashboard() {
                                 {/* Earnings Summary */}
                                 <div
                                     className="bg-gradient-to-r from-green-500 to-blue-500 rounded-xl p-4 text-white mb-6"
-                                    data-oid="z0fzp5h"
+                                    data-oid="tcfj7xf"
                                 >
-                                    <div className="text-center" data-oid="va8agtn">
-                                        <div className="text-3xl font-bold mb-2" data-oid="uyenr7k">
+                                    <div className="text-center" data-oid="l1ysr08">
+                                        <div className="text-3xl font-bold mb-2" data-oid="sdc4ee6">
                                             12,450 ريال
                                         </div>
-                                        <div className="text-sm opacity-90" data-oid="w._3.w:">
+                                        <div className="text-sm opacity-90" data-oid="e9b5y81">
                                             إجمالي الأرباح هذا الشهر
                                         </div>
                                         <div
                                             className="flex justify-center items-center gap-2 mt-2"
-                                            data-oid="t:7p7ce"
+                                            data-oid="z9ffedh"
                                         >
-                                            <span className="text-xs" data-oid="d:0_0f_">
+                                            <span className="text-xs" data-oid="0:6cvmk">
                                                 +15% من الشهر الماضي
                                             </span>
-                                            <span className="text-green-200" data-oid="lhy74v_">
+                                            <span className="text-green-200" data-oid="mb0997v">
                                                 📈
                                             </span>
                                         </div>
@@ -662,14 +674,14 @@ export default function ConsultantDashboard() {
                                 </div>
 
                                 {/* Monthly Breakdown */}
-                                <div className="mb-6" data-oid="9qsbg6v">
+                                <div className="mb-6" data-oid="s22g4su">
                                     <h3
                                         className="font-bold text-gray-800 mb-3 text-right"
-                                        data-oid=":5itxxo"
+                                        data-oid="zgo6oa:"
                                     >
                                         تفصيل الأرباح الشهرية
                                     </h3>
-                                    <div className="space-y-3" data-oid="fer1n7p">
+                                    <div className="space-y-3" data-oid="6eny5os">
                                         {[
                                             {
                                                 month: 'ديسمبر 2024',
@@ -693,36 +705,36 @@ export default function ConsultantDashboard() {
                                             <div
                                                 key={index}
                                                 className="bg-white rounded-xl p-4 shadow-sm border border-gray-100"
-                                                data-oid="zvsmfbs"
+                                                data-oid="rlxi9bi"
                                             >
                                                 <div
                                                     className="flex items-center justify-between"
-                                                    data-oid="u8p9.et"
+                                                    data-oid="5fuleat"
                                                 >
-                                                    <div className="text-left" data-oid="2phbwu.">
+                                                    <div className="text-left" data-oid="u.o43f:">
                                                         <div
                                                             className="text-lg font-bold text-green-600"
-                                                            data-oid="rb1lx97"
+                                                            data-oid=".zmztmf"
                                                         >
                                                             {month.amount} ريال
                                                         </div>
                                                         <div
                                                             className="text-sm text-gray-500"
-                                                            data-oid="7dxeiqy"
+                                                            data-oid="fka42w2"
                                                         >
                                                             {month.consultations} استشارة
                                                         </div>
                                                         <div
                                                             className="text-xs text-green-600"
-                                                            data-oid="ba37m1g"
+                                                            data-oid="r1.iuzs"
                                                         >
                                                             {month.growth}
                                                         </div>
                                                     </div>
-                                                    <div className="text-right" data-oid="a8988-t">
+                                                    <div className="text-right" data-oid="_l9kj4m">
                                                         <h3
                                                             className="font-bold text-gray-800"
-                                                            data-oid="t17mo9c"
+                                                            data-oid="4guxxub"
                                                         >
                                                             {month.month}
                                                         </h3>
@@ -734,49 +746,49 @@ export default function ConsultantDashboard() {
                                 </div>
 
                                 {/* Payment Methods */}
-                                <div className="mb-6" data-oid="by9s5be">
+                                <div className="mb-6" data-oid="zoz75zp">
                                     <h3
                                         className="font-bold text-gray-800 mb-3 text-right"
-                                        data-oid="1-agbss"
+                                        data-oid="tib2nzp"
                                     >
                                         طرق استلام الأرباح
                                     </h3>
-                                    <div className="space-y-3" data-oid="n79sdwy">
+                                    <div className="space-y-3" data-oid="9rm2s.x">
                                         <div
                                             className="bg-white rounded-xl p-4 shadow-sm border border-gray-100"
-                                            data-oid="y4izx77"
+                                            data-oid="-u243j-"
                                         >
                                             <div
                                                 className="flex items-center justify-between"
-                                                data-oid="5pom.lx"
+                                                data-oid="e052xum"
                                             >
                                                 <button
                                                     className="text-blue-600 text-sm"
-                                                    data-oid="lwe2e:b"
+                                                    data-oid="pgiz0z5"
                                                 >
                                                     تعديل
                                                 </button>
                                                 <div
                                                     className="flex items-center gap-3"
-                                                    data-oid="u-jj_lo"
+                                                    data-oid="elia2e3"
                                                 >
-                                                    <div className="text-right" data-oid="isxino4">
+                                                    <div className="text-right" data-oid="d_u6g9.">
                                                         <h3
                                                             className="font-bold text-gray-800"
-                                                            data-oid="6jjhufx"
+                                                            data-oid="as5j.xy"
                                                         >
                                                             البنك الأهلي
                                                         </h3>
                                                         <p
                                                             className="text-sm text-gray-500"
-                                                            data-oid="dvyn_s."
+                                                            data-oid="1tr_k0a"
                                                         >
                                                             **** **** **** 1234
                                                         </p>
                                                     </div>
                                                     <div
                                                         className="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center"
-                                                        data-oid="ylzur3o"
+                                                        data-oid="h0x15ad"
                                                     >
                                                         🏦
                                                     </div>
@@ -790,8 +802,8 @@ export default function ConsultantDashboard() {
                     </div>
 
                     {/* Bottom Navigation */}
-                    <div className="border-t border-gray-200 bg-white" data-oid="5ng5uj6">
-                        <div className="flex justify-around py-2" data-oid="xfyx9p7">
+                    <div className="border-t border-gray-200 bg-white" data-oid="a5i592:">
+                        <div className="flex justify-around py-2" data-oid="evmevyp">
                             {[
                                 { id: 'dashboard', icon: '📊', label: 'الرئيسية' },
                                 { id: 'appointments', icon: '📅', label: 'المواعيد' },
@@ -806,12 +818,12 @@ export default function ConsultantDashboard() {
                                             ? 'text-green-600 bg-green-50'
                                             : 'text-gray-500'
                                     }`}
-                                    data-oid="c:3tyso"
+                                    data-oid="m_zs6h5"
                                 >
-                                    <span className="text-lg mb-1" data-oid=":rq6p1v">
+                                    <span className="text-lg mb-1" data-oid="xmvy9ea">
                                         {tab.icon}
                                     </span>
-                                    <span className="text-xs font-medium" data-oid="3jd2015">
+                                    <span className="text-xs font-medium" data-oid="rs3:.po">
                                         {tab.label}
                                     </span>
                                 </button>

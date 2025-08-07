@@ -60,34 +60,34 @@ export default function ConsultantAvailability() {
     return (
         <div
             className="min-h-screen bg-gray-50 flex justify-center items-center p-4"
-            data-oid="6skmsjt"
+            data-oid="23aga82"
         >
             <div
                 className="w-80 h-[680px] bg-black rounded-[3rem] p-2 shadow-2xl"
-                data-oid="uq4v3vb"
+                data-oid="the.e5-"
             >
                 <div
                     className="w-full h-full bg-white rounded-[2.5rem] overflow-hidden flex flex-col"
-                    data-oid="..csnka"
+                    data-oid="gd:d2fs"
                 >
                     {/* Status Bar */}
                     <div
                         className="flex justify-between items-center px-6 py-2 text-sm font-medium"
-                        data-oid="x40m585"
+                        data-oid="8jzw-nv"
                     >
-                        <span data-oid="4i.i:o.">9:41</span>
-                        <div className="flex gap-1" data-oid="_5k7a8s">
+                        <span data-oid="-5j5h7c">9:41</span>
+                        <div className="flex gap-1" data-oid="mbhuqx7">
                             <div
                                 className="w-4 h-2 bg-green-500 rounded-sm"
-                                data-oid="h3gtvsv"
+                                data-oid="86q_am0"
                             ></div>
                             <div
                                 className="w-4 h-2 bg-gray-300 rounded-sm"
-                                data-oid="kh8_b_q"
+                                data-oid="ilpjjdv"
                             ></div>
                             <div
                                 className="w-4 h-2 bg-gray-300 rounded-sm"
-                                data-oid="oyy9x79"
+                                data-oid="z0bbsv1"
                             ></div>
                         </div>
                     </div>
@@ -95,63 +95,63 @@ export default function ConsultantAvailability() {
                     {/* Header */}
                     <div
                         className="px-6 py-4 bg-gradient-to-r from-green-600 to-blue-600 text-white"
-                        data-oid="o0cuipx"
+                        data-oid="kgz6-:g"
                     >
-                        <div className="flex items-center justify-between mb-2" data-oid="quu7vgi">
+                        <div className="flex items-center justify-between mb-2" data-oid="i6nro8u">
                             <button
                                 onClick={() => window.history.back()}
                                 className="text-white"
-                                data-oid="5mwi2c1"
+                                data-oid="-9cju-q"
                             >
                                 <svg
                                     className="w-6 h-6"
                                     fill="none"
                                     stroke="currentColor"
                                     viewBox="0 0 24 24"
-                                    data-oid="o0erkui"
+                                    data-oid="aaammma"
                                 >
                                     <path
                                         strokeLinecap="round"
                                         strokeLinejoin="round"
                                         strokeWidth={2}
                                         d="M15 19l-7-7 7-7"
-                                        data-oid="8zwfqc4"
+                                        data-oid="z8n9b1-"
                                     />
                                 </svg>
                             </button>
-                            <h1 className="text-xl font-bold" data-oid="q8sw0ct">
+                            <h1 className="text-xl font-bold" data-oid="wqqcw85">
                                 إدارة الأوقات المتاحة
                             </h1>
-                            <button className="text-white" data-oid="jnkdupi">
+                            <button className="text-white" data-oid="3w:tnmd">
                                 <svg
                                     className="w-6 h-6"
                                     fill="none"
                                     stroke="currentColor"
                                     viewBox="0 0 24 24"
-                                    data-oid="0-ax7fl"
+                                    data-oid="cjtjb3j"
                                 >
                                     <path
                                         strokeLinecap="round"
                                         strokeLinejoin="round"
                                         strokeWidth={2}
                                         d="M12 6v6m0 0v6m0-6h6m-6 0H6"
-                                        data-oid="id1_.i8"
+                                        data-oid=":yi.e1t"
                                     />
                                 </svg>
                             </button>
                         </div>
-                        <p className="text-center text-green-100 text-sm" data-oid=".6so22t">
+                        <p className="text-center text-green-100 text-sm" data-oid="erdjo:-">
                             حدد أوقاتك المتاحة للاستشارات
                         </p>
                     </div>
 
                     {/* Main Content */}
-                    <div className="flex-1 overflow-y-auto p-6" data-oid="a66cxgg">
+                    <div className="flex-1 overflow-y-auto p-6" data-oid="8n6cnpp">
                         {/* Calendar */}
-                        <div className="mb-6" data-oid="stqd.29">
+                        <div className="mb-6" data-oid="uvh:p5h">
                             <div
                                 className="flex items-center justify-between mb-4"
-                                data-oid="-wxuge1"
+                                data-oid="dk6ack8"
                             >
                                 <button
                                     onClick={() => {
@@ -160,25 +160,25 @@ export default function ConsultantAvailability() {
                                         setSelectedDate(newDate);
                                     }}
                                     className="p-2 hover:bg-gray-100 rounded-lg"
-                                    data-oid="fkoeksz"
+                                    data-oid="fre.gg-"
                                 >
                                     <svg
                                         className="w-5 h-5"
                                         fill="none"
                                         stroke="currentColor"
                                         viewBox="0 0 24 24"
-                                        data-oid=".:jsi::"
+                                        data-oid="f2bzyev"
                                     >
                                         <path
                                             strokeLinecap="round"
                                             strokeLinejoin="round"
                                             strokeWidth={2}
                                             d="M15 19l-7-7 7-7"
-                                            data-oid="jb3knx1"
+                                            data-oid="k37hd0r"
                                         />
                                     </svg>
                                 </button>
-                                <h2 className="text-lg font-bold" data-oid="h_l79ax">
+                                <h2 className="text-lg font-bold" data-oid="w_usp8t">
                                     {selectedDate.toLocaleDateString('ar-SA', {
                                         year: 'numeric',
                                         month: 'long',
@@ -191,33 +191,33 @@ export default function ConsultantAvailability() {
                                         setSelectedDate(newDate);
                                     }}
                                     className="p-2 hover:bg-gray-100 rounded-lg"
-                                    data-oid=":6isq4n"
+                                    data-oid="p5ta7u."
                                 >
                                     <svg
                                         className="w-5 h-5"
                                         fill="none"
                                         stroke="currentColor"
                                         viewBox="0 0 24 24"
-                                        data-oid="j-uxct."
+                                        data-oid="jrrttj."
                                     >
                                         <path
                                             strokeLinecap="round"
                                             strokeLinejoin="round"
                                             strokeWidth={2}
                                             d="M9 5l7 7-7 7"
-                                            data-oid="8tlb8dj"
+                                            data-oid="_g1dn_m"
                                         />
                                     </svg>
                                 </button>
                             </div>
 
                             {/* Days of week header */}
-                            <div className="grid grid-cols-7 gap-1 mb-2" data-oid="bop3lta">
+                            <div className="grid grid-cols-7 gap-1 mb-2" data-oid="lzh:o.-">
                                 {['أح', 'إث', 'ث', 'أر', 'خ', 'ج', 'س'].map((day, index) => (
                                     <div
                                         key={index}
                                         className="text-center text-xs font-medium text-gray-500 p-2"
-                                        data-oid=".-e6w3u"
+                                        data-oid="0qk4swc"
                                     >
                                         {day}
                                     </div>
@@ -225,7 +225,7 @@ export default function ConsultantAvailability() {
                             </div>
 
                             {/* Calendar grid */}
-                            <div className="grid grid-cols-7 gap-1" data-oid="sfq:jgf">
+                            <div className="grid grid-cols-7 gap-1" data-oid="syndw4e">
                                 {getDaysInMonth(selectedDate).map((day, index) => (
                                     <button
                                         key={index}
@@ -239,7 +239,7 @@ export default function ConsultantAvailability() {
                                                     ? 'bg-blue-100 text-blue-600'
                                                     : 'hover:bg-gray-100'
                                         }`}
-                                        data-oid="p-opkev"
+                                        data-oid="zyyss9g"
                                     >
                                         {day?.getDate()}
                                     </button>
@@ -248,30 +248,30 @@ export default function ConsultantAvailability() {
                         </div>
 
                         {/* Selected Date */}
-                        <div className="mb-4" data-oid="m73wdd7">
-                            <h3 className="text-lg font-bold text-right mb-2" data-oid="jh:skq7">
+                        <div className="mb-4" data-oid="b8l5s7k">
+                            <h3 className="text-lg font-bold text-right mb-2" data-oid="l0:o490">
                                 {formatDate(selectedDate)}
                             </h3>
                         </div>
 
                         {/* Time Slots */}
-                        <div className="mb-6" data-oid="y..aenb">
+                        <div className="mb-6" data-oid=":.h2oyb">
                             <div
                                 className="flex items-center justify-between mb-3"
-                                data-oid="ynzwmky"
+                                data-oid="ti33eb2"
                             >
                                 <button
                                     className="text-blue-600 text-sm font-medium"
-                                    data-oid="4i-fsih"
+                                    data-oid=".q8u6kw"
                                 >
                                     تطبيق على الأسبوع
                                 </button>
-                                <h3 className="font-bold text-gray-800" data-oid="avzdwf-">
+                                <h3 className="font-bold text-gray-800" data-oid="_568z-w">
                                     الأوقات المتاحة
                                 </h3>
                             </div>
 
-                            <div className="grid grid-cols-2 gap-3" data-oid="7bgl1pa">
+                            <div className="grid grid-cols-2 gap-3" data-oid="xux:giz">
                                 {timeSlots.map((slot, index) => (
                                     <button
                                         key={index}
@@ -284,22 +284,22 @@ export default function ConsultantAvailability() {
                                                   ? 'bg-green-100 text-green-600 border-2 border-green-200'
                                                   : 'bg-gray-100 text-gray-500 border-2 border-gray-200'
                                         }`}
-                                        data-oid="tcj-nz3"
+                                        data-oid="j-zsf19"
                                     >
                                         <div
                                             className="flex items-center justify-center gap-2"
-                                            data-oid="1.wz4gl"
+                                            data-oid="a8cskt2"
                                         >
-                                            <span data-oid="qse-v89">{slot.time}</span>
-                                            {slot.booked && <span data-oid="h4icp8w">🔒</span>}
+                                            <span data-oid="vzhp:pw">{slot.time}</span>
+                                            {slot.booked && <span data-oid="n3_bsj9">🔒</span>}
                                             {!slot.booked && slot.available && (
-                                                <span data-oid="n-sl4qe">✅</span>
+                                                <span data-oid="mfcuzmv">✅</span>
                                             )}
                                             {!slot.booked && !slot.available && (
-                                                <span data-oid="uzggyvg">❌</span>
+                                                <span data-oid=".6fkdmu">❌</span>
                                             )}
                                         </div>
-                                        <div className="text-xs mt-1" data-oid="i00ijr.">
+                                        <div className="text-xs mt-1" data-oid="020f2d1">
                                             {slot.booked
                                                 ? 'محجوز'
                                                 : slot.available
@@ -312,84 +312,84 @@ export default function ConsultantAvailability() {
                         </div>
 
                         {/* Quick Actions */}
-                        <div className="space-y-3" data-oid="5msbuna">
+                        <div className="space-y-3" data-oid="--f9-c9">
                             <button
                                 className="w-full bg-green-600 text-white py-3 rounded-xl font-medium"
-                                data-oid="swa20l9"
+                                data-oid="gt8ccoh"
                             >
                                 تطبيق الأوقات على كل الأسبوع
                             </button>
                             <button
                                 className="w-full bg-blue-600 text-white py-3 rounded-xl font-medium"
-                                data-oid="gw_1jz."
+                                data-oid="rn:h1ho"
                             >
                                 نسخ من يوم آخر
                             </button>
                             <button
                                 className="w-full bg-gray-100 text-gray-600 py-3 rounded-xl font-medium"
-                                data-oid="66mkdr0"
+                                data-oid="co6j.gl"
                             >
                                 مسح جميع الأوقات
                             </button>
                         </div>
 
                         {/* Legend */}
-                        <div className="mt-6 bg-gray-50 rounded-xl p-4" data-oid="469s5_w">
+                        <div className="mt-6 bg-gray-50 rounded-xl p-4" data-oid="qpk62nn">
                             <h4
                                 className="font-bold text-gray-800 mb-3 text-right"
-                                data-oid=":h-risp"
+                                data-oid="cpq8mfx"
                             >
                                 دليل الألوان
                             </h4>
-                            <div className="space-y-2 text-sm" data-oid=".jyw7d1">
+                            <div className="space-y-2 text-sm" data-oid="5f:cw_s">
                                 <div
                                     className="flex items-center justify-between"
-                                    data-oid="t7wr.hk"
+                                    data-oid="u4t8xur"
                                 >
-                                    <div className="flex items-center gap-2" data-oid="xz-ldnz">
+                                    <div className="flex items-center gap-2" data-oid="cevwh1a">
                                         <div
                                             className="w-4 h-4 bg-green-100 border-2 border-green-200 rounded"
-                                            data-oid="e.gex7_"
+                                            data-oid="0zk227f"
                                         ></div>
-                                        <span data-oid="_a3yqkp">متاح للحجز</span>
+                                        <span data-oid="ff3y9ez">متاح للحجز</span>
                                     </div>
-                                    <span data-oid="76xe:wc">✅</span>
+                                    <span data-oid=".dugyap">✅</span>
                                 </div>
                                 <div
                                     className="flex items-center justify-between"
-                                    data-oid="8psn:p2"
+                                    data-oid="q:jqtq1"
                                 >
-                                    <div className="flex items-center gap-2" data-oid="t7ia-wj">
+                                    <div className="flex items-center gap-2" data-oid="bez7i0c">
                                         <div
                                             className="w-4 h-4 bg-red-100 rounded"
-                                            data-oid="x:0ncuz"
+                                            data-oid="dp2v9x6"
                                         ></div>
-                                        <span data-oid="12t88:x">محجوز بالفعل</span>
+                                        <span data-oid="7_.kfh9">محجوز بالفعل</span>
                                     </div>
-                                    <span data-oid="kqptssf">🔒</span>
+                                    <span data-oid="pbeqk2q">🔒</span>
                                 </div>
                                 <div
                                     className="flex items-center justify-between"
-                                    data-oid="ejq2j.z"
+                                    data-oid="entc.l_"
                                 >
-                                    <div className="flex items-center gap-2" data-oid="vuftsr-">
+                                    <div className="flex items-center gap-2" data-oid="72j-vcl">
                                         <div
                                             className="w-4 h-4 bg-gray-100 border-2 border-gray-200 rounded"
-                                            data-oid="zuka68f"
+                                            data-oid="._nvdic"
                                         ></div>
-                                        <span data-oid="qkxiusn">غير متاح</span>
+                                        <span data-oid="hhthen6">غير متاح</span>
                                     </div>
-                                    <span data-oid="whi0cr-">❌</span>
+                                    <span data-oid="ztj6uc4">❌</span>
                                 </div>
                             </div>
                         </div>
                     </div>
 
                     {/* Bottom Save Button */}
-                    <div className="p-6 border-t border-gray-200" data-oid="w89iu76">
+                    <div className="p-6 border-t border-gray-200" data-oid="hl3mun8">
                         <button
                             className="w-full bg-gradient-to-r from-green-600 to-blue-600 text-white py-3 rounded-xl font-medium"
-                            data-oid="x.:e0.0"
+                            data-oid="x80avm8"
                         >
                             حفظ التغييرات
                         </button>
