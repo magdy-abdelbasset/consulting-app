@@ -84,7 +84,7 @@ export default function Page() {
 
                             {/* Consultant App Option */}
                             <div
-                                onClick={() => (window.location.href = '/consultant-dashboard')}
+                                onClick={() => (window.location.href = '/consultant')}
                                 className="bg-gradient-to-r from-green-500 to-green-600 rounded-2xl p-6 text-white cursor-pointer hover:from-green-600 hover:to-green-700 transition-all transform hover:scale-105 shadow-lg"
                                 data-oid="b8m.130"
                             >
@@ -109,6 +109,36 @@ export default function Page() {
                                 </div>
                             </div>
 
+                            {/* Admin Dashboard Option */}
+                            <div
+                                onClick={() => (window.location.href = '/admin')}
+                                className="bg-gradient-to-r from-red-500 to-red-600 rounded-2xl p-6 text-white cursor-pointer hover:from-red-600 hover:to-red-700 transition-all transform hover:scale-105 shadow-lg"
+                                data-oid="admin-option"
+                            >
+                                <div className="text-center" data-oid="admin-content">
+                                    <div className="text-4xl mb-4" data-oid="admin-icon">
+                                        👑
+                                    </div>
+                                    <h2 className="text-xl font-bold mb-2" data-oid="admin-title">
+                                        لوحة الإدارة
+                                    </h2>
+                                    <p
+                                        className="text-red-100 text-sm mb-4"
+                                        data-oid="admin-description"
+                                    >
+                                        للمدراء والمالكين لإدارة والتحكم في كافة تفاصيل المنصة
+                                    </p>
+                                    <div
+                                        className="flex items-center justify-center gap-4 text-sm"
+                                        data-oid="admin-features"
+                                    >
+                                        <span data-oid="admin-users">• إدارة المستخدمين</span>
+                                        <span data-oid="admin-reports">• التقارير</span>
+                                        <span data-oid="admin-settings">• الإعدادات</span>
+                                    </div>
+                                </div>
+                            </div>
+
                             {/* Features Comparison */}
                             <div
                                 className="bg-white rounded-2xl p-6 shadow-sm border border-gray-100"
@@ -120,7 +150,7 @@ export default function Page() {
                                 >
                                     مقارنة المميزات
                                 </h3>
-                                <div className="grid grid-cols-2 gap-4 text-sm" data-oid="bi_oa2o">
+                                <div className="grid grid-cols-3 gap-3 text-sm" data-oid="bi_oa2o">
                                     <div className="text-center" data-oid="u3:4weq">
                                         <h4
                                             className="font-bold text-blue-600 mb-2"
@@ -149,6 +179,24 @@ export default function Page() {
                                             <li data-oid="xyjag:i">• متابعة العملاء</li>
                                             <li data-oid="moey-pw">• تقارير الأرباح</li>
                                             <li data-oid="480:xp6">• إعداد الأوقات</li>
+                                        </ul>
+                                    </div>
+                                    <div className="text-center" data-oid="admin-features-section">
+                                        <h4
+                                            className="font-bold text-red-600 mb-2"
+                                            data-oid="admin-features-title"
+                                        >
+                                            الإدارة
+                                        </h4>
+                                        <ul
+                                            className="space-y-1 text-gray-600"
+                                            data-oid="admin-features-list"
+                                        >
+                                            <li data-oid="admin-feature-1">• إدارة المستخدمين</li>
+                                            <li data-oid="admin-feature-2">• إدارة المستشارين</li>
+                                            <li data-oid="admin-feature-3">• التقارير المالية</li>
+                                            <li data-oid="admin-feature-4">• إعدادات النظام</li>
+                                            <li data-oid="admin-feature-5">• مراقبة الأنشطة</li>
                                         </ul>
                                     </div>
                                 </div>
