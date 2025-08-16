@@ -102,103 +102,68 @@ export default function ConsultantClients() {
     };
 
     return (
-        <div
-            className="min-h-screen bg-gray-50 flex justify-center items-center p-4"
-            data-oid="aint64u"
-        >
-            <div
-                className="w-80 h-[680px] bg-black rounded-[3rem] p-2 shadow-2xl"
-                data-oid="hkb98_p"
-            >
-                <div
-                    className="w-full h-full bg-white rounded-[2.5rem] overflow-hidden flex flex-col"
-                    data-oid="k4s1fxk"
-                >
+        <div className="min-h-screen bg-gray-50 flex justify-center items-center p-4">
+            <div className="w-80 h-[680px] bg-black rounded-[3rem] p-2 shadow-2xl">
+                <div className="w-full h-full bg-white rounded-[2.5rem] overflow-hidden flex flex-col">
                     {/* Status Bar */}
-                    <div
-                        className="flex justify-between items-center px-6 py-2 text-sm font-medium"
-                        data-oid="axsg2kl"
-                    >
-                        <span data-oid="nk7ksfe">9:41</span>
-                        <div className="flex gap-1" data-oid="ubp79ul">
-                            <div
-                                className="w-4 h-2 bg-green-500 rounded-sm"
-                                data-oid="b4js1l:"
-                            ></div>
-                            <div
-                                className="w-4 h-2 bg-gray-300 rounded-sm"
-                                data-oid="xd-vi28"
-                            ></div>
-                            <div
-                                className="w-4 h-2 bg-gray-300 rounded-sm"
-                                data-oid="6w4r9iq"
-                            ></div>
+                    <div className="flex justify-between items-center px-6 py-2 text-sm font-medium">
+                        <span>9:41</span>
+                        <div className="flex gap-1">
+                            <div className="w-4 h-2 bg-green-500 rounded-sm"></div>
+                            <div className="w-4 h-2 bg-gray-300 rounded-sm"></div>
+                            <div className="w-4 h-2 bg-gray-300 rounded-sm"></div>
                         </div>
                     </div>
 
                     {/* Header */}
-                    <div
-                        className="px-6 py-4 bg-gradient-to-r from-green-600 to-blue-600 text-white"
-                        data-oid="fjtm--c"
-                    >
-                        <div className="flex items-center justify-between mb-2" data-oid="lidbwsc">
-                            <button
-                                onClick={() => window.history.back()}
-                                className="text-white"
-                                data-oid="bl_i287"
-                            >
+                    <div className="px-6 py-4 bg-gradient-to-r from-green-600 to-blue-600 text-white">
+                        <div className="flex items-center justify-between mb-2">
+                            <button onClick={() => window.history.back()} className="text-white">
                                 <svg
                                     className="w-6 h-6"
                                     fill="none"
                                     stroke="currentColor"
                                     viewBox="0 0 24 24"
-                                    data-oid="qvhhdw6"
                                 >
                                     <path
                                         strokeLinecap="round"
                                         strokeLinejoin="round"
                                         strokeWidth={2}
                                         d="M15 19l-7-7 7-7"
-                                        data-oid="trendtx"
                                     />
                                 </svg>
                             </button>
-                            <h1 className="text-xl font-bold" data-oid="l44-fr9">
-                                إدارة العملاء
-                            </h1>
-                            <button className="text-white" data-oid="6qg7ysh">
+                            <h1 className="text-xl font-bold">إدارة العملاء</h1>
+                            <button className="text-white">
                                 <svg
                                     className="w-6 h-6"
                                     fill="none"
                                     stroke="currentColor"
                                     viewBox="0 0 24 24"
-                                    data-oid="9j65hr_"
                                 >
                                     <path
                                         strokeLinecap="round"
                                         strokeLinejoin="round"
                                         strokeWidth={2}
                                         d="M12 6v6m0 0v6m0-6h6m-6 0H6"
-                                        data-oid="bxpiznr"
                                     />
                                 </svg>
                             </button>
                         </div>
-                        <p className="text-center text-green-100 text-sm" data-oid="8lwg73i">
+                        <p className="text-center text-green-100 text-sm">
                             تابع وأدر عملائك بسهولة
                         </p>
                     </div>
 
                     {/* Search Bar */}
-                    <div className="p-4" data-oid="be:ne:t">
-                        <div className="relative" data-oid="-u84pzo">
+                    <div className="p-4">
+                        <div className="relative">
                             <input
                                 type="text"
                                 value={searchTerm}
                                 onChange={(e) => setSearchTerm(e.target.value)}
                                 placeholder="البحث عن عميل..."
                                 className="w-full p-3 pr-10 border border-gray-200 rounded-xl bg-gray-50 text-right"
-                                data-oid="mgp_i74"
                             />
 
                             <svg
@@ -206,22 +171,20 @@ export default function ConsultantClients() {
                                 fill="none"
                                 stroke="currentColor"
                                 viewBox="0 0 24 24"
-                                data-oid="lf3mn28"
                             >
                                 <path
                                     strokeLinecap="round"
                                     strokeLinejoin="round"
                                     strokeWidth={2}
                                     d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
-                                    data-oid="rurdf2w"
                                 />
                             </svg>
                         </div>
                     </div>
 
                     {/* Filter Tabs */}
-                    <div className="px-4 mb-4" data-oid="4cnkg0n">
-                        <div className="flex gap-2 overflow-x-auto" data-oid="hkd2f.i">
+                    <div className="px-4 mb-4">
+                        <div className="flex gap-2 overflow-x-auto">
                             {[
                                 { id: 'all', label: 'الكل', count: clients.length },
                                 {
@@ -248,7 +211,6 @@ export default function ConsultantClients() {
                                             ? 'bg-blue-600 text-white'
                                             : 'bg-gray-100 text-gray-600'
                                     }`}
-                                    data-oid="8aqqmw_"
                                 >
                                     {tab.label} ({tab.count})
                                 </button>
@@ -257,111 +219,61 @@ export default function ConsultantClients() {
                     </div>
 
                     {/* Clients List */}
-                    <div className="flex-1 overflow-y-auto px-4" data-oid="kp30cjf">
-                        <div className="space-y-3" data-oid="9:9fjnk">
+                    <div className="flex-1 overflow-y-auto px-4">
+                        <div className="space-y-3">
                             {filteredClients.map((client) => (
                                 <div
                                     key={client.id}
                                     className="bg-white rounded-xl p-4 shadow-sm border border-gray-100"
-                                    data-oid="uwlz0k-"
                                 >
-                                    <div
-                                        className="flex items-start justify-between mb-3"
-                                        data-oid="q5bn9h:"
-                                    >
-                                        <div className="flex items-center gap-2" data-oid=".rbq44w">
+                                    <div className="flex items-start justify-between mb-3">
+                                        <div className="flex items-center gap-2">
                                             <span
                                                 className={`px-2 py-1 rounded-full text-xs font-medium ${getStatusColor(client.status)}`}
-                                                data-oid="z11qxzk"
                                             >
                                                 {getStatusText(client.status)}
                                             </span>
-                                            <div
-                                                className="flex items-center gap-1"
-                                                data-oid="c4jw_1q"
-                                            >
+                                            <div className="flex items-center gap-1">
                                                 {[...Array(client.rating)].map((_, i) => (
                                                     <span
                                                         key={i}
                                                         className="text-yellow-400 text-xs"
-                                                        data-oid=":.4ua:9"
                                                     >
                                                         ⭐
                                                     </span>
                                                 ))}
                                             </div>
                                         </div>
-                                        <div className="text-right" data-oid="7kw3m3-">
-                                            <div
-                                                className="w-10 h-10 bg-gradient-to-br from-blue-400 to-purple-500 rounded-full flex items-center justify-center text-white font-bold text-sm mb-2"
-                                                data-oid="qfzy8e9"
-                                            >
+                                        <div className="text-right">
+                                            <div className="w-10 h-10 bg-gradient-to-br from-blue-400 to-purple-500 rounded-full flex items-center justify-center text-white font-bold text-sm mb-2">
                                                 {client.name.charAt(0)}
                                             </div>
                                         </div>
                                     </div>
 
-                                    <div className="text-right mb-3" data-oid="vmgq8wy">
-                                        <h3
-                                            className="font-bold text-gray-800 text-sm"
-                                            data-oid="8nkokem"
-                                        >
+                                    <div className="text-right mb-3">
+                                        <h3 className="font-bold text-gray-800 text-sm">
                                             {client.name}
                                         </h3>
-                                        <p className="text-xs text-gray-500" data-oid="zcg4lme">
-                                            {client.phone}
-                                        </p>
-                                        <p className="text-xs text-gray-500" data-oid="8vvxay0">
-                                            {client.email}
-                                        </p>
+                                        <p className="text-xs text-gray-500">{client.phone}</p>
+                                        <p className="text-xs text-gray-500">{client.email}</p>
                                     </div>
 
-                                    <div
-                                        className="grid grid-cols-3 gap-2 mb-3 text-center"
-                                        data-oid="bb1fnyk"
-                                    >
-                                        <div
-                                            className="bg-blue-50 rounded-lg p-2"
-                                            data-oid="8q7ioc_"
-                                        >
-                                            <div
-                                                className="text-sm font-bold text-blue-600"
-                                                data-oid="uiuf:l:"
-                                            >
+                                    <div className="grid grid-cols-3 gap-2 mb-3 text-center">
+                                        <div className="bg-blue-50 rounded-lg p-2">
+                                            <div className="text-sm font-bold text-blue-600">
                                                 {client.consultations}
                                             </div>
-                                            <div
-                                                className="text-xs text-blue-500"
-                                                data-oid="9lmsmay"
-                                            >
-                                                استشارة
-                                            </div>
+                                            <div className="text-xs text-blue-500">استشارة</div>
                                         </div>
-                                        <div
-                                            className="bg-green-50 rounded-lg p-2"
-                                            data-oid="om.v0-x"
-                                        >
-                                            <div
-                                                className="text-sm font-bold text-green-600"
-                                                data-oid="4fmfkbj"
-                                            >
+                                        <div className="bg-green-50 rounded-lg p-2">
+                                            <div className="text-sm font-bold text-green-600">
                                                 {client.totalSpent}
                                             </div>
-                                            <div
-                                                className="text-xs text-green-500"
-                                                data-oid="_223tn-"
-                                            >
-                                                ريال
-                                            </div>
+                                            <div className="text-xs text-green-500">ريال</div>
                                         </div>
-                                        <div
-                                            className="bg-purple-50 rounded-lg p-2"
-                                            data-oid="xldqwr5"
-                                        >
-                                            <div
-                                                className="text-sm font-bold text-purple-600"
-                                                data-oid="1cd49ks"
-                                            >
+                                        <div className="bg-purple-50 rounded-lg p-2">
+                                            <div className="text-sm font-bold text-purple-600">
                                                 {new Date(
                                                     client.lastConsultation,
                                                 ).toLocaleDateString('ar-SA', {
@@ -369,46 +281,26 @@ export default function ConsultantClients() {
                                                     day: 'numeric',
                                                 })}
                                             </div>
-                                            <div
-                                                className="text-xs text-purple-500"
-                                                data-oid="sm3a8xe"
-                                            >
-                                                آخر زيارة
-                                            </div>
+                                            <div className="text-xs text-purple-500">آخر زيارة</div>
                                         </div>
                                     </div>
 
                                     {client.notes && (
-                                        <div
-                                            className="bg-gray-50 rounded-lg p-2 mb-3"
-                                            data-oid="_.0hiws"
-                                        >
-                                            <p
-                                                className="text-xs text-gray-600 text-right"
-                                                data-oid="y6b3mrf"
-                                            >
+                                        <div className="bg-gray-50 rounded-lg p-2 mb-3">
+                                            <p className="text-xs text-gray-600 text-right">
                                                 {client.notes}
                                             </p>
                                         </div>
                                     )}
 
-                                    <div className="flex gap-2" data-oid="3.x9nl.">
-                                        <button
-                                            className="flex-1 bg-blue-600 text-white py-2 rounded-lg text-xs font-medium"
-                                            data-oid="pbo0fd."
-                                        >
+                                    <div className="flex gap-2">
+                                        <button className="flex-1 bg-blue-600 text-white py-2 rounded-lg text-xs font-medium">
                                             💬 محادثة
                                         </button>
-                                        <button
-                                            className="flex-1 bg-green-600 text-white py-2 rounded-lg text-xs font-medium"
-                                            data-oid="l..w7ct"
-                                        >
+                                        <button className="flex-1 bg-green-600 text-white py-2 rounded-lg text-xs font-medium">
                                             📞 اتصال
                                         </button>
-                                        <button
-                                            className="flex-1 bg-purple-600 text-white py-2 rounded-lg text-xs font-medium"
-                                            data-oid="azs9wf2"
-                                        >
+                                        <button className="flex-1 bg-purple-600 text-white py-2 rounded-lg text-xs font-medium">
                                             📋 تفاصيل
                                         </button>
                                     </div>
@@ -417,17 +309,12 @@ export default function ConsultantClients() {
                         </div>
 
                         {filteredClients.length === 0 && (
-                            <div className="text-center py-8" data-oid="4jsjjsk">
-                                <div className="text-4xl mb-4" data-oid="gyi5p2g">
-                                    👥
-                                </div>
-                                <h3
-                                    className="text-lg font-bold text-gray-800 mb-2"
-                                    data-oid="bm3ewuz"
-                                >
+                            <div className="text-center py-8">
+                                <div className="text-4xl mb-4">👥</div>
+                                <h3 className="text-lg font-bold text-gray-800 mb-2">
                                     لا توجد نتائج
                                 </h3>
-                                <p className="text-sm text-gray-500" data-oid="2diwv-j">
+                                <p className="text-sm text-gray-500">
                                     لم يتم العثور على عملاء مطابقين للبحث
                                 </p>
                             </div>
@@ -435,40 +322,28 @@ export default function ConsultantClients() {
                     </div>
 
                     {/* Bottom Stats */}
-                    <div className="p-4 border-t border-gray-200 bg-white" data-oid="8t30khn">
-                        <div className="grid grid-cols-3 gap-4 text-center" data-oid="7lncrg-">
-                            <div data-oid="d6tbt0m">
-                                <div className="text-lg font-bold text-blue-600" data-oid="8_iiiww">
+                    <div className="p-4 border-t border-gray-200 bg-white">
+                        <div className="grid grid-cols-3 gap-4 text-center">
+                            <div>
+                                <div className="text-lg font-bold text-blue-600">
                                     {clients.length}
                                 </div>
-                                <div className="text-xs text-gray-500" data-oid="vai5ao:">
-                                    إجمالي العملاء
-                                </div>
+                                <div className="text-xs text-gray-500">إجمالي العملاء</div>
                             </div>
-                            <div data-oid="ps6dflg">
-                                <div
-                                    className="text-lg font-bold text-green-600"
-                                    data-oid="3w:k7a4"
-                                >
+                            <div>
+                                <div className="text-lg font-bold text-green-600">
                                     {clients.reduce((sum, client) => sum + client.totalSpent, 0)}
                                 </div>
-                                <div className="text-xs text-gray-500" data-oid="nxcja1c">
-                                    إجمالي الأرباح
-                                </div>
+                                <div className="text-xs text-gray-500">إجمالي الأرباح</div>
                             </div>
-                            <div data-oid="sw82toe">
-                                <div
-                                    className="text-lg font-bold text-purple-600"
-                                    data-oid="dbcvox_"
-                                >
+                            <div>
+                                <div className="text-lg font-bold text-purple-600">
                                     {(
                                         clients.reduce((sum, client) => sum + client.rating, 0) /
                                         clients.length
                                     ).toFixed(1)}
                                 </div>
-                                <div className="text-xs text-gray-500" data-oid="ud43zvv">
-                                    متوسط التقييم
-                                </div>
+                                <div className="text-xs text-gray-500">متوسط التقييم</div>
                             </div>
                         </div>
                     </div>

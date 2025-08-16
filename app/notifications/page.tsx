@@ -279,89 +279,51 @@ export default function NotificationsPage() {
     const groupedNotifications = groupNotificationsByDate(filteredNotifications);
 
     return (
-        <div
-            className="min-h-screen bg-gray-50 flex justify-center items-center p-4"
-            data-oid="8801rgy"
-        >
+        <div className="min-h-screen bg-gray-50 flex justify-center items-center p-4">
             {/* Mobile Phone Frame */}
-            <div
-                className="w-80 h-[680px] bg-black rounded-[3rem] p-2 shadow-2xl"
-                data-oid="e2vtw63"
-            >
-                <div
-                    className="w-full h-full bg-white rounded-[2.5rem] overflow-hidden flex flex-col"
-                    data-oid="usdi0bo"
-                >
+            <div className="w-80 h-[680px] bg-black rounded-[3rem] p-2 shadow-2xl">
+                <div className="w-full h-full bg-white rounded-[2.5rem] overflow-hidden flex flex-col">
                     {/* Status Bar */}
-                    <div
-                        className="flex justify-between items-center px-6 py-2 text-sm font-medium"
-                        data-oid="a4h3hn5"
-                    >
-                        <span data-oid=":97tvln">9:41</span>
-                        <div className="flex gap-1" data-oid="tg2dd:j">
-                            <div
-                                className="w-4 h-2 bg-green-500 rounded-sm"
-                                data-oid="kwmyv4p"
-                            ></div>
-                            <div
-                                className="w-4 h-2 bg-gray-300 rounded-sm"
-                                data-oid="1e2rxcb"
-                            ></div>
-                            <div
-                                className="w-4 h-2 bg-gray-300 rounded-sm"
-                                data-oid="zu2md4l"
-                            ></div>
+                    <div className="flex justify-between items-center px-6 py-2 text-sm font-medium">
+                        <span>9:41</span>
+                        <div className="flex gap-1">
+                            <div className="w-4 h-2 bg-green-500 rounded-sm"></div>
+                            <div className="w-4 h-2 bg-gray-300 rounded-sm"></div>
+                            <div className="w-4 h-2 bg-gray-300 rounded-sm"></div>
                         </div>
                     </div>
 
                     {/* Header */}
-                    <div
-                        className="px-6 py-4 bg-gradient-to-r from-blue-600 to-purple-600 text-white"
-                        data-oid=":26t02n"
-                    >
-                        <div className="flex items-center justify-between" data-oid="1fz1rkh">
-                            <button
-                                onClick={() => window.history.back()}
-                                className="text-white"
-                                data-oid="8l4in9k"
-                            >
+                    <div className="px-6 py-4 bg-gradient-to-r from-blue-600 to-purple-600 text-white">
+                        <div className="flex items-center justify-between">
+                            <button onClick={() => window.history.back()} className="text-white">
                                 <svg
                                     className="w-6 h-6"
                                     fill="none"
                                     stroke="currentColor"
                                     viewBox="0 0 24 24"
-                                    data-oid="v0ftntc"
                                 >
                                     <path
                                         strokeLinecap="round"
                                         strokeLinejoin="round"
                                         strokeWidth={2}
                                         d="M15 19l-7-7 7-7"
-                                        data-oid="0wvb8x1"
                                     />
                                 </svg>
                             </button>
-                            <h1 className="text-xl font-bold" data-oid="kjtp33d">
-                                الإشعارات
-                            </h1>
-                            <button
-                                onClick={() => setShowSettings(true)}
-                                className="text-white"
-                                data-oid="zsu74v."
-                            >
+                            <h1 className="text-xl font-bold">الإشعارات</h1>
+                            <button onClick={() => setShowSettings(true)} className="text-white">
                                 <svg
                                     className="w-6 h-6"
                                     fill="none"
                                     stroke="currentColor"
                                     viewBox="0 0 24 24"
-                                    data-oid="k7qq2vq"
                                 >
                                     <path
                                         strokeLinecap="round"
                                         strokeLinejoin="round"
                                         strokeWidth={2}
                                         d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"
-                                        data-oid="on:f35r"
                                     />
 
                                     <path
@@ -369,21 +331,18 @@ export default function NotificationsPage() {
                                         strokeLinejoin="round"
                                         strokeWidth={2}
                                         d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"
-                                        data-oid="l_041s:"
                                     />
                                 </svg>
                             </button>
                         </div>
-                        <div className="flex items-center justify-between mt-2" data-oid="0she0oe">
-                            <div className="flex gap-4 text-blue-100 text-xs" data-oid="nzsa4wk">
-                                <span data-oid="9htgjok">المجموع: {notificationList.length}</span>
+                        <div className="flex items-center justify-between mt-2">
+                            <div className="flex gap-4 text-blue-100 text-xs">
+                                <span>المجموع: {notificationList.length}</span>
                                 {highPriorityCount > 0 && (
-                                    <span className="text-red-200" data-oid="lw_odx5">
-                                        عاجل: {highPriorityCount}
-                                    </span>
+                                    <span className="text-red-200">عاجل: {highPriorityCount}</span>
                                 )}
                             </div>
-                            <p className="text-blue-100 text-sm" data-oid="qpi5xis">
+                            <p className="text-blue-100 text-sm">
                                 {unreadCount > 0
                                     ? `${unreadCount} غير مقروء`
                                     : 'جميع الإشعارات مقروءة'}
@@ -392,14 +351,13 @@ export default function NotificationsPage() {
                     </div>
 
                     {/* Action Bar */}
-                    <div className="bg-white border-b border-gray-200 px-4 py-2" data-oid="sav2aei">
-                        <div className="flex items-center justify-between" data-oid="gq.13xf">
-                            <div className="flex gap-2" data-oid="hz0o4sq">
+                    <div className="bg-white border-b border-gray-200 px-4 py-2">
+                        <div className="flex items-center justify-between">
+                            <div className="flex gap-2">
                                 <button
                                     onClick={markAllAsRead}
                                     disabled={unreadCount === 0}
                                     className="text-xs bg-blue-100 text-blue-700 px-3 py-1 rounded-full disabled:opacity-50"
-                                    data-oid="xmy9sa6"
                                 >
                                     قراءة الكل
                                 </button>
@@ -407,22 +365,16 @@ export default function NotificationsPage() {
                                     onClick={clearAllNotifications}
                                     disabled={notificationList.length === 0}
                                     className="text-xs bg-red-100 text-red-700 px-3 py-1 rounded-full disabled:opacity-50"
-                                    data-oid="6zebfs9"
                                 >
                                     حذف الكل
                                 </button>
                             </div>
-                            <div className="text-xs text-gray-500" data-oid="9nvg5.k">
-                                آخر تحديث: الآن
-                            </div>
+                            <div className="text-xs text-gray-500">آخر تحديث: الآن</div>
                         </div>
                     </div>
 
                     {/* Filter Tabs */}
-                    <div
-                        className="flex overflow-x-auto bg-white border-b border-gray-200 px-2"
-                        data-oid="sgd8.cm"
-                    >
+                    <div className="flex overflow-x-auto bg-white border-b border-gray-200 px-2">
                         {[
                             {
                                 key: 'all',
@@ -465,15 +417,13 @@ export default function NotificationsPage() {
                                         ? 'text-blue-600 border-blue-600'
                                         : 'text-gray-500 border-transparent'
                                 }`}
-                                data-oid="u363n.e"
                             >
-                                <span data-oid=":ttzy1u">{tab.icon}</span>
-                                <span data-oid="8wnctoz">{tab.label}</span>
+                                <span>{tab.icon}</span>
+                                <span>{tab.label}</span>
                                 <span
                                     className={`text-xs px-1 rounded-full ${
                                         tab.count > 0 ? 'bg-gray-200' : 'text-gray-400'
                                     }`}
-                                    data-oid="i9x_yn6"
                                 >
                                     {tab.count}
                                 </span>
@@ -482,19 +432,16 @@ export default function NotificationsPage() {
                     </div>
 
                     {/* Notifications List */}
-                    <div className="flex-1 overflow-y-auto" data-oid="9j4r2_5">
+                    <div className="flex-1 overflow-y-auto">
                         {filteredNotifications.length === 0 ? (
-                            <div
-                                className="flex flex-col items-center justify-center h-full text-gray-500 p-8"
-                                data-oid="yo3b3jw"
-                            >
-                                <div className="text-6xl mb-4" data-oid="_nw0v1g">
+                            <div className="flex flex-col items-center justify-center h-full text-gray-500 p-8">
+                                <div className="text-6xl mb-4">
                                     {filter === 'unread' ? '✅' : '🔔'}
                                 </div>
-                                <h3 className="text-lg font-bold mb-2" data-oid="biwgf-3">
+                                <h3 className="text-lg font-bold mb-2">
                                     {filter === 'unread' ? 'رائع!' : 'لا توجد إشعارات'}
                                 </h3>
-                                <p className="text-center text-sm" data-oid="t9iyt3_">
+                                <p className="text-center text-sm">
                                     {filter === 'unread'
                                         ? 'جميع الإشعارات مقروءة'
                                         : 'ستظهر الإشعارات الجديدة هنا'}
@@ -502,34 +449,24 @@ export default function NotificationsPage() {
                                 <button
                                     onClick={() => setFilter('all')}
                                     className="mt-4 bg-blue-100 text-blue-600 px-4 py-2 rounded-lg text-sm"
-                                    data-oid="1m80.up"
                                 >
                                     عرض جميع الإشعارات
                                 </button>
                             </div>
                         ) : (
-                            <div data-oid="14p:m7-">
+                            <div>
                                 {Object.entries(groupedNotifications).map(
                                     ([dateGroup, notifications]) => (
-                                        <div key={dateGroup} data-oid="d9pg1qn">
+                                        <div key={dateGroup}>
                                             {/* Date Header */}
-                                            <div
-                                                className="sticky top-0 bg-gray-100 px-4 py-2 border-b border-gray-200"
-                                                data-oid="qov8m8e"
-                                            >
-                                                <h3
-                                                    className="text-sm font-bold text-gray-700 text-right"
-                                                    data-oid="vic4ol0"
-                                                >
+                                            <div className="sticky top-0 bg-gray-100 px-4 py-2 border-b border-gray-200">
+                                                <h3 className="text-sm font-bold text-gray-700 text-right">
                                                     {dateGroup} ({notifications.length})
                                                 </h3>
                                             </div>
 
                                             {/* Notifications for this date */}
-                                            <div
-                                                className="divide-y divide-gray-100"
-                                                data-oid="ib_5p1s"
-                                            >
+                                            <div className="divide-y divide-gray-100">
                                                 {notifications.map((notification) => (
                                                     <div
                                                         key={notification.id}
@@ -545,22 +482,12 @@ export default function NotificationsPage() {
                                                                     notification.actionUrl;
                                                             }
                                                         }}
-                                                        data-oid="2q5fkqg"
                                                     >
-                                                        <div
-                                                            className="flex items-start gap-3"
-                                                            data-oid="p_040dz"
-                                                        >
+                                                        <div className="flex items-start gap-3">
                                                             {/* Notification Icon/Avatar */}
-                                                            <div
-                                                                className="flex-shrink-0 relative"
-                                                                data-oid="mkfp.t:"
-                                                            >
+                                                            <div className="flex-shrink-0 relative">
                                                                 {notification.consultantAvatar ? (
-                                                                    <div
-                                                                        className="w-10 h-10 bg-gradient-to-br from-blue-400 to-purple-500 rounded-full flex items-center justify-center text-white font-bold text-sm"
-                                                                        data-oid=":_gp:91"
-                                                                    >
+                                                                    <div className="w-10 h-10 bg-gradient-to-br from-blue-400 to-purple-500 rounded-full flex items-center justify-center text-white font-bold text-sm">
                                                                         {
                                                                             notification.consultantAvatar
                                                                         }
@@ -568,7 +495,6 @@ export default function NotificationsPage() {
                                                                 ) : (
                                                                     <div
                                                                         className={`w-10 h-10 rounded-full flex items-center justify-center text-lg ${getTypeColor(notification.type)}`}
-                                                                        data-oid="4rgire0"
                                                                     >
                                                                         {getTypeIcon(
                                                                             notification.type,
@@ -577,30 +503,15 @@ export default function NotificationsPage() {
                                                                 )}
                                                                 {notification.priority ===
                                                                     'high' && (
-                                                                    <div
-                                                                        className="absolute -top-1 -right-1 w-3 h-3 bg-red-500 rounded-full"
-                                                                        data-oid="vhggcxp"
-                                                                    ></div>
+                                                                    <div className="absolute -top-1 -right-1 w-3 h-3 bg-red-500 rounded-full"></div>
                                                                 )}
                                                             </div>
 
                                                             {/* Notification Content */}
-                                                            <div
-                                                                className="flex-1 text-right"
-                                                                data-oid="pz8go4q"
-                                                            >
-                                                                <div
-                                                                    className="flex items-center justify-between mb-1"
-                                                                    data-oid="uw5qb7f"
-                                                                >
-                                                                    <div
-                                                                        className="flex items-center gap-2"
-                                                                        data-oid="i_len1n"
-                                                                    >
-                                                                        <span
-                                                                            className="text-xs text-gray-500"
-                                                                            data-oid="mzbjg14"
-                                                                        >
+                                                            <div className="flex-1 text-right">
+                                                                <div className="flex items-center justify-between mb-1">
+                                                                    <div className="flex items-center gap-2">
+                                                                        <span className="text-xs text-gray-500">
                                                                             {formatTime(
                                                                                 notification.timestamp,
                                                                             )}
@@ -608,7 +519,6 @@ export default function NotificationsPage() {
                                                                         {notification.category && (
                                                                             <span
                                                                                 className={`text-xs px-2 py-1 rounded-full ${getTypeColor(notification.type)}`}
-                                                                                data-oid="j8izcgc"
                                                                             >
                                                                                 {
                                                                                     notification.category
@@ -616,35 +526,20 @@ export default function NotificationsPage() {
                                                                             </span>
                                                                         )}
                                                                         {!notification.isRead && (
-                                                                            <div
-                                                                                className="w-2 h-2 bg-blue-600 rounded-full"
-                                                                                data-oid="ohn0p9x"
-                                                                            ></div>
+                                                                            <div className="w-2 h-2 bg-blue-600 rounded-full"></div>
                                                                         )}
                                                                     </div>
-                                                                    <h3
-                                                                        className="font-bold text-gray-800 text-sm"
-                                                                        data-oid="m387r.."
-                                                                    >
+                                                                    <h3 className="font-bold text-gray-800 text-sm">
                                                                         {notification.title}
                                                                     </h3>
                                                                 </div>
-                                                                <p
-                                                                    className="text-sm text-gray-600 leading-relaxed mb-2"
-                                                                    data-oid="b7zf0j9"
-                                                                >
+                                                                <p className="text-sm text-gray-600 leading-relaxed mb-2">
                                                                     {notification.message}
                                                                 </p>
 
                                                                 {/* Action Buttons */}
-                                                                <div
-                                                                    className="flex items-center justify-between"
-                                                                    data-oid="alq1arf"
-                                                                >
-                                                                    <div
-                                                                        className="flex gap-2"
-                                                                        data-oid="tlhf88i"
-                                                                    >
+                                                                <div className="flex items-center justify-between">
+                                                                    <div className="flex gap-2">
                                                                         {notification.hasAction && (
                                                                             <button
                                                                                 onClick={(e) => {
@@ -660,7 +555,6 @@ export default function NotificationsPage() {
                                                                                     }
                                                                                 }}
                                                                                 className="text-xs bg-blue-100 text-blue-600 px-3 py-1 rounded-full hover:bg-blue-200"
-                                                                                data-oid="mnl:f78"
                                                                             >
                                                                                 {notification.actionText ||
                                                                                     'عرض'}
@@ -674,16 +568,12 @@ export default function NotificationsPage() {
                                                                                 );
                                                                             }}
                                                                             className="text-xs text-gray-400 hover:text-red-500"
-                                                                            data-oid="9.rzdgf"
                                                                         >
                                                                             حذف
                                                                         </button>
                                                                     </div>
                                                                     {notification.consultantName && (
-                                                                        <p
-                                                                            className="text-xs text-blue-600"
-                                                                            data-oid=".7tlx-u"
-                                                                        >
+                                                                        <p className="text-xs text-blue-600">
                                                                             {
                                                                                 notification.consultantName
                                                                             }
@@ -704,50 +594,33 @@ export default function NotificationsPage() {
 
                     {/* Settings Modal */}
                     {showSettings && (
-                        <div
-                            className="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center p-4 z-50"
-                            data-oid="9l0u55:"
-                        >
-                            <div
-                                className="bg-white rounded-xl p-6 w-full max-w-sm max-h-[90%] overflow-y-auto"
-                                data-oid="6ae.p6e"
-                            >
-                                <div
-                                    className="flex items-center justify-between mb-4"
-                                    data-oid="3jyb4tq"
-                                >
+                        <div className="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center p-4 z-50">
+                            <div className="bg-white rounded-xl p-6 w-full max-w-sm max-h-[90%] overflow-y-auto">
+                                <div className="flex items-center justify-between mb-4">
                                     <button
                                         onClick={() => setShowSettings(false)}
                                         className="text-gray-500 hover:text-gray-700"
-                                        data-oid="fjhncn7"
                                     >
                                         <svg
                                             className="w-6 h-6"
                                             fill="none"
                                             stroke="currentColor"
                                             viewBox="0 0 24 24"
-                                            data-oid="y:vxe_j"
                                         >
                                             <path
                                                 strokeLinecap="round"
                                                 strokeLinejoin="round"
                                                 strokeWidth={2}
                                                 d="M6 18L18 6M6 6l12 12"
-                                                data-oid="b13fa05"
                                             />
                                         </svg>
                                     </button>
-                                    <h2 className="text-lg font-bold" data-oid="gswge88">
-                                        إعدادات الإشعارات
-                                    </h2>
+                                    <h2 className="text-lg font-bold">إعدادات الإشعارات</h2>
                                 </div>
 
-                                <div className="space-y-4" data-oid="tgq0r-a">
-                                    <div data-oid="za8is.3">
-                                        <h3
-                                            className="font-bold text-gray-800 mb-3 text-right"
-                                            data-oid="1sjg-6f"
-                                        >
+                                <div className="space-y-4">
+                                    <div>
+                                        <h3 className="font-bold text-gray-800 mb-3 text-right">
                                             أنواع الإشعارات
                                         </h3>
                                         {[
@@ -773,12 +646,8 @@ export default function NotificationsPage() {
                                             <div
                                                 key={option.key}
                                                 className="flex items-center justify-between py-2"
-                                                data-oid="qv19rxh"
                                             >
-                                                <label
-                                                    className="flex items-center gap-3 cursor-pointer"
-                                                    data-oid="cfmujt0"
-                                                >
+                                                <label className="flex items-center gap-3 cursor-pointer">
                                                     <input
                                                         type="checkbox"
                                                         checked={
@@ -793,25 +662,17 @@ export default function NotificationsPage() {
                                                             })
                                                         }
                                                         className="rounded"
-                                                        data-oid="qjf9-jw"
                                                     />
 
-                                                    <span className="text-sm" data-oid="k912bpv">
-                                                        {option.label}
-                                                    </span>
+                                                    <span className="text-sm">{option.label}</span>
                                                 </label>
-                                                <span className="text-lg" data-oid="uaabk6z">
-                                                    {option.icon}
-                                                </span>
+                                                <span className="text-lg">{option.icon}</span>
                                             </div>
                                         ))}
                                     </div>
 
-                                    <div className="border-t pt-4" data-oid=".2xeaam">
-                                        <h3
-                                            className="font-bold text-gray-800 mb-3 text-right"
-                                            data-oid="14rf-p4"
-                                        >
+                                    <div className="border-t pt-4">
+                                        <h3 className="font-bold text-gray-800 mb-3 text-right">
                                             طريقة التسليم
                                         </h3>
                                         {[
@@ -826,12 +687,8 @@ export default function NotificationsPage() {
                                             <div
                                                 key={option.key}
                                                 className="flex items-center justify-between py-2"
-                                                data-oid="6-llf3a"
                                             >
-                                                <label
-                                                    className="flex items-center gap-3 cursor-pointer"
-                                                    data-oid="r.egw9-"
-                                                >
+                                                <label className="flex items-center gap-3 cursor-pointer">
                                                     <input
                                                         type="checkbox"
                                                         checked={
@@ -846,28 +703,22 @@ export default function NotificationsPage() {
                                                             })
                                                         }
                                                         className="rounded"
-                                                        data-oid="0vstg10"
                                                     />
 
-                                                    <span className="text-sm" data-oid="o06f3-k">
-                                                        {option.label}
-                                                    </span>
+                                                    <span className="text-sm">{option.label}</span>
                                                 </label>
-                                                <span className="text-lg" data-oid="tb:sc7q">
-                                                    {option.icon}
-                                                </span>
+                                                <span className="text-lg">{option.icon}</span>
                                             </div>
                                         ))}
                                     </div>
 
-                                    <div className="pt-4" data-oid=":tm07s0">
+                                    <div className="pt-4">
                                         <button
                                             onClick={() => {
                                                 alert('تم حفظ الإعدادات بنجاح');
                                                 setShowSettings(false);
                                             }}
                                             className="w-full bg-gradient-to-r from-blue-600 to-purple-600 text-white py-3 rounded-xl font-bold"
-                                            data-oid="gntx.zb"
                                         >
                                             حفظ الإعدادات
                                         </button>

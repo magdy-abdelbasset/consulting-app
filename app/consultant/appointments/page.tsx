@@ -130,96 +130,62 @@ export default function ConsultantAppointments() {
     };
 
     return (
-        <div
-            className="min-h-screen bg-gray-50 flex justify-center items-center p-4"
-            data-oid="sq6j9ay"
-        >
-            <div
-                className="w-80 h-[680px] bg-black rounded-[3rem] p-2 shadow-2xl"
-                data-oid="iytxq08"
-            >
-                <div
-                    className="w-full h-full bg-white rounded-[2.5rem] overflow-hidden flex flex-col"
-                    data-oid="vcan.tp"
-                >
+        <div className="min-h-screen bg-gray-50 flex justify-center items-center p-4">
+            <div className="w-80 h-[680px] bg-black rounded-[3rem] p-2 shadow-2xl">
+                <div className="w-full h-full bg-white rounded-[2.5rem] overflow-hidden flex flex-col">
                     {/* Status Bar */}
-                    <div
-                        className="flex justify-between items-center px-6 py-2 text-sm font-medium"
-                        data-oid="smwqnn_"
-                    >
-                        <span data-oid="bo9.1-.">9:41</span>
-                        <div className="flex gap-1" data-oid="no7klmp">
-                            <div
-                                className="w-4 h-2 bg-green-500 rounded-sm"
-                                data-oid="d38ouwb"
-                            ></div>
-                            <div
-                                className="w-4 h-2 bg-gray-300 rounded-sm"
-                                data-oid="musfqzr"
-                            ></div>
-                            <div
-                                className="w-4 h-2 bg-gray-300 rounded-sm"
-                                data-oid="6g_tvpe"
-                            ></div>
+                    <div className="flex justify-between items-center px-6 py-2 text-sm font-medium">
+                        <span>9:41</span>
+                        <div className="flex gap-1">
+                            <div className="w-4 h-2 bg-green-500 rounded-sm"></div>
+                            <div className="w-4 h-2 bg-gray-300 rounded-sm"></div>
+                            <div className="w-4 h-2 bg-gray-300 rounded-sm"></div>
                         </div>
                     </div>
 
                     {/* Header */}
-                    <div
-                        className="px-6 py-4 bg-gradient-to-r from-green-600 to-blue-600 text-white"
-                        data-oid="rmfxgkb"
-                    >
-                        <div className="flex items-center justify-between mb-2" data-oid="6y7rawj">
-                            <button
-                                onClick={() => window.history.back()}
-                                className="text-white"
-                                data-oid=".yf2c4d"
-                            >
+                    <div className="px-6 py-4 bg-gradient-to-r from-green-600 to-blue-600 text-white">
+                        <div className="flex items-center justify-between mb-2">
+                            <button onClick={() => window.history.back()} className="text-white">
                                 <svg
                                     className="w-6 h-6"
                                     fill="none"
                                     stroke="currentColor"
                                     viewBox="0 0 24 24"
-                                    data-oid="7e88l_w"
                                 >
                                     <path
                                         strokeLinecap="round"
                                         strokeLinejoin="round"
                                         strokeWidth={2}
                                         d="M15 19l-7-7 7-7"
-                                        data-oid="0u6zj_0"
                                     />
                                 </svg>
                             </button>
-                            <h1 className="text-xl font-bold" data-oid="-v_3q91">
-                                إدارة المواعيد
-                            </h1>
-                            <button className="text-white" data-oid="jl46:fp">
+                            <h1 className="text-xl font-bold">إدارة المواعيد</h1>
+                            <button className="text-white">
                                 <svg
                                     className="w-6 h-6"
                                     fill="none"
                                     stroke="currentColor"
                                     viewBox="0 0 24 24"
-                                    data-oid="jfrsd:d"
                                 >
                                     <path
                                         strokeLinecap="round"
                                         strokeLinejoin="round"
                                         strokeWidth={2}
                                         d="M12 6v6m0 0v6m0-6h6m-6 0H6"
-                                        data-oid="o-lzw2v"
                                     />
                                 </svg>
                             </button>
                         </div>
-                        <p className="text-center text-green-100 text-sm" data-oid="89j4til">
+                        <p className="text-center text-green-100 text-sm">
                             تابع وأدر مواعيدك بسهولة
                         </p>
                     </div>
 
                     {/* Filter Tabs */}
-                    <div className="p-4" data-oid="a.y4mlg">
-                        <div className="flex gap-2 overflow-x-auto" data-oid="zdrjuk-">
+                    <div className="p-4">
+                        <div className="flex gap-2 overflow-x-auto">
                             {[
                                 { id: 'all', label: 'الكل', count: appointments.length },
                                 {
@@ -263,7 +229,6 @@ export default function ConsultantAppointments() {
                                             ? 'bg-blue-600 text-white'
                                             : 'bg-gray-100 text-gray-600'
                                     }`}
-                                    data-oid="5h9ce-n"
                                 >
                                     {tab.label} ({tab.count})
                                 </button>
@@ -272,164 +237,91 @@ export default function ConsultantAppointments() {
                     </div>
 
                     {/* Add New Appointment Button */}
-                    <div className="px-4 mb-4" data-oid="0f4:s31">
-                        <button
-                            className="w-full bg-gradient-to-r from-green-600 to-blue-600 text-white py-3 rounded-xl font-medium"
-                            data-oid="g1zvc_m"
-                        >
+                    <div className="px-4 mb-4">
+                        <button className="w-full bg-gradient-to-r from-green-600 to-blue-600 text-white py-3 rounded-xl font-medium">
                             + إضافة موعد جديد
                         </button>
                     </div>
 
                     {/* Appointments List */}
-                    <div className="flex-1 overflow-y-auto px-4" data-oid="zfx3i6e">
-                        <div className="space-y-3" data-oid="2._zp01">
+                    <div className="flex-1 overflow-y-auto px-4">
+                        <div className="space-y-3">
                             {filteredAppointments.map((appointment) => (
                                 <div
                                     key={appointment.id}
                                     className="bg-white rounded-xl p-4 shadow-sm border border-gray-100"
-                                    data-oid="oilyqo-"
                                 >
-                                    <div
-                                        className="flex items-center justify-between mb-3"
-                                        data-oid="10nhq9v"
-                                    >
-                                        <div className="flex items-center gap-2" data-oid="5ppfmv:">
+                                    <div className="flex items-center justify-between mb-3">
+                                        <div className="flex items-center gap-2">
                                             <span
                                                 className={`px-2 py-1 rounded-full text-xs font-medium ${getStatusColor(appointment.status)}`}
-                                                data-oid="7l5ie07"
                                             >
                                                 {getStatusText(appointment.status)}
                                             </span>
-                                            <span
-                                                className="text-sm text-gray-500"
-                                                data-oid="r4bpr:b"
-                                            >
+                                            <span className="text-sm text-gray-500">
                                                 {formatDate(appointment.date)} - {appointment.time}
                                             </span>
                                         </div>
-                                        <div className="text-right" data-oid="mzg810j">
-                                            <div
-                                                className="w-8 h-8 bg-gradient-to-br from-blue-400 to-purple-500 rounded-full flex items-center justify-center text-white font-bold text-xs"
-                                                data-oid=":j380wo"
-                                            >
+                                        <div className="text-right">
+                                            <div className="w-8 h-8 bg-gradient-to-br from-blue-400 to-purple-500 rounded-full flex items-center justify-center text-white font-bold text-xs">
                                                 {appointment.client.charAt(0)}
                                             </div>
                                         </div>
                                     </div>
 
-                                    <div className="text-right mb-3" data-oid="li6n5qg">
-                                        <h3
-                                            className="font-bold text-gray-800 text-sm"
-                                            data-oid="vr_r26-"
-                                        >
+                                    <div className="text-right mb-3">
+                                        <h3 className="font-bold text-gray-800 text-sm">
                                             {appointment.client}
                                         </h3>
-                                        <p className="text-xs text-gray-500" data-oid="2vj9h-:">
-                                            {appointment.type}
-                                        </p>
-                                        <p className="text-xs text-gray-500" data-oid="66n_lx:">
+                                        <p className="text-xs text-gray-500">{appointment.type}</p>
+                                        <p className="text-xs text-gray-500">
                                             {appointment.clientPhone}
                                         </p>
                                     </div>
 
-                                    <div
-                                        className="grid grid-cols-3 gap-2 mb-3 text-center"
-                                        data-oid="fxz_-50"
-                                    >
-                                        <div
-                                            className="bg-green-50 rounded-lg p-2"
-                                            data-oid="--73qem"
-                                        >
-                                            <div
-                                                className="text-sm font-bold text-green-600"
-                                                data-oid="_hzh.a6"
-                                            >
+                                    <div className="grid grid-cols-3 gap-2 mb-3 text-center">
+                                        <div className="bg-green-50 rounded-lg p-2">
+                                            <div className="text-sm font-bold text-green-600">
                                                 {appointment.price}
                                             </div>
-                                            <div
-                                                className="text-xs text-green-500"
-                                                data-oid="jz83_7e"
-                                            >
-                                                ريال
-                                            </div>
+                                            <div className="text-xs text-green-500">ريال</div>
                                         </div>
-                                        <div
-                                            className="bg-blue-50 rounded-lg p-2"
-                                            data-oid="b56z37n"
-                                        >
-                                            <div
-                                                className="text-sm font-bold text-blue-600"
-                                                data-oid="3.o0vm1"
-                                            >
+                                        <div className="bg-blue-50 rounded-lg p-2">
+                                            <div className="text-sm font-bold text-blue-600">
                                                 {appointment.duration}
                                             </div>
-                                            <div
-                                                className="text-xs text-blue-500"
-                                                data-oid="1u2mc.:"
-                                            >
-                                                دقيقة
-                                            </div>
+                                            <div className="text-xs text-blue-500">دقيقة</div>
                                         </div>
-                                        <div
-                                            className="bg-purple-50 rounded-lg p-2"
-                                            data-oid="6wwmw7g"
-                                        >
-                                            <div
-                                                className="text-sm font-bold text-purple-600"
-                                                data-oid=".oujl3t"
-                                            >
+                                        <div className="bg-purple-50 rounded-lg p-2">
+                                            <div className="text-sm font-bold text-purple-600">
                                                 {appointment.time}
                                             </div>
-                                            <div
-                                                className="text-xs text-purple-500"
-                                                data-oid="62jen21"
-                                            >
-                                                الوقت
-                                            </div>
+                                            <div className="text-xs text-purple-500">الوقت</div>
                                         </div>
                                     </div>
 
                                     {appointment.notes && (
-                                        <div
-                                            className="bg-gray-50 rounded-lg p-2 mb-3"
-                                            data-oid="69e:fc8"
-                                        >
-                                            <p
-                                                className="text-xs text-gray-600 text-right"
-                                                data-oid="pnvs-vy"
-                                            >
+                                        <div className="bg-gray-50 rounded-lg p-2 mb-3">
+                                            <p className="text-xs text-gray-600 text-right">
                                                 {appointment.notes}
                                             </p>
                                         </div>
                                     )}
 
-                                    <div className="flex gap-2" data-oid="0jxxucb">
+                                    <div className="flex gap-2">
                                         {appointment.status === 'pending' && (
-                                            <button
-                                                className="flex-1 bg-green-600 text-white py-2 rounded-lg text-xs font-medium"
-                                                data-oid="lwpd_qm"
-                                            >
+                                            <button className="flex-1 bg-green-600 text-white py-2 rounded-lg text-xs font-medium">
                                                 ✅ تأكيد
                                             </button>
                                         )}
-                                        <button
-                                            className="flex-1 bg-blue-600 text-white py-2 rounded-lg text-xs font-medium"
-                                            data-oid="0k-vvj8"
-                                        >
+                                        <button className="flex-1 bg-blue-600 text-white py-2 rounded-lg text-xs font-medium">
                                             💬 محادثة
                                         </button>
-                                        <button
-                                            className="flex-1 bg-gray-100 text-gray-600 py-2 rounded-lg text-xs font-medium"
-                                            data-oid=":1.ljhz"
-                                        >
+                                        <button className="flex-1 bg-gray-100 text-gray-600 py-2 rounded-lg text-xs font-medium">
                                             ✏️ تعديل
                                         </button>
                                         {appointment.status !== 'cancelled' && (
-                                            <button
-                                                className="flex-1 bg-red-100 text-red-600 py-2 rounded-lg text-xs font-medium"
-                                                data-oid="7qc49bt"
-                                            >
+                                            <button className="flex-1 bg-red-100 text-red-600 py-2 rounded-lg text-xs font-medium">
                                                 ❌ إلغاء
                                             </button>
                                         )}
@@ -439,17 +331,12 @@ export default function ConsultantAppointments() {
                         </div>
 
                         {filteredAppointments.length === 0 && (
-                            <div className="text-center py-8" data-oid=".k9aepg">
-                                <div className="text-4xl mb-4" data-oid="pyk8ljf">
-                                    📅
-                                </div>
-                                <h3
-                                    className="text-lg font-bold text-gray-800 mb-2"
-                                    data-oid="xpih7bd"
-                                >
+                            <div className="text-center py-8">
+                                <div className="text-4xl mb-4">📅</div>
+                                <h3 className="text-lg font-bold text-gray-800 mb-2">
                                     لا توجد مواعيد
                                 </h3>
-                                <p className="text-sm text-gray-500" data-oid="w344uc0">
+                                <p className="text-sm text-gray-500">
                                     لم يتم العثور على مواعيد مطابقة للفلتر المحدد
                                 </p>
                             </div>
@@ -457,48 +344,31 @@ export default function ConsultantAppointments() {
                     </div>
 
                     {/* Bottom Stats */}
-                    <div className="p-4 border-t border-gray-200 bg-white" data-oid="q_i1r9.">
-                        <div className="grid grid-cols-4 gap-2 text-center" data-oid="2f.evv_">
-                            <div data-oid="08-h4_9">
-                                <div className="text-sm font-bold text-blue-600" data-oid="26su1j6">
+                    <div className="p-4 border-t border-gray-200 bg-white">
+                        <div className="grid grid-cols-4 gap-2 text-center">
+                            <div>
+                                <div className="text-sm font-bold text-blue-600">
                                     {appointments.length}
                                 </div>
-                                <div className="text-xs text-gray-500" data-oid="y_snksc">
-                                    إجمالي
-                                </div>
+                                <div className="text-xs text-gray-500">إجمالي</div>
                             </div>
-                            <div data-oid="-ynd4lg">
-                                <div
-                                    className="text-sm font-bold text-green-600"
-                                    data-oid="g52mdwb"
-                                >
+                            <div>
+                                <div className="text-sm font-bold text-green-600">
                                     {appointments.filter((a) => a.status === 'confirmed').length}
                                 </div>
-                                <div className="text-xs text-gray-500" data-oid="td0c47h">
-                                    مؤكد
-                                </div>
+                                <div className="text-xs text-gray-500">مؤكد</div>
                             </div>
-                            <div data-oid="_7uu_h2">
-                                <div
-                                    className="text-sm font-bold text-yellow-600"
-                                    data-oid="qho_.xc"
-                                >
+                            <div>
+                                <div className="text-sm font-bold text-yellow-600">
                                     {appointments.filter((a) => a.status === 'pending').length}
                                 </div>
-                                <div className="text-xs text-gray-500" data-oid="gahfzlc">
-                                    انتظار
-                                </div>
+                                <div className="text-xs text-gray-500">انتظار</div>
                             </div>
-                            <div data-oid="9ozs_ko">
-                                <div
-                                    className="text-sm font-bold text-purple-600"
-                                    data-oid="iq4rzys"
-                                >
+                            <div>
+                                <div className="text-sm font-bold text-purple-600">
                                     {appointments.reduce((sum, a) => sum + a.price, 0)}
                                 </div>
-                                <div className="text-xs text-gray-500" data-oid="7tym7tn">
-                                    ريال
-                                </div>
+                                <div className="text-xs text-gray-500">ريال</div>
                             </div>
                         </div>
                     </div>

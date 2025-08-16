@@ -122,144 +122,79 @@ export default function PhoneCallPage() {
     };
 
     return (
-        <div
-            className="min-h-screen bg-gray-50 flex justify-center items-center p-4"
-            data-oid="hj--zqr"
-        >
+        <div className="min-h-screen bg-gray-50 flex justify-center items-center p-4">
             {/* Mobile Phone Frame */}
-            <div
-                className="w-80 h-[680px] bg-black rounded-[3rem] p-2 shadow-2xl"
-                data-oid="tu9b1.m"
-            >
-                <div
-                    className="w-full h-full bg-white rounded-[2.5rem] overflow-hidden flex flex-col"
-                    data-oid="wd47mfv"
-                >
+            <div className="w-80 h-[680px] bg-black rounded-[3rem] p-2 shadow-2xl">
+                <div className="w-full h-full bg-white rounded-[2.5rem] overflow-hidden flex flex-col">
                     {/* Status Bar */}
-                    <div
-                        className="flex justify-between items-center px-6 py-2 text-sm font-medium"
-                        data-oid="5ac.tcw"
-                    >
-                        <span data-oid="..9m16v">9:41</span>
-                        <div className="flex gap-1" data-oid="9ulehg1">
-                            <div
-                                className="w-4 h-2 bg-green-500 rounded-sm"
-                                data-oid="p.f7n_x"
-                            ></div>
-                            <div
-                                className="w-4 h-2 bg-gray-300 rounded-sm"
-                                data-oid="e78xiwz"
-                            ></div>
-                            <div
-                                className="w-4 h-2 bg-gray-300 rounded-sm"
-                                data-oid="t04xn3p"
-                            ></div>
+                    <div className="flex justify-between items-center px-6 py-2 text-sm font-medium">
+                        <span>9:41</span>
+                        <div className="flex gap-1">
+                            <div className="w-4 h-2 bg-green-500 rounded-sm"></div>
+                            <div className="w-4 h-2 bg-gray-300 rounded-sm"></div>
+                            <div className="w-4 h-2 bg-gray-300 rounded-sm"></div>
                         </div>
                     </div>
 
                     {/* Header */}
-                    <div
-                        className="px-6 py-4 bg-gradient-to-r from-blue-600 to-purple-600 text-white"
-                        data-oid="u3hnv9z"
-                    >
-                        <div className="flex items-center justify-between" data-oid="v30:qe4">
-                            <button
-                                onClick={() => window.history.back()}
-                                className="text-white"
-                                data-oid="8x.9aj9"
-                            >
+                    <div className="px-6 py-4 bg-gradient-to-r from-blue-600 to-purple-600 text-white">
+                        <div className="flex items-center justify-between">
+                            <button onClick={() => window.history.back()} className="text-white">
                                 <svg
                                     className="w-6 h-6"
                                     fill="none"
                                     stroke="currentColor"
                                     viewBox="0 0 24 24"
-                                    data-oid="l6ex:b9"
                                 >
                                     <path
                                         strokeLinecap="round"
                                         strokeLinejoin="round"
                                         strokeWidth={2}
                                         d="M15 19l-7-7 7-7"
-                                        data-oid="okxyw5b"
                                     />
                                 </svg>
                             </button>
-                            <h1 className="text-xl font-bold" data-oid="_3n74eh">
-                                مكالمة صوتية
-                            </h1>
-                            <div className="w-6" data-oid="33g14y0"></div>
+                            <h1 className="text-xl font-bold">مكالمة صوتية</h1>
+                            <div className="w-6"></div>
                         </div>
                     </div>
 
                     {/* Call Interface */}
-                    <div className="flex-1 flex flex-col" data-oid="2kviw2f">
+                    <div className="flex-1 flex flex-col">
                         {/* Consultant Info */}
-                        <div
-                            className="flex-1 flex flex-col items-center justify-center p-8"
-                            data-oid="xbeu913"
-                        >
-                            <div className="relative mb-6" data-oid="10vn_io">
-                                <div
-                                    className="w-32 h-32 bg-gradient-to-br from-blue-400 to-purple-500 rounded-full flex items-center justify-center text-white text-4xl font-bold shadow-lg"
-                                    data-oid="t0dvmf5"
-                                >
+                        <div className="flex-1 flex flex-col items-center justify-center p-8">
+                            <div className="relative mb-6">
+                                <div className="w-32 h-32 bg-gradient-to-br from-blue-400 to-purple-500 rounded-full flex items-center justify-center text-white text-4xl font-bold shadow-lg">
                                     {consultant.avatar}
                                 </div>
                                 {callState.status === 'connected' && (
-                                    <div className="absolute -top-2 -right-2" data-oid="nq6270u">
-                                        <div
-                                            className="w-6 h-6 bg-green-500 rounded-full flex items-center justify-center"
-                                            data-oid="j7wsd-b"
-                                        >
-                                            <div
-                                                className="w-3 h-3 bg-white rounded-full animate-pulse"
-                                                data-oid=":j44n4."
-                                            ></div>
+                                    <div className="absolute -top-2 -right-2">
+                                        <div className="w-6 h-6 bg-green-500 rounded-full flex items-center justify-center">
+                                            <div className="w-3 h-3 bg-white rounded-full animate-pulse"></div>
                                         </div>
                                     </div>
                                 )}
                                 {consultant.isOnline && callState.status === 'idle' && (
-                                    <div
-                                        className="absolute -bottom-2 -right-2 w-8 h-8 bg-green-500 rounded-full border-4 border-white"
-                                        data-oid="eh--03j"
-                                    ></div>
+                                    <div className="absolute -bottom-2 -right-2 w-8 h-8 bg-green-500 rounded-full border-4 border-white"></div>
                                 )}
                             </div>
 
-                            <h2
-                                className="text-2xl font-bold text-gray-800 mb-2 text-center"
-                                data-oid="68r271p"
-                            >
+                            <h2 className="text-2xl font-bold text-gray-800 mb-2 text-center">
                                 {consultant.name}
                             </h2>
-                            <p
-                                className="text-blue-600 font-medium mb-4 text-center"
-                                data-oid="12mgn:3"
-                            >
+                            <p className="text-blue-600 font-medium mb-4 text-center">
                                 {consultant.specialty}
                             </p>
 
-                            <div
-                                className={`text-lg font-medium mb-8 ${getStatusColor()}`}
-                                data-oid="uxwvl3i"
-                            >
+                            <div className={`text-lg font-medium mb-8 ${getStatusColor()}`}>
                                 {getStatusText()}
                             </div>
 
                             {/* Recording Indicator */}
                             {isRecording && callState.status === 'connected' && (
-                                <div
-                                    className="flex items-center gap-2 mb-4 bg-red-50 px-3 py-2 rounded-full"
-                                    data-oid="9y57oy-"
-                                >
-                                    <div
-                                        className="w-3 h-3 bg-red-500 rounded-full animate-pulse"
-                                        data-oid="o1b10bl"
-                                    ></div>
-                                    <span
-                                        className="text-red-600 text-sm font-medium"
-                                        data-oid="l29ykua"
-                                    >
+                                <div className="flex items-center gap-2 mb-4 bg-red-50 px-3 py-2 rounded-full">
+                                    <div className="w-3 h-3 bg-red-500 rounded-full animate-pulse"></div>
+                                    <span className="text-red-600 text-sm font-medium">
                                         جاري التسجيل
                                     </span>
                                 </div>
@@ -268,14 +203,8 @@ export default function PhoneCallPage() {
 
                         {/* Keypad (shown when keypad button is pressed during call) */}
                         {showKeypad && callState.status === 'connected' && (
-                            <div
-                                className="bg-gray-50 p-4 border-t border-gray-200"
-                                data-oid="niv-jqt"
-                            >
-                                <div
-                                    className="grid grid-cols-3 gap-4 max-w-xs mx-auto"
-                                    data-oid="rjpx_q1"
-                                >
+                            <div className="bg-gray-50 p-4 border-t border-gray-200">
+                                <div className="grid grid-cols-3 gap-4 max-w-xs mx-auto">
                                     {[
                                         '1',
                                         '2',
@@ -294,7 +223,6 @@ export default function PhoneCallPage() {
                                             key={key}
                                             onClick={() => handleKeypadPress(key)}
                                             className="w-12 h-12 bg-white rounded-full shadow-sm border border-gray-200 flex items-center justify-center font-bold text-gray-700 hover:bg-gray-50 active:bg-gray-100"
-                                            data-oid="w7s14e0"
                                         >
                                             {key}
                                         </button>
@@ -304,27 +232,24 @@ export default function PhoneCallPage() {
                         )}
 
                         {/* Call Controls */}
-                        <div className="p-6 bg-white border-t border-gray-200" data-oid="uxhn15f">
+                        <div className="p-6 bg-white border-t border-gray-200">
                             {callState.status === 'idle' && (
-                                <div className="flex justify-center" data-oid="p631jj5">
+                                <div className="flex justify-center">
                                     <button
                                         onClick={handleStartCall}
                                         className="w-16 h-16 bg-green-500 rounded-full flex items-center justify-center shadow-lg hover:bg-green-600 transition-colors"
-                                        data-oid="c3drs.5"
                                     >
                                         <svg
                                             className="w-8 h-8 text-white"
                                             fill="none"
                                             stroke="currentColor"
                                             viewBox="0 0 24 24"
-                                            data-oid="d4c.zo1"
                                         >
                                             <path
                                                 strokeLinecap="round"
                                                 strokeLinejoin="round"
                                                 strokeWidth={2}
                                                 d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"
-                                                data-oid="0ponxf0"
                                             />
                                         </svg>
                                     </button>
@@ -332,25 +257,22 @@ export default function PhoneCallPage() {
                             )}
 
                             {(callState.status === 'dialing' || callState.status === 'ringing') && (
-                                <div className="flex justify-center" data-oid="zc7io--">
+                                <div className="flex justify-center">
                                     <button
                                         onClick={handleEndCall}
                                         className="w-16 h-16 bg-red-500 rounded-full flex items-center justify-center shadow-lg hover:bg-red-600 transition-colors"
-                                        data-oid="_-3:7h1"
                                     >
                                         <svg
                                             className="w-8 h-8 text-white"
                                             fill="none"
                                             stroke="currentColor"
                                             viewBox="0 0 24 24"
-                                            data-oid="rzxme.x"
                                         >
                                             <path
                                                 strokeLinecap="round"
                                                 strokeLinejoin="round"
                                                 strokeWidth={2}
                                                 d="M16 8l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"
-                                                data-oid="tdrj0y."
                                             />
                                         </svg>
                                     </button>
@@ -358,9 +280,9 @@ export default function PhoneCallPage() {
                             )}
 
                             {callState.status === 'connected' && (
-                                <div className="space-y-4" data-oid="tug0rzs">
+                                <div className="space-y-4">
                                     {/* Primary Controls */}
-                                    <div className="flex justify-center gap-6" data-oid="74zyk.9">
+                                    <div className="flex justify-center gap-6">
                                         {/* Mute Button */}
                                         <button
                                             onClick={() => setIsMuted(!isMuted)}
@@ -369,14 +291,12 @@ export default function PhoneCallPage() {
                                                     ? 'bg-red-500 text-white'
                                                     : 'bg-gray-200 text-gray-700 hover:bg-gray-300'
                                             }`}
-                                            data-oid="2slcazq"
                                         >
                                             <svg
                                                 className="w-6 h-6"
                                                 fill="none"
                                                 stroke="currentColor"
                                                 viewBox="0 0 24 24"
-                                                data-oid="6f:919q"
                                             >
                                                 {isMuted ? (
                                                     <path
@@ -384,7 +304,6 @@ export default function PhoneCallPage() {
                                                         strokeLinejoin="round"
                                                         strokeWidth={2}
                                                         d="M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z M17 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2"
-                                                        data-oid="jvp7gxx"
                                                     />
                                                 ) : (
                                                     <path
@@ -392,7 +311,6 @@ export default function PhoneCallPage() {
                                                         strokeLinejoin="round"
                                                         strokeWidth={2}
                                                         d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z"
-                                                        data-oid="qk20owp"
                                                     />
                                                 )}
                                             </svg>
@@ -402,21 +320,18 @@ export default function PhoneCallPage() {
                                         <button
                                             onClick={handleEndCall}
                                             className="w-16 h-16 bg-red-500 rounded-full flex items-center justify-center shadow-lg hover:bg-red-600 transition-colors"
-                                            data-oid="stmi0mi"
                                         >
                                             <svg
                                                 className="w-8 h-8 text-white"
                                                 fill="none"
                                                 stroke="currentColor"
                                                 viewBox="0 0 24 24"
-                                                data-oid="mra9ltc"
                                             >
                                                 <path
                                                     strokeLinecap="round"
                                                     strokeLinejoin="round"
                                                     strokeWidth={2}
                                                     d="M16 8l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"
-                                                    data-oid="xbuiw21"
                                                 />
                                             </svg>
                                         </button>
@@ -429,28 +344,25 @@ export default function PhoneCallPage() {
                                                     ? 'bg-blue-500 text-white'
                                                     : 'bg-gray-200 text-gray-700 hover:bg-gray-300'
                                             }`}
-                                            data-oid="9:horb7"
                                         >
                                             <svg
                                                 className="w-6 h-6"
                                                 fill="none"
                                                 stroke="currentColor"
                                                 viewBox="0 0 24 24"
-                                                data-oid="mqj:r8l"
                                             >
                                                 <path
                                                     strokeLinecap="round"
                                                     strokeLinejoin="round"
                                                     strokeWidth={2}
                                                     d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z"
-                                                    data-oid="g-dpikl"
                                                 />
                                             </svg>
                                         </button>
                                     </div>
 
                                     {/* Secondary Controls */}
-                                    <div className="flex justify-center gap-6" data-oid="6qiw3g0">
+                                    <div className="flex justify-center gap-6">
                                         {/* Keypad Button */}
                                         <button
                                             onClick={() => setShowKeypad(!showKeypad)}
@@ -459,21 +371,18 @@ export default function PhoneCallPage() {
                                                     ? 'bg-blue-500 text-white'
                                                     : 'bg-gray-200 text-gray-700 hover:bg-gray-300'
                                             }`}
-                                            data-oid="swjm734"
                                         >
                                             <svg
                                                 className="w-6 h-6"
                                                 fill="none"
                                                 stroke="currentColor"
                                                 viewBox="0 0 24 24"
-                                                data-oid="9q79.80"
                                             >
                                                 <path
                                                     strokeLinecap="round"
                                                     strokeLinejoin="round"
                                                     strokeWidth={2}
                                                     d="M7 20l4-16m2 16l4-16M6 9h14M4 15h14"
-                                                    data-oid="e30l3s6"
                                                 />
                                             </svg>
                                         </button>
@@ -486,21 +395,18 @@ export default function PhoneCallPage() {
                                                     ? 'bg-red-500 text-white'
                                                     : 'bg-gray-200 text-gray-700 hover:bg-gray-300'
                                             }`}
-                                            data-oid="k3jdili"
                                         >
                                             <svg
                                                 className="w-6 h-6"
                                                 fill="none"
                                                 stroke="currentColor"
                                                 viewBox="0 0 24 24"
-                                                data-oid="dd:eip9"
                                             >
                                                 <path
                                                     strokeLinecap="round"
                                                     strokeLinejoin="round"
                                                     strokeWidth={2}
                                                     d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z"
-                                                    data-oid="lijddlj"
                                                 />
                                             </svg>
                                         </button>
@@ -509,21 +415,18 @@ export default function PhoneCallPage() {
                                         <button
                                             onClick={() => {}}
                                             className="w-12 h-12 bg-gray-200 text-gray-700 rounded-full flex items-center justify-center shadow-lg hover:bg-gray-300 transition-colors"
-                                            data-oid="04-hlxp"
                                         >
                                             <svg
                                                 className="w-6 h-6"
                                                 fill="none"
                                                 stroke="currentColor"
                                                 viewBox="0 0 24 24"
-                                                data-oid="ekk.uh1"
                                             >
                                                 <path
                                                     strokeLinecap="round"
                                                     strokeLinejoin="round"
                                                     strokeWidth={2}
                                                     d="M12 6v6m0 0v6m0-6h6m-6 0H6"
-                                                    data-oid="as-ezxa"
                                                 />
                                             </svg>
                                         </button>
@@ -532,30 +435,25 @@ export default function PhoneCallPage() {
                             )}
 
                             {callState.status === 'ended' && (
-                                <div className="text-center" data-oid="ellgq9j">
-                                    <div className="mb-4" data-oid="26hi262">
-                                        <div
-                                            className="text-lg font-medium text-gray-800 mb-2"
-                                            data-oid="3yjh8-u"
-                                        >
+                                <div className="text-center">
+                                    <div className="mb-4">
+                                        <div className="text-lg font-medium text-gray-800 mb-2">
                                             انتهت المكالمة
                                         </div>
-                                        <div className="text-sm text-gray-600" data-oid="-buog_g">
+                                        <div className="text-sm text-gray-600">
                                             مدة المكالمة: {formatDuration(callState.duration)}
                                         </div>
                                     </div>
-                                    <div className="flex justify-center gap-4" data-oid="1bcj8uy">
+                                    <div className="flex justify-center gap-4">
                                         <button
                                             onClick={handleStartCall}
                                             className="bg-green-500 text-white px-6 py-2 rounded-full font-medium hover:bg-green-600 transition-colors"
-                                            data-oid="x.av-_v"
                                         >
                                             إعادة الاتصال
                                         </button>
                                         <button
                                             onClick={() => window.history.back()}
                                             className="bg-gray-200 text-gray-700 px-6 py-2 rounded-full font-medium hover:bg-gray-300 transition-colors"
-                                            data-oid="r-79oe0"
                                         >
                                             إغلاق
                                         </button>

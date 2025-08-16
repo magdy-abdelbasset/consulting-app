@@ -266,187 +266,109 @@ export default function ConsultationHistoryPage() {
 
     const renderStars = (rating: number) => {
         return Array.from({ length: 5 }, (_, i) => (
-            <span
-                key={i}
-                className={i < rating ? 'text-yellow-500' : 'text-gray-300'}
-                data-oid="75mf-ub"
-            >
+            <span key={i} className={i < rating ? 'text-yellow-500' : 'text-gray-300'}>
                 ⭐
             </span>
         ));
     };
 
     return (
-        <div
-            className="min-h-screen bg-gray-50 flex justify-center items-center p-4"
-            data-oid="e9bgfy1"
-        >
+        <div className="min-h-screen bg-gray-50 flex justify-center items-center p-4">
             {/* Mobile Phone Frame */}
-            <div
-                className="w-80 h-[680px] bg-black rounded-[3rem] p-2 shadow-2xl"
-                data-oid="yul5ws6"
-            >
-                <div
-                    className="w-full h-full bg-white rounded-[2.5rem] overflow-hidden flex flex-col"
-                    data-oid="noe.vo4"
-                >
+            <div className="w-80 h-[680px] bg-black rounded-[3rem] p-2 shadow-2xl">
+                <div className="w-full h-full bg-white rounded-[2.5rem] overflow-hidden flex flex-col">
                     {/* Status Bar */}
-                    <div
-                        className="flex justify-between items-center px-6 py-2 text-sm font-medium"
-                        data-oid="f.rb96c"
-                    >
-                        <span data-oid="uzpue85">9:41</span>
-                        <div className="flex gap-1" data-oid=".92i7kv">
-                            <div
-                                className="w-4 h-2 bg-green-500 rounded-sm"
-                                data-oid="lk29ylu"
-                            ></div>
-                            <div
-                                className="w-4 h-2 bg-green-500 rounded-sm"
-                                data-oid=".jkkbez"
-                            ></div>
-                            <div
-                                className="w-4 h-2 bg-gray-300 rounded-sm"
-                                data-oid="aoqa:78"
-                            ></div>
+                    <div className="flex justify-between items-center px-6 py-2 text-sm font-medium">
+                        <span>9:41</span>
+                        <div className="flex gap-1">
+                            <div className="w-4 h-2 bg-green-500 rounded-sm"></div>
+                            <div className="w-4 h-2 bg-green-500 rounded-sm"></div>
+                            <div className="w-4 h-2 bg-gray-300 rounded-sm"></div>
                         </div>
                     </div>
 
                     {/* Header */}
-                    <div
-                        className="px-6 py-4 bg-gradient-to-r from-purple-600 to-indigo-600 text-white"
-                        data-oid="m6iwhy1"
-                    >
-                        <div className="flex items-center justify-between" data-oid="pb217-x">
-                            <button
-                                onClick={() => window.history.back()}
-                                className="text-white"
-                                data-oid=":.jsa:9"
-                            >
+                    <div className="px-6 py-4 bg-gradient-to-r from-purple-600 to-indigo-600 text-white">
+                        <div className="flex items-center justify-between">
+                            <button onClick={() => window.history.back()} className="text-white">
                                 <svg
                                     className="w-6 h-6"
                                     fill="none"
                                     stroke="currentColor"
                                     viewBox="0 0 24 24"
-                                    data-oid="wv0j_54"
                                 >
                                     <path
                                         strokeLinecap="round"
                                         strokeLinejoin="round"
                                         strokeWidth={2}
                                         d="M15 19l-7-7 7-7"
-                                        data-oid="4c0umxy"
                                     />
                                 </svg>
                             </button>
-                            <h1 className="text-xl font-bold" data-oid="88y21tg">
-                                سجل الاستشارات
-                            </h1>
-                            <button
-                                onClick={() => setShowStats(!showStats)}
-                                className="text-white"
-                                data-oid="46olgau"
-                            >
+                            <h1 className="text-xl font-bold">سجل الاستشارات</h1>
+                            <button onClick={() => setShowStats(!showStats)} className="text-white">
                                 <svg
                                     className="w-6 h-6"
                                     fill="none"
                                     stroke="currentColor"
                                     viewBox="0 0 24 24"
-                                    data-oid="_e7.62o"
                                 >
                                     <path
                                         strokeLinecap="round"
                                         strokeLinejoin="round"
                                         strokeWidth={2}
                                         d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"
-                                        data-oid="jzhpc2d"
                                     />
                                 </svg>
                             </button>
                         </div>
-                        <p className="text-center text-purple-100 text-sm mt-1" data-oid="_e::-.d">
+                        <p className="text-center text-purple-100 text-sm mt-1">
                             تاريخ جميع استشاراتك المكتملة
                         </p>
                     </div>
 
                     {/* Statistics Panel */}
                     {showStats && (
-                        <div
-                            className="px-6 py-4 bg-gradient-to-r from-indigo-50 to-purple-50 border-b border-indigo-100"
-                            data-oid="iads_9_"
-                        >
-                            <div className="grid grid-cols-2 gap-3 text-center" data-oid="lcbyqie">
-                                <div
-                                    className="bg-white rounded-lg p-3 shadow-sm"
-                                    data-oid="p1dfqkq"
-                                >
-                                    <div
-                                        className="text-lg font-bold text-indigo-600"
-                                        data-oid="3pql7:p"
-                                    >
+                        <div className="px-6 py-4 bg-gradient-to-r from-indigo-50 to-purple-50 border-b border-indigo-100">
+                            <div className="grid grid-cols-2 gap-3 text-center">
+                                <div className="bg-white rounded-lg p-3 shadow-sm">
+                                    <div className="text-lg font-bold text-indigo-600">
                                         {stats.total}
                                     </div>
-                                    <div className="text-xs text-gray-600" data-oid="0j2clu7">
-                                        استشارة مكتملة
-                                    </div>
+                                    <div className="text-xs text-gray-600">استشارة مكتملة</div>
                                 </div>
-                                <div
-                                    className="bg-white rounded-lg p-3 shadow-sm"
-                                    data-oid="n8e14.7"
-                                >
-                                    <div
-                                        className="text-lg font-bold text-green-600"
-                                        data-oid="svpaghx"
-                                    >
+                                <div className="bg-white rounded-lg p-3 shadow-sm">
+                                    <div className="text-lg font-bold text-green-600">
                                         {stats.totalSpent}
                                     </div>
-                                    <div className="text-xs text-gray-600" data-oid=".tisl2m">
-                                        ريال مُنفق
-                                    </div>
+                                    <div className="text-xs text-gray-600">ريال مُنفق</div>
                                 </div>
-                                <div
-                                    className="bg-white rounded-lg p-3 shadow-sm"
-                                    data-oid="kd0awj7"
-                                >
-                                    <div
-                                        className="text-lg font-bold text-yellow-600"
-                                        data-oid="69sjv7j"
-                                    >
+                                <div className="bg-white rounded-lg p-3 shadow-sm">
+                                    <div className="text-lg font-bold text-yellow-600">
                                         {stats.averageRating.toFixed(1)}
                                     </div>
-                                    <div className="text-xs text-gray-600" data-oid="d9-totg">
-                                        متوسط التقييم
-                                    </div>
+                                    <div className="text-xs text-gray-600">متوسط التقييم</div>
                                 </div>
-                                <div
-                                    className="bg-white rounded-lg p-3 shadow-sm"
-                                    data-oid="2p:g-d4"
-                                >
-                                    <div
-                                        className="text-lg font-bold text-blue-600"
-                                        data-oid="ga4ms8x"
-                                    >
+                                <div className="bg-white rounded-lg p-3 shadow-sm">
+                                    <div className="text-lg font-bold text-blue-600">
                                         {Math.round(stats.totalDuration / 60)}
                                     </div>
-                                    <div className="text-xs text-gray-600" data-oid="rxjnj8-">
-                                        ساعة استشارة
-                                    </div>
+                                    <div className="text-xs text-gray-600">ساعة استشارة</div>
                                 </div>
                             </div>
                         </div>
                     )}
 
                     {/* Search and Filters */}
-                    <div className="px-6 py-4 bg-white border-b border-gray-200" data-oid="tozki57">
+                    <div className="px-6 py-4 bg-white border-b border-gray-200">
                         {/* Search Bar */}
-                        <div className="relative mb-3" data-oid="lf6.4rq">
+                        <div className="relative mb-3">
                             <input
                                 type="text"
                                 placeholder="ابحث في الاستشارات..."
                                 value={searchTerm}
                                 onChange={(e) => setSearchTerm(e.target.value)}
                                 className="w-full p-2 pr-8 border border-gray-200 rounded-lg bg-gray-50 text-right text-sm"
-                                data-oid="::0etjs"
                             />
 
                             <svg
@@ -454,85 +376,52 @@ export default function ConsultationHistoryPage() {
                                 fill="none"
                                 stroke="currentColor"
                                 viewBox="0 0 24 24"
-                                data-oid="il78o97"
                             >
                                 <path
                                     strokeLinecap="round"
                                     strokeLinejoin="round"
                                     strokeWidth={2}
                                     d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
-                                    data-oid=":n6_bqf"
                                 />
                             </svg>
                         </div>
 
                         {/* Filters */}
-                        <div className="flex gap-2 mb-3" data-oid="hik6yu2">
+                        <div className="flex gap-2 mb-3">
                             <select
                                 value={selectedSpecialty}
                                 onChange={(e) => setSelectedSpecialty(e.target.value)}
                                 className="flex-1 p-2 border border-gray-200 rounded-lg text-sm"
-                                data-oid="2-xpqd9"
                             >
-                                <option value="all" data-oid="zlzj5r.">
-                                    جميع التخصصات
-                                </option>
-                                <option value="قانوني" data-oid="0sugqef">
-                                    قانوني
-                                </option>
-                                <option value="طبية" data-oid="zmjw_vj">
-                                    طبية
-                                </option>
-                                <option value="تقنية" data-oid="jrdtvx8">
-                                    تقنية
-                                </option>
-                                <option value="مالي" data-oid="89kxf6q">
-                                    مالي
-                                </option>
-                                <option value="نفسية" data-oid="zl050x8">
-                                    نفسية
-                                </option>
+                                <option value="all">جميع التخصصات</option>
+                                <option value="قانوني">قانوني</option>
+                                <option value="طبية">طبية</option>
+                                <option value="تقنية">تقنية</option>
+                                <option value="مالي">مالي</option>
+                                <option value="نفسية">نفسية</option>
                             </select>
                             <select
                                 value={selectedType}
                                 onChange={(e) => setSelectedType(e.target.value)}
                                 className="flex-1 p-2 border border-gray-200 rounded-lg text-sm"
-                                data-oid="f51el_r"
                             >
-                                <option value="all" data-oid="hmvm2:c">
-                                    جميع الأنواع
-                                </option>
-                                <option value="voice" data-oid="eyp:hvj">
-                                    صوتية
-                                </option>
-                                <option value="written" data-oid="tjkiecb">
-                                    كتابية
-                                </option>
+                                <option value="all">جميع الأنواع</option>
+                                <option value="voice">صوتية</option>
+                                <option value="written">كتابية</option>
                             </select>
                         </div>
 
-                        <div className="flex gap-2" data-oid="vorecp.">
+                        <div className="flex gap-2">
                             <select
                                 value={selectedOutcome}
                                 onChange={(e) => setSelectedOutcome(e.target.value)}
                                 className="flex-1 p-2 border border-gray-200 rounded-lg text-sm"
-                                data-oid="gynyr.3"
                             >
-                                <option value="all" data-oid="ojjy5iz">
-                                    جميع النتائج
-                                </option>
-                                <option value="resolved" data-oid="2.u9sjh">
-                                    تم الحل
-                                </option>
-                                <option value="partial" data-oid="bchcqon">
-                                    حل جزئي
-                                </option>
-                                <option value="ongoing" data-oid="d4n7ui1">
-                                    مستمر
-                                </option>
-                                <option value="referred" data-oid="8v.pm7u">
-                                    محول
-                                </option>
+                                <option value="all">جميع النتائج</option>
+                                <option value="resolved">تم الحل</option>
+                                <option value="partial">حل جزئي</option>
+                                <option value="ongoing">مستمر</option>
+                                <option value="referred">محول</option>
                             </select>
                             <select
                                 value={sortBy}
@@ -540,40 +429,25 @@ export default function ConsultationHistoryPage() {
                                     setSortBy(e.target.value as 'date' | 'rating' | 'price')
                                 }
                                 className="flex-1 p-2 border border-gray-200 rounded-lg text-sm"
-                                data-oid="wbdfpau"
                             >
-                                <option value="date" data-oid="1ue6hks">
-                                    ترتيب بالتاريخ
-                                </option>
-                                <option value="rating" data-oid="4mpy2x1">
-                                    ترتيب بالتقييم
-                                </option>
-                                <option value="price" data-oid="y9c:3.y">
-                                    ترتيب بالسعر
-                                </option>
+                                <option value="date">ترتيب بالتاريخ</option>
+                                <option value="rating">ترتيب بالتقييم</option>
+                                <option value="price">ترتيب بالسعر</option>
                             </select>
                         </div>
                     </div>
 
                     {/* Main Content */}
-                    <div className="flex-1 overflow-y-auto" data-oid="n5pwoh9">
+                    <div className="flex-1 overflow-y-auto">
                         {!showDetails ? (
-                            <div className="p-6" data-oid="oh82_wv">
+                            <div className="p-6">
                                 {filteredConsultations.length === 0 ? (
-                                    <div className="text-center py-12" data-oid="dd:l1fs">
-                                        <div className="text-6xl mb-4" data-oid="fll4ptr">
-                                            📋
-                                        </div>
-                                        <h3
-                                            className="text-lg font-bold text-gray-800 mb-2"
-                                            data-oid="pawnjqf"
-                                        >
+                                    <div className="text-center py-12">
+                                        <div className="text-6xl mb-4">📋</div>
+                                        <h3 className="text-lg font-bold text-gray-800 mb-2">
                                             لا توجد استشارات مطابقة
                                         </h3>
-                                        <p
-                                            className="text-gray-500 text-sm mb-6"
-                                            data-oid="ug_:i.o"
-                                        >
+                                        <p className="text-gray-500 text-sm mb-6">
                                             جرب تغيير معايير البحث أو المرشحات
                                         </p>
                                         <button
@@ -584,13 +458,12 @@ export default function ConsultationHistoryPage() {
                                                 setSelectedOutcome('all');
                                             }}
                                             className="bg-purple-600 text-white px-6 py-3 rounded-xl font-bold"
-                                            data-oid="dg.qqnv"
                                         >
                                             مسح المرشحات
                                         </button>
                                     </div>
                                 ) : (
-                                    <div className="space-y-4" data-oid="2hd_45:">
+                                    <div className="space-y-4">
                                         {filteredConsultations.map((consultation) => (
                                             <div
                                                 key={consultation.id}
@@ -599,21 +472,13 @@ export default function ConsultationHistoryPage() {
                                                     setSelectedConsultation(consultation);
                                                     setShowDetails(true);
                                                 }}
-                                                data-oid="b.vcdrw"
                                             >
                                                 {/* Header */}
-                                                <div
-                                                    className="flex items-center justify-between mb-3"
-                                                    data-oid="0d8:y36"
-                                                >
-                                                    <div
-                                                        className="flex items-center gap-2"
-                                                        data-oid="z2_jve3"
-                                                    >
+                                                <div className="flex items-center justify-between mb-3">
+                                                    <div className="flex items-center gap-2">
                                                         {consultation.outcome && (
                                                             <span
                                                                 className={`px-2 py-1 rounded-full text-xs font-medium border ${getOutcomeColor(consultation.outcome)}`}
-                                                                data-oid="gzy1tf5"
                                                             >
                                                                 {getOutcomeText(
                                                                     consultation.outcome,
@@ -621,65 +486,38 @@ export default function ConsultationHistoryPage() {
                                                             </span>
                                                         )}
                                                         {consultation.followUpNeeded && (
-                                                            <span
-                                                                className="px-2 py-1 bg-orange-100 text-orange-700 rounded-full text-xs font-medium"
-                                                                data-oid="hylyt1k"
-                                                            >
+                                                            <span className="px-2 py-1 bg-orange-100 text-orange-700 rounded-full text-xs font-medium">
                                                                 متابعة مطلوبة
                                                             </span>
                                                         )}
                                                     </div>
-                                                    <div className="text-right" data-oid="_lwoa42">
-                                                        <h3
-                                                            className="font-bold text-gray-800 text-sm"
-                                                            data-oid="pdbsytk"
-                                                        >
+                                                    <div className="text-right">
+                                                        <h3 className="font-bold text-gray-800 text-sm">
                                                             {consultation.consultantName}
                                                         </h3>
-                                                        <p
-                                                            className="text-xs text-blue-600"
-                                                            data-oid="bsub2ru"
-                                                        >
+                                                        <p className="text-xs text-blue-600">
                                                             {consultation.specialty}
                                                         </p>
                                                     </div>
                                                 </div>
 
                                                 {/* Content */}
-                                                <div className="space-y-2 mb-3" data-oid="nz-nl2t">
-                                                    <div
-                                                        className="flex items-center justify-between text-sm"
-                                                        data-oid="fga9e-:"
-                                                    >
-                                                        <span
-                                                            className="text-gray-600"
-                                                            data-oid="10khb2-"
-                                                        >
+                                                <div className="space-y-2 mb-3">
+                                                    <div className="flex items-center justify-between text-sm">
+                                                        <span className="text-gray-600">
                                                             {formatDate(consultation.date)}
                                                         </span>
-                                                        <span
-                                                            className="text-gray-500"
-                                                            data-oid="fdhpj1s"
-                                                        >
+                                                        <span className="text-gray-500">
                                                             📅 التاريخ:
                                                         </span>
                                                     </div>
-                                                    <div
-                                                        className="flex items-center justify-between text-sm"
-                                                        data-oid="p3_jfbp"
-                                                    >
-                                                        <span
-                                                            className="text-gray-600"
-                                                            data-oid="0e3m.rd"
-                                                        >
+                                                    <div className="flex items-center justify-between text-sm">
+                                                        <span className="text-gray-600">
                                                             {consultation.type === 'written'
                                                                 ? 'استشارة كتابية'
                                                                 : 'مكالمة صوتية'}
                                                         </span>
-                                                        <span
-                                                            className="text-gray-500"
-                                                            data-oid="b7xlf2p"
-                                                        >
+                                                        <span className="text-gray-500">
                                                             {consultation.type === 'written'
                                                                 ? '📝'
                                                                 : '📞'}{' '}
@@ -687,20 +525,11 @@ export default function ConsultationHistoryPage() {
                                                         </span>
                                                     </div>
                                                     {consultation.duration && (
-                                                        <div
-                                                            className="flex items-center justify-between text-sm"
-                                                            data-oid="e4ux._y"
-                                                        >
-                                                            <span
-                                                                className="text-gray-600"
-                                                                data-oid="pgb4khm"
-                                                            >
+                                                        <div className="flex items-center justify-between text-sm">
+                                                            <span className="text-gray-600">
                                                                 {consultation.duration} دقيقة
                                                             </span>
-                                                            <span
-                                                                className="text-gray-500"
-                                                                data-oid="nmkv4zu"
-                                                            >
+                                                            <span className="text-gray-500">
                                                                 ⏱️ المدة:
                                                             </span>
                                                         </div>
@@ -708,36 +537,26 @@ export default function ConsultationHistoryPage() {
                                                 </div>
 
                                                 {/* Description */}
-                                                <p
-                                                    className="text-sm text-gray-600 mb-3 line-clamp-2"
-                                                    data-oid="j_ucg9w"
-                                                >
+                                                <p className="text-sm text-gray-600 mb-3 line-clamp-2">
                                                     {consultation.description}
                                                 </p>
 
                                                 {/* Tags */}
                                                 {consultation.tags &&
                                                     consultation.tags.length > 0 && (
-                                                        <div
-                                                            className="flex flex-wrap gap-1 mb-3"
-                                                            data-oid="v_-_zna"
-                                                        >
+                                                        <div className="flex flex-wrap gap-1 mb-3">
                                                             {consultation.tags
                                                                 .slice(0, 3)
                                                                 .map((tag, index) => (
                                                                     <span
                                                                         key={index}
                                                                         className="px-2 py-1 bg-gray-100 text-gray-600 rounded-full text-xs"
-                                                                        data-oid="3vfu-77"
                                                                     >
                                                                         #{tag}
                                                                     </span>
                                                                 ))}
                                                             {consultation.tags.length > 3 && (
-                                                                <span
-                                                                    className="px-2 py-1 bg-gray-100 text-gray-600 rounded-full text-xs"
-                                                                    data-oid="1t9b73f"
-                                                                >
+                                                                <span className="px-2 py-1 bg-gray-100 text-gray-600 rounded-full text-xs">
                                                                     +{consultation.tags.length - 3}
                                                                 </span>
                                                             )}
@@ -745,46 +564,25 @@ export default function ConsultationHistoryPage() {
                                                     )}
 
                                                 {/* Footer */}
-                                                <div
-                                                    className="flex items-center justify-between"
-                                                    data-oid="05f64yr"
-                                                >
-                                                    <div
-                                                        className="flex items-center gap-2"
-                                                        data-oid="6l3b1i7"
-                                                    >
+                                                <div className="flex items-center justify-between">
+                                                    <div className="flex items-center gap-2">
                                                         {consultation.rating && (
-                                                            <div
-                                                                className="flex items-center gap-1"
-                                                                data-oid="k9zbjjl"
-                                                            >
-                                                                <div
-                                                                    className="flex text-xs"
-                                                                    data-oid="ek7tuxj"
-                                                                >
+                                                            <div className="flex items-center gap-1">
+                                                                <div className="flex text-xs">
                                                                     {renderStars(
                                                                         consultation.rating,
                                                                     )}
                                                                 </div>
                                                             </div>
                                                         )}
-                                                        <span
-                                                            className="text-blue-600 font-medium text-sm"
-                                                            data-oid="pc-a-0."
-                                                        >
+                                                        <span className="text-blue-600 font-medium text-sm">
                                                             {consultation.price} ريال
                                                         </span>
                                                     </div>
-                                                    <div
-                                                        className="flex items-center gap-1"
-                                                        data-oid="-:nhn9c"
-                                                    >
+                                                    <div className="flex items-center gap-1">
                                                         {consultation.attachments &&
                                                             consultation.attachments.length > 0 && (
-                                                                <span
-                                                                    className="text-gray-400 text-xs"
-                                                                    data-oid="0ayjh1b"
-                                                                >
+                                                                <span className="text-gray-400 text-xs">
                                                                     📎{' '}
                                                                     {
                                                                         consultation.attachments
@@ -797,14 +595,12 @@ export default function ConsultationHistoryPage() {
                                                             fill="none"
                                                             stroke="currentColor"
                                                             viewBox="0 0 24 24"
-                                                            data-oid="_:robe2"
                                                         >
                                                             <path
                                                                 strokeLinecap="round"
                                                                 strokeLinejoin="round"
                                                                 strokeWidth={2}
                                                                 d="M9 5l7 7-7 7"
-                                                                data-oid=".16qigy"
                                                             />
                                                         </svg>
                                                     </div>
@@ -816,44 +612,25 @@ export default function ConsultationHistoryPage() {
                             </div>
                         ) : (
                             /* Consultation Details View */
-                            <div className="p-6" data-oid="0e8g65b">
-                                <div className="space-y-6" data-oid="xj4cleh">
+                            <div className="p-6">
+                                <div className="space-y-6">
                                     {/* Consultant Info */}
-                                    <div
-                                        className="bg-white rounded-xl p-4 border border-gray-200 shadow-sm"
-                                        data-oid=".wf6sbj"
-                                    >
-                                        <div
-                                            className="flex items-center gap-4 mb-4"
-                                            data-oid="x7b5m32"
-                                        >
-                                            <div
-                                                className="w-16 h-16 bg-gradient-to-br from-purple-400 to-indigo-500 rounded-full flex items-center justify-center text-white text-xl font-bold"
-                                                data-oid="7c04t0x"
-                                            >
+                                    <div className="bg-white rounded-xl p-4 border border-gray-200 shadow-sm">
+                                        <div className="flex items-center gap-4 mb-4">
+                                            <div className="w-16 h-16 bg-gradient-to-br from-purple-400 to-indigo-500 rounded-full flex items-center justify-center text-white text-xl font-bold">
                                                 {selectedConsultation?.consultantAvatar}
                                             </div>
-                                            <div className="text-right flex-1" data-oid="t8q-bby">
-                                                <h3
-                                                    className="text-lg font-bold text-gray-800"
-                                                    data-oid="raylvlz"
-                                                >
+                                            <div className="text-right flex-1">
+                                                <h3 className="text-lg font-bold text-gray-800">
                                                     {selectedConsultation?.consultantName}
                                                 </h3>
-                                                <p
-                                                    className="text-purple-600 font-medium"
-                                                    data-oid="griq:8t"
-                                                >
+                                                <p className="text-purple-600 font-medium">
                                                     {selectedConsultation?.specialty}
                                                 </p>
-                                                <div
-                                                    className="flex items-center gap-2 mt-2"
-                                                    data-oid="flm54us"
-                                                >
+                                                <div className="flex items-center gap-2 mt-2">
                                                     {selectedConsultation?.outcome && (
                                                         <span
                                                             className={`px-3 py-1 rounded-full text-xs font-bold border ${getOutcomeColor(selectedConsultation.outcome)}`}
-                                                            data-oid="iskvwm8"
                                                         >
                                                             {getOutcomeText(
                                                                 selectedConsultation.outcome,
@@ -861,10 +638,7 @@ export default function ConsultationHistoryPage() {
                                                         </span>
                                                     )}
                                                     {selectedConsultation?.followUpNeeded && (
-                                                        <span
-                                                            className="px-3 py-1 bg-orange-100 text-orange-700 rounded-full text-xs font-bold"
-                                                            data-oid="o77fua7"
-                                                        >
+                                                        <span className="px-3 py-1 bg-orange-100 text-orange-700 rounded-full text-xs font-bold">
                                                             متابعة مطلوبة
                                                         </span>
                                                     )}
@@ -874,97 +648,50 @@ export default function ConsultationHistoryPage() {
                                     </div>
 
                                     {/* Consultation Details */}
-                                    <div
-                                        className="bg-white rounded-xl p-4 border border-gray-200 shadow-sm"
-                                        data-oid="vd5c2s-"
-                                    >
-                                        <h3
-                                            className="font-bold text-gray-800 mb-4 text-right"
-                                            data-oid="gtv5jqz"
-                                        >
+                                    <div className="bg-white rounded-xl p-4 border border-gray-200 shadow-sm">
+                                        <h3 className="font-bold text-gray-800 mb-4 text-right">
                                             تفاصيل الاستشارة
                                         </h3>
-                                        <div className="space-y-3" data-oid="cnu.b:g">
-                                            <div
-                                                className="flex justify-between items-center"
-                                                data-oid="dgh8_mu"
-                                            >
-                                                <span
-                                                    className="text-gray-600 font-medium"
-                                                    data-oid="grkxcr3"
-                                                >
+                                        <div className="space-y-3">
+                                            <div className="flex justify-between items-center">
+                                                <span className="text-gray-600 font-medium">
                                                     {formatDate(selectedConsultation?.date || '')}
                                                 </span>
-                                                <span
-                                                    className="text-sm text-gray-500"
-                                                    data-oid="1sw7:-8"
-                                                >
+                                                <span className="text-sm text-gray-500">
                                                     التاريخ
                                                 </span>
                                             </div>
-                                            <div
-                                                className="flex justify-between items-center"
-                                                data-oid="hjdw5.c"
-                                            >
-                                                <span className="text-gray-600" data-oid="69ulz:q">
+                                            <div className="flex justify-between items-center">
+                                                <span className="text-gray-600">
                                                     {selectedConsultation?.time}
                                                 </span>
-                                                <span
-                                                    className="text-sm text-gray-500"
-                                                    data-oid="ndi1i6s"
-                                                >
-                                                    الوقت
-                                                </span>
+                                                <span className="text-sm text-gray-500">الوقت</span>
                                             </div>
-                                            <div
-                                                className="flex justify-between items-center"
-                                                data-oid="3f:.t-l"
-                                            >
-                                                <span className="text-gray-600" data-oid="aiu:anx">
+                                            <div className="flex justify-between items-center">
+                                                <span className="text-gray-600">
                                                     {selectedConsultation?.type === 'written'
                                                         ? 'استشارة كتابية'
                                                         : 'مكالمة صوتية'}
                                                 </span>
-                                                <span
-                                                    className="text-sm text-gray-500"
-                                                    data-oid="6l::uiy"
-                                                >
+                                                <span className="text-sm text-gray-500">
                                                     نوع الاستشارة
                                                 </span>
                                             </div>
                                             {selectedConsultation?.duration && (
-                                                <div
-                                                    className="flex justify-between items-center"
-                                                    data-oid="5n3bsxe"
-                                                >
-                                                    <span
-                                                        className="text-gray-600"
-                                                        data-oid="y8:hdt6"
-                                                    >
+                                                <div className="flex justify-between items-center">
+                                                    <span className="text-gray-600">
                                                         {selectedConsultation.duration} دقيقة
                                                     </span>
-                                                    <span
-                                                        className="text-sm text-gray-500"
-                                                        data-oid="mtl3vm4"
-                                                    >
+                                                    <span className="text-sm text-gray-500">
                                                         مدة الاستشارة
                                                     </span>
                                                 </div>
                                             )}
-                                            <div
-                                                className="flex justify-between items-center"
-                                                data-oid="ris4p7."
-                                            >
-                                                <span
-                                                    className="text-purple-600 font-bold"
-                                                    data-oid="94meqha"
-                                                >
+                                            <div className="flex justify-between items-center">
+                                                <span className="text-purple-600 font-bold">
                                                     {selectedConsultation?.price} ريال
                                                 </span>
-                                                <span
-                                                    className="text-sm text-gray-500"
-                                                    data-oid="7bv5kw2"
-                                                >
+                                                <span className="text-sm text-gray-500">
                                                     التكلفة
                                                 </span>
                                             </div>
@@ -972,40 +699,22 @@ export default function ConsultationHistoryPage() {
                                     </div>
 
                                     {/* Description */}
-                                    <div
-                                        className="bg-white rounded-xl p-4 border border-gray-200 shadow-sm"
-                                        data-oid="1w:km06"
-                                    >
-                                        <h3
-                                            className="font-bold text-gray-800 mb-3 text-right"
-                                            data-oid="k8.558a"
-                                        >
+                                    <div className="bg-white rounded-xl p-4 border border-gray-200 shadow-sm">
+                                        <h3 className="font-bold text-gray-800 mb-3 text-right">
                                             وصف الاستشارة
                                         </h3>
-                                        <p
-                                            className="text-gray-600 text-right leading-relaxed"
-                                            data-oid="75:k20g"
-                                        >
+                                        <p className="text-gray-600 text-right leading-relaxed">
                                             {selectedConsultation?.description}
                                         </p>
                                     </div>
 
                                     {/* Summary */}
                                     {selectedConsultation?.summary && (
-                                        <div
-                                            className="bg-blue-50 rounded-xl p-4 border border-blue-200"
-                                            data-oid="n96_ab8"
-                                        >
-                                            <h3
-                                                className="font-bold text-blue-800 mb-3 text-right"
-                                                data-oid="4-_cwsx"
-                                            >
+                                        <div className="bg-blue-50 rounded-xl p-4 border border-blue-200">
+                                            <h3 className="font-bold text-blue-800 mb-3 text-right">
                                                 📋 ملخص الاستشارة
                                             </h3>
-                                            <p
-                                                className="text-blue-700 text-right leading-relaxed"
-                                                data-oid="iv4ws_w"
-                                            >
+                                            <p className="text-blue-700 text-right leading-relaxed">
                                                 {selectedConsultation.summary}
                                             </p>
                                         </div>
@@ -1013,35 +722,20 @@ export default function ConsultationHistoryPage() {
 
                                     {/* Rating and Review */}
                                     {selectedConsultation?.rating && (
-                                        <div
-                                            className="bg-yellow-50 rounded-xl p-4 border border-yellow-200"
-                                            data-oid=":4iynkf"
-                                        >
-                                            <h3
-                                                className="font-bold text-yellow-800 mb-3 text-right"
-                                                data-oid="4741.c9"
-                                            >
+                                        <div className="bg-yellow-50 rounded-xl p-4 border border-yellow-200">
+                                            <h3 className="font-bold text-yellow-800 mb-3 text-right">
                                                 ⭐ التقييم والمراجعة
                                             </h3>
-                                            <div
-                                                className="flex items-center justify-between mb-3"
-                                                data-oid="fql.h8n"
-                                            >
-                                                <div className="flex text-lg" data-oid="ns95vji">
+                                            <div className="flex items-center justify-between mb-3">
+                                                <div className="flex text-lg">
                                                     {renderStars(selectedConsultation.rating)}
                                                 </div>
-                                                <span
-                                                    className="text-yellow-700 font-bold"
-                                                    data-oid="fw33fsb"
-                                                >
+                                                <span className="text-yellow-700 font-bold">
                                                     {selectedConsultation.rating}/5
                                                 </span>
                                             </div>
                                             {selectedConsultation.review && (
-                                                <p
-                                                    className="text-yellow-700 text-right leading-relaxed"
-                                                    data-oid="yzo.d1i"
-                                                >
+                                                <p className="text-yellow-700 text-right leading-relaxed">
                                                     "{selectedConsultation.review}"
                                                 </p>
                                             )}
@@ -1051,25 +745,15 @@ export default function ConsultationHistoryPage() {
                                     {/* Tags */}
                                     {selectedConsultation?.tags &&
                                         selectedConsultation.tags.length > 0 && (
-                                            <div
-                                                className="bg-white rounded-xl p-4 border border-gray-200 shadow-sm"
-                                                data-oid="evtfu9l"
-                                            >
-                                                <h3
-                                                    className="font-bold text-gray-800 mb-3 text-right"
-                                                    data-oid="4dfyp23"
-                                                >
+                                            <div className="bg-white rounded-xl p-4 border border-gray-200 shadow-sm">
+                                                <h3 className="font-bold text-gray-800 mb-3 text-right">
                                                     🏷️ العلامات
                                                 </h3>
-                                                <div
-                                                    className="flex flex-wrap gap-2"
-                                                    data-oid=":8q_n39"
-                                                >
+                                                <div className="flex flex-wrap gap-2">
                                                     {selectedConsultation.tags.map((tag, index) => (
                                                         <span
                                                             key={index}
                                                             className="px-3 py-1 bg-purple-100 text-purple-700 rounded-full text-sm font-medium"
-                                                            data-oid="ee94p99"
                                                         >
                                                             #{tag}
                                                         </span>
@@ -1081,34 +765,21 @@ export default function ConsultationHistoryPage() {
                                     {/* Attachments */}
                                     {selectedConsultation?.attachments &&
                                         selectedConsultation.attachments.length > 0 && (
-                                            <div
-                                                className="bg-white rounded-xl p-4 border border-gray-200 shadow-sm"
-                                                data-oid=":tmoep8"
-                                            >
-                                                <h3
-                                                    className="font-bold text-gray-800 mb-3 text-right"
-                                                    data-oid="_zqnff:"
-                                                >
+                                            <div className="bg-white rounded-xl p-4 border border-gray-200 shadow-sm">
+                                                <h3 className="font-bold text-gray-800 mb-3 text-right">
                                                     📎 المرفقات
                                                 </h3>
-                                                <div className="space-y-2" data-oid="wfzeg.:">
+                                                <div className="space-y-2">
                                                     {selectedConsultation.attachments.map(
                                                         (attachment, index) => (
                                                             <div
                                                                 key={index}
                                                                 className="flex items-center justify-between p-2 bg-gray-50 rounded-lg"
-                                                                data-oid="nxtei3z"
                                                             >
-                                                                <button
-                                                                    className="text-blue-600 text-sm hover:underline"
-                                                                    data-oid="l.m2538"
-                                                                >
+                                                                <button className="text-blue-600 text-sm hover:underline">
                                                                     تحميل
                                                                 </button>
-                                                                <span
-                                                                    className="text-gray-700 text-sm"
-                                                                    data-oid="xu6k-:7"
-                                                                >
+                                                                <span className="text-gray-700 text-sm">
                                                                     {attachment}
                                                                 </span>
                                                             </div>
@@ -1119,22 +790,20 @@ export default function ConsultationHistoryPage() {
                                         )}
 
                                     {/* Action Buttons */}
-                                    <div className="space-y-3" data-oid="a2wg1sf">
+                                    <div className="space-y-3">
                                         {selectedConsultation?.followUpNeeded && (
                                             <button
                                                 onClick={() => (window.location.href = '/book-now')}
                                                 className="w-full bg-gradient-to-r from-orange-500 to-red-500 text-white py-4 rounded-xl font-bold text-lg hover:from-orange-600 hover:to-red-600"
-                                                data-oid="wxk2pom"
                                             >
                                                 📅 حجز متابعة
                                             </button>
                                         )}
 
-                                        <div className="flex gap-3" data-oid="fjjrf50">
+                                        <div className="flex gap-3">
                                             <button
                                                 onClick={() => (window.location.href = '/chat')}
                                                 className="flex-1 bg-blue-600 text-white py-3 rounded-xl font-bold hover:bg-blue-700"
-                                                data-oid="p3gp889"
                                             >
                                                 تواصل مرة أخرى
                                             </button>
@@ -1143,7 +812,6 @@ export default function ConsultationHistoryPage() {
                                                     (window.location.href = '/consultant-profile')
                                                 }
                                                 className="flex-1 bg-purple-600 text-white py-3 rounded-xl font-bold hover:bg-purple-700"
-                                                data-oid="j55zyhr"
                                             >
                                                 الملف الشخصي
                                             </button>
@@ -1152,7 +820,6 @@ export default function ConsultationHistoryPage() {
                                         <button
                                             onClick={() => setShowDetails(false)}
                                             className="w-full bg-gray-200 text-gray-700 py-3 rounded-xl font-bold hover:bg-gray-300"
-                                            data-oid="6zq6vvo"
                                         >
                                             العودة للقائمة
                                         </button>
@@ -1163,19 +830,17 @@ export default function ConsultationHistoryPage() {
                     </div>
 
                     {/* Quick Actions Footer */}
-                    <div className="p-4 bg-gray-50 border-t border-gray-200" data-oid="qd3ix5v">
-                        <div className="flex gap-2" data-oid="4nu27w:">
+                    <div className="p-4 bg-gray-50 border-t border-gray-200">
+                        <div className="flex gap-2">
                             <button
                                 onClick={() => (window.location.href = '/my-reservations')}
                                 className="flex-1 bg-white text-gray-700 py-2 px-3 rounded-lg text-sm font-medium border border-gray-200 hover:bg-gray-50"
-                                data-oid="7sdjsp7"
                             >
                                 جميع الحجوزات
                             </button>
                             <button
                                 onClick={() => (window.location.href = '/book-now')}
                                 className="flex-1 bg-gradient-to-r from-purple-600 to-indigo-600 text-white py-2 px-3 rounded-lg text-sm font-bold hover:from-purple-700 hover:to-indigo-700"
-                                data-oid="j:p4:n0"
                             >
                                 استشارة جديدة
                             </button>
